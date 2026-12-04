@@ -1,0 +1,7 @@
+[
+  {"id": 1, "latitude": 0.00000, "longitude": 0.00000, "altitude": 100, "timestamp": "2020-01-01T00:00:00Z"},
+  {"id": 2, "latitude": 0.00000, "longitude": 0.00005, "altitude": 100, "timestamp": "2020-01-01T00:00:01Z"},
+  {"id": 3, "latitude": 0.00000, "longitude": 0.00010, "altitude": 100, "timestamp": "2020-01-01T00:00:02Z"},
+  {"id": 4, "latitude": 0.00000, "longitude": 0.00015, "altitude": 100, "timestamp": "2020-01-01T00:00:03Z"},
+  {"id": 5, "latitude": 0.00000, "longitude": 0.00020, "altitude": 100, "timestamp": "2020-01-01T00:00:04Z"}
+]

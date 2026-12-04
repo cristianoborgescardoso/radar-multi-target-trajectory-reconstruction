@@ -1,0 +1,9179 @@
+[
+  {
+    "id": 1,
+    "timestamp": 1601456485.344,
+    "latitude": 51.51988995,
+    "longitude": 5.85895251,
+    "altitude": 39.32370432
+  },
+  {
+    "id": 2,
+    "timestamp": 1601456487.359,
+    "latitude": 51.51993546,
+    "longitude": 5.85919963,
+    "altitude": 39.76724974
+  },
+  {
+    "id": 3,
+    "timestamp": 1601456488.387,
+    "latitude": 51.51994996,
+    "longitude": 5.85932978,
+    "altitude": 38.53626105
+  },
+  {
+    "id": 4,
+    "timestamp": 1601456489.42,
+    "latitude": 51.5199563,
+    "longitude": 5.85946502,
+    "altitude": 38.6764636
+  },
+  {
+    "id": 6,
+    "timestamp": 1601456490.373,
+    "latitude": 51.51997941,
+    "longitude": 5.85958779,
+    "altitude": 38.21088865
+  },
+  {
+    "id": 5,
+    "timestamp": 1601456490.389,
+    "latitude": 51.51995855,
+    "longitude": 5.85872899,
+    "altitude": 50.7688477
+  },
+  {
+    "id": 8,
+    "timestamp": 1601456491.413,
+    "latitude": 51.51997818,
+    "longitude": 5.85972601,
+    "altitude": 39.74536915
+  },
+  {
+    "id": 7,
+    "timestamp": 1601456491.425,
+    "latitude": 51.52005544,
+    "longitude": 5.85882531,
+    "altitude": 45.8470781
+  },
+  {
+    "id": 10,
+    "timestamp": 1601456493.409,
+    "latitude": 51.52000602,
+    "longitude": 5.85998067,
+    "altitude": 45.0504174
+  },
+  {
+    "id": 9,
+    "timestamp": 1601456493.421,
+    "latitude": 51.52025425,
+    "longitude": 5.85908615,
+    "altitude": 45.37689097
+  },
+  {
+    "id": 12,
+    "timestamp": 1601456494.345,
+    "latitude": 51.52001631,
+    "longitude": 5.86010644,
+    "altitude": 61.00903805
+  },
+  {
+    "id": 11,
+    "timestamp": 1601456494.464,
+    "latitude": 51.52035435,
+    "longitude": 5.8592546,
+    "altitude": 49.77448513
+  },
+  {
+    "id": 14,
+    "timestamp": 1601456495.359,
+    "latitude": 51.52001184,
+    "longitude": 5.86024867,
+    "altitude": 62.19589803
+  },
+  {
+    "id": 13,
+    "timestamp": 1601456495.372,
+    "latitude": 51.52042602,
+    "longitude": 5.85942143,
+    "altitude": 64.54404726
+  },
+  {
+    "id": 16,
+    "timestamp": 1601456496.373,
+    "latitude": 51.52002386,
+    "longitude": 5.86037854,
+    "altitude": 57.84524829
+  },
+  {
+    "id": 15,
+    "timestamp": 1601456496.392,
+    "latitude": 51.52050656,
+    "longitude": 5.85959694,
+    "altitude": 73.75835895
+  },
+  {
+    "id": 18,
+    "timestamp": 1601456497.339,
+    "latitude": 51.52003548,
+    "longitude": 5.86050975,
+    "altitude": 57.2416499
+  },
+  {
+    "id": 17,
+    "timestamp": 1601456497.354,
+    "latitude": 51.52058773,
+    "longitude": 5.85974684,
+    "altitude": 71.57169867
+  },
+  {
+    "id": 20,
+    "timestamp": 1601456498.393,
+    "latitude": 51.52005944,
+    "longitude": 5.86063829,
+    "altitude": 54.38887854
+  },
+  {
+    "id": 19,
+    "timestamp": 1601456498.421,
+    "latitude": 51.52071525,
+    "longitude": 5.85988461,
+    "altitude": 62.76745778
+  },
+  {
+    "id": 22,
+    "timestamp": 1601456499.35,
+    "latitude": 51.52007399,
+    "longitude": 5.86076106,
+    "altitude": 52.91278319
+  },
+  {
+    "id": 21,
+    "timestamp": 1601456499.38,
+    "latitude": 51.52079633,
+    "longitude": 5.86002286,
+    "altitude": 57.54406509
+  },
+  {
+    "id": 24,
+    "timestamp": 1601456500.43,
+    "latitude": 51.52009067,
+    "longitude": 5.86088769,
+    "altitude": 48.06317825
+  },
+  {
+    "id": 23,
+    "timestamp": 1601456500.461,
+    "latitude": 51.52088849,
+    "longitude": 5.86016964,
+    "altitude": 55.04643507
+  },
+  {
+    "id": 26,
+    "timestamp": 1601456502.367,
+    "latitude": 51.52011089,
+    "longitude": 5.86113471,
+    "altitude": 43.94134591
+  },
+  {
+    "id": 25,
+    "timestamp": 1601456502.381,
+    "latitude": 51.52073135,
+    "longitude": 5.86049586,
+    "altitude": 70.03448414
+  },
+  {
+    "id": 28,
+    "timestamp": 1601456503.41,
+    "latitude": 51.52006911,
+    "longitude": 5.86128439,
+    "altitude": 42.88464865
+  },
+  {
+    "id": 27,
+    "timestamp": 1601456503.45,
+    "latitude": 51.52108219,
+    "longitude": 5.86060148,
+    "altitude": 71.25183772
+  },
+  {
+    "id": 29,
+    "timestamp": 1601456504.422,
+    "latitude": 51.52120918,
+    "longitude": 5.86074419,
+    "altitude": 65.98531188
+  },
+  {
+    "id": 31,
+    "timestamp": 1601456505.419,
+    "latitude": 51.52013066,
+    "longitude": 5.86152125,
+    "altitude": 42.37502306
+  },
+  {
+    "id": 30,
+    "timestamp": 1601456505.456,
+    "latitude": 51.52134099,
+    "longitude": 5.86089135,
+    "altitude": 61.07920019
+  },
+  {
+    "id": 33,
+    "timestamp": 1601456506.379,
+    "latitude": 51.52016414,
+    "longitude": 5.86163768,
+    "altitude": 40.54418894
+  },
+  {
+    "id": 32,
+    "timestamp": 1601456506.437,
+    "latitude": 51.52143516,
+    "longitude": 5.86103188,
+    "altitude": 57.1606502
+  },
+  {
+    "id": 35,
+    "timestamp": 1601456507.409,
+    "latitude": 51.52017404,
+    "longitude": 5.8617718,
+    "altitude": 39.6128851
+  },
+  {
+    "id": 34,
+    "timestamp": 1601456507.444,
+    "latitude": 51.52151489,
+    "longitude": 5.86117782,
+    "altitude": 60.32441959
+  },
+  {
+    "id": 37,
+    "timestamp": 1601456508.346,
+    "latitude": 51.52017725,
+    "longitude": 5.86190122,
+    "altitude": 37.95362921
+  },
+  {
+    "id": 36,
+    "timestamp": 1601456508.491,
+    "latitude": 51.52155546,
+    "longitude": 5.86132575,
+    "altitude": 68.12414179
+  },
+  {
+    "id": 39,
+    "timestamp": 1601456509.328,
+    "latitude": 51.52018766,
+    "longitude": 5.86203099,
+    "altitude": 38.17331973
+  },
+  {
+    "id": 38,
+    "timestamp": 1601456509.467,
+    "latitude": 51.52160324,
+    "longitude": 5.86147197,
+    "altitude": 75.34075009
+  },
+  {
+    "id": 41,
+    "timestamp": 1601456510.387,
+    "latitude": 51.52020784,
+    "longitude": 5.86215791,
+    "altitude": 36.9702914
+  },
+  {
+    "id": 40,
+    "timestamp": 1601456510.444,
+    "latitude": 51.52172585,
+    "longitude": 5.86160894,
+    "altitude": 69.43502094
+  },
+  {
+    "id": 43,
+    "timestamp": 1601456511.42,
+    "latitude": 51.52022005,
+    "longitude": 5.86228364,
+    "altitude": 38.57222281
+  },
+  {
+    "id": 42,
+    "timestamp": 1601456511.471,
+    "latitude": 51.52184096,
+    "longitude": 5.86175797,
+    "altitude": 63.06241858
+  },
+  {
+    "id": 45,
+    "timestamp": 1601456512.427,
+    "latitude": 51.52024161,
+    "longitude": 5.86240369,
+    "altitude": 37.48706224
+  },
+  {
+    "id": 44,
+    "timestamp": 1601456512.488,
+    "latitude": 51.52193167,
+    "longitude": 5.86189885,
+    "altitude": 56.32061126
+  },
+  {
+    "id": 47,
+    "timestamp": 1601456513.335,
+    "latitude": 51.52025274,
+    "longitude": 5.86252738,
+    "altitude": 39.21537056
+  },
+  {
+    "id": 46,
+    "timestamp": 1601456513.487,
+    "latitude": 51.52201081,
+    "longitude": 5.86204101,
+    "altitude": 57.1722611
+  },
+  {
+    "id": 49,
+    "timestamp": 1601456514.386,
+    "latitude": 51.52027053,
+    "longitude": 5.86266042,
+    "altitude": 39.1530883
+  },
+  {
+    "id": 48,
+    "timestamp": 1601456514.548,
+    "latitude": 51.52210586,
+    "longitude": 5.86219054,
+    "altitude": 59.9179619
+  },
+  {
+    "id": 51,
+    "timestamp": 1601456515.342,
+    "latitude": 51.52028514,
+    "longitude": 5.86278903,
+    "altitude": 44.02887485
+  },
+  {
+    "id": 50,
+    "timestamp": 1601456515.51,
+    "latitude": 51.52219716,
+    "longitude": 5.86233732,
+    "altitude": 68.04125508
+  },
+  {
+    "id": 53,
+    "timestamp": 1601456516.372,
+    "latitude": 51.52029884,
+    "longitude": 5.86292392,
+    "altitude": 49.15292839
+  },
+  {
+    "id": 52,
+    "timestamp": 1601456516.535,
+    "latitude": 51.52228905,
+    "longitude": 5.86248191,
+    "altitude": 65.4478094
+  },
+  {
+    "id": 55,
+    "timestamp": 1601456517.363,
+    "latitude": 51.52030806,
+    "longitude": 5.86305931,
+    "altitude": 59.22673505
+  },
+  {
+    "id": 54,
+    "timestamp": 1601456517.524,
+    "latitude": 51.52238557,
+    "longitude": 5.86263007,
+    "altitude": 63.66575355
+  },
+  {
+    "id": 57,
+    "timestamp": 1601456518.424,
+    "latitude": 51.52032641,
+    "longitude": 5.86319204,
+    "altitude": 61.77441938
+  },
+  {
+    "id": 56,
+    "timestamp": 1601456518.499,
+    "latitude": 51.52247636,
+    "longitude": 5.86277315,
+    "altitude": 59.29313644
+  },
+  {
+    "id": 59,
+    "timestamp": 1601456519.366,
+    "latitude": 51.52033749,
+    "longitude": 5.86331798,
+    "altitude": 60.31477562
+  },
+  {
+    "id": 58,
+    "timestamp": 1601456519.539,
+    "latitude": 51.52255332,
+    "longitude": 5.86292055,
+    "altitude": 62.25886038
+  },
+  {
+    "id": 61,
+    "timestamp": 1601456520.406,
+    "latitude": 51.5203576,
+    "longitude": 5.86344512,
+    "altitude": 54.5602191
+  },
+  {
+    "id": 60,
+    "timestamp": 1601456520.494,
+    "latitude": 51.52263998,
+    "longitude": 5.8630735000000005,
+    "altitude": 69.07586772
+  },
+  {
+    "id": 63,
+    "timestamp": 1601456521.365,
+    "latitude": 51.52036991,
+    "longitude": 5.8635718,
+    "altitude": 49.41961851
+  },
+  {
+    "id": 62,
+    "timestamp": 1601456521.535,
+    "latitude": 51.52272272,
+    "longitude": 5.86322532,
+    "altitude": 73.4065605
+  },
+  {
+    "id": 65,
+    "timestamp": 1601456522.397,
+    "latitude": 51.52038675,
+    "longitude": 5.86370095,
+    "altitude": 43.11071309
+  },
+  {
+    "id": 64,
+    "timestamp": 1601456522.593,
+    "latitude": 51.52283618,
+    "longitude": 5.86337243,
+    "altitude": 67.98572288
+  },
+  {
+    "id": 67,
+    "timestamp": 1601456523.352,
+    "latitude": 51.52039978,
+    "longitude": 5.86382756,
+    "altitude": 40.09517265
+  },
+  {
+    "id": 66,
+    "timestamp": 1601456523.546,
+    "latitude": 51.52292323,
+    "longitude": 5.8635077,
+    "altitude": 62.41984875
+  },
+  {
+    "id": 69,
+    "timestamp": 1601456524.353,
+    "latitude": 51.52040872,
+    "longitude": 5.86395895,
+    "altitude": 36.86164604
+  },
+  {
+    "id": 68,
+    "timestamp": 1601456524.55,
+    "latitude": 51.52300149,
+    "longitude": 5.86364542,
+    "altitude": 58.76592283
+  },
+  {
+    "id": 71,
+    "timestamp": 1601456525.384,
+    "latitude": 51.52043617,
+    "longitude": 5.8640852,
+    "altitude": 37.30400434
+  },
+  {
+    "id": 70,
+    "timestamp": 1601456525.596,
+    "latitude": 51.52324392,
+    "longitude": 5.86375933,
+    "altitude": 63.92691555
+  },
+  {
+    "id": 73,
+    "timestamp": 1601456526.373,
+    "latitude": 51.52045321,
+    "longitude": 5.864214700000002,
+    "altitude": 39.77645799
+  },
+  {
+    "id": 72,
+    "timestamp": 1601456526.626,
+    "latitude": 51.52324435,
+    "longitude": 5.86392567,
+    "altitude": 64.50380088
+  },
+  {
+    "id": 74,
+    "timestamp": 1601456527.57,
+    "latitude": 51.52326411,
+    "longitude": 5.86407193,
+    "altitude": 67.65074945
+  },
+  {
+    "id": 76,
+    "timestamp": 1601456528.382,
+    "latitude": 51.52046064,
+    "longitude": 5.86447299,
+    "altitude": 46.11292192
+  },
+  {
+    "id": 75,
+    "timestamp": 1601456528.64,
+    "latitude": 51.52333832,
+    "longitude": 5.86423577,
+    "altitude": 71.1152809
+  },
+  {
+    "id": 78,
+    "timestamp": 1601456529.342,
+    "latitude": 51.52049470000001,
+    "longitude": 5.86460316,
+    "altitude": 55.90411942
+  },
+  {
+    "id": 77,
+    "timestamp": 1601456529.563,
+    "latitude": 51.52341217,
+    "longitude": 5.86437442,
+    "altitude": 75.14666650000002
+  },
+  {
+    "id": 80,
+    "timestamp": 1601456530.423,
+    "latitude": 51.52052648,
+    "longitude": 5.86473774,
+    "altitude": 50.50471732
+  },
+  {
+    "id": 79,
+    "timestamp": 1601456530.662,
+    "latitude": 51.52351955,
+    "longitude": 5.86453379,
+    "altitude": 75.05642259
+  },
+  {
+    "id": 81,
+    "timestamp": 1601456531.362,
+    "latitude": 51.52055678,
+    "longitude": 5.86484721,
+    "altitude": 47.00113966
+  },
+  {
+    "id": 82,
+    "timestamp": 1601456531.611,
+    "latitude": 51.52360772,
+    "longitude": 5.86466815,
+    "altitude": 73.28055506
+  },
+  {
+    "id": 84,
+    "timestamp": 1601456532.343,
+    "latitude": 51.52059227,
+    "longitude": 5.86496739,
+    "altitude": 41.36540444
+  },
+  {
+    "id": 83,
+    "timestamp": 1601456532.697,
+    "latitude": 51.523701,
+    "longitude": 5.86481081,
+    "altitude": 69.30771524
+  },
+  {
+    "id": 86,
+    "timestamp": 1601456533.39,
+    "latitude": 51.52061443,
+    "longitude": 5.8650976,
+    "altitude": 37.95171572
+  },
+  {
+    "id": 85,
+    "timestamp": 1601456533.646,
+    "latitude": 51.52379404,
+    "longitude": 5.86495464,
+    "altitude": 67.40185714
+  },
+  {
+    "id": 87,
+    "timestamp": 1601456534.424,
+    "latitude": 51.52065547,
+    "longitude": 5.86521304,
+    "altitude": 34.56483476
+  },
+  {
+    "id": 88,
+    "timestamp": 1601456534.655,
+    "latitude": 51.52388271,
+    "longitude": 5.86510077,
+    "altitude": 67.08046643
+  },
+  {
+    "id": 90,
+    "timestamp": 1601456535.383,
+    "latitude": 51.52068859,
+    "longitude": 5.86532729,
+    "altitude": 33.51020858
+  },
+  {
+    "id": 89,
+    "timestamp": 1601456535.666,
+    "latitude": 51.52397908,
+    "longitude": 5.86526103,
+    "altitude": 55.6509948
+  },
+  {
+    "id": 92,
+    "timestamp": 1601456536.435,
+    "latitude": 51.52072726,
+    "longitude": 5.86544496,
+    "altitude": 32.84301285
+  },
+  {
+    "id": 91,
+    "timestamp": 1601456536.665,
+    "latitude": 51.52401417,
+    "longitude": 5.86532126,
+    "altitude": 62.42932848
+  },
+  {
+    "id": 94,
+    "timestamp": 1601456537.33,
+    "latitude": 51.52075481,
+    "longitude": 5.86556069,
+    "altitude": 37.82027173
+  },
+  {
+    "id": 93,
+    "timestamp": 1601456537.685,
+    "latitude": 51.52403488,
+    "longitude": 5.865364,
+    "altitude": 67.92828299
+  },
+  {
+    "id": 95,
+    "timestamp": 1601456538.389,
+    "latitude": 51.52077206,
+    "longitude": 5.86569515,
+    "altitude": 47.02797231
+  },
+  {
+    "id": 96,
+    "timestamp": 1601456538.645,
+    "latitude": 51.52407423,
+    "longitude": 5.8654212,
+    "altitude": 70.92629335
+  },
+  {
+    "id": 98,
+    "timestamp": 1601456539.443,
+    "latitude": 51.5209115,
+    "longitude": 5.86578911,
+    "altitude": 55.68898347
+  },
+  {
+    "id": 97,
+    "timestamp": 1601456539.668,
+    "latitude": 51.52401456,
+    "longitude": 5.86534881,
+    "altitude": 73.00155644
+  },
+  {
+    "id": 100,
+    "timestamp": 1601456540.372,
+    "latitude": 51.5208938,
+    "longitude": 5.86590891,
+    "altitude": 51.0550542
+  },
+  {
+    "id": 99,
+    "timestamp": 1601456540.72,
+    "latitude": 51.52406011,
+    "longitude": 5.86539855,
+    "altitude": 74.69088598
+  },
+  {
+    "id": 102,
+    "timestamp": 1601456541.365,
+    "latitude": 51.52089829999999,
+    "longitude": 5.86603792,
+    "altitude": 46.63012332
+  },
+  {
+    "id": 101,
+    "timestamp": 1601456541.702,
+    "latitude": 51.52395589,
+    "longitude": 5.8652988,
+    "altitude": 101.41782613
+  },
+  {
+    "id": 104,
+    "timestamp": 1601456542.415,
+    "latitude": 51.52091742,
+    "longitude": 5.86616384,
+    "altitude": 41.40936858
+  },
+  {
+    "id": 103,
+    "timestamp": 1601456542.672,
+    "latitude": 51.52398261,
+    "longitude": 5.86533572,
+    "altitude": 99.18561705
+  },
+  {
+    "id": 105,
+    "timestamp": 1601456543.407,
+    "latitude": 51.52094787,
+    "longitude": 5.86628745,
+    "altitude": 40.83380586
+  },
+  {
+    "id": 106,
+    "timestamp": 1601456543.647,
+    "latitude": 51.52393536,
+    "longitude": 5.86533825,
+    "altitude": 117.00189194
+  },
+  {
+    "id": 107,
+    "timestamp": 1601456544.371,
+    "latitude": 51.52098229,
+    "longitude": 5.86641479,
+    "altitude": 46.3096336
+  },
+  {
+    "id": 108,
+    "timestamp": 1601456544.718,
+    "latitude": 51.52398138,
+    "longitude": 5.86535212,
+    "altitude": 104.92216473
+  },
+  {
+    "id": 110,
+    "timestamp": 1601456545.394,
+    "latitude": 51.52102215,
+    "longitude": 5.86654084,
+    "altitude": 44.52429787
+  },
+  {
+    "id": 109,
+    "timestamp": 1601456545.723,
+    "latitude": 51.52400203,
+    "longitude": 5.86536687,
+    "altitude": 94.62791174
+  },
+  {
+    "id": 111,
+    "timestamp": 1601456546.384,
+    "latitude": 51.52106089,
+    "longitude": 5.86666067,
+    "altitude": 40.95920731
+  },
+  {
+    "id": 112,
+    "timestamp": 1601456546.721,
+    "latitude": 51.52399201,
+    "longitude": 5.86533136,
+    "altitude": 81.64794506
+  },
+  {
+    "id": 114,
+    "timestamp": 1601456547.409,
+    "latitude": 51.52109198,
+    "longitude": 5.86678719,
+    "altitude": 42.25471939
+  },
+  {
+    "id": 113,
+    "timestamp": 1601456547.693,
+    "latitude": 51.52402141,
+    "longitude": 5.86535832,
+    "altitude": 73.23110241
+  },
+  {
+    "id": 116,
+    "timestamp": 1601456548.388,
+    "latitude": 51.52111819,
+    "longitude": 5.86689985,
+    "altitude": 44.97570377
+  },
+  {
+    "id": 115,
+    "timestamp": 1601456548.722,
+    "latitude": 51.52406262,
+    "longitude": 5.86540303,
+    "altitude": 68.74321117
+  },
+  {
+    "id": 118,
+    "timestamp": 1601456549.37,
+    "latitude": 51.52113768,
+    "longitude": 5.86697131,
+    "altitude": 45.08546206
+  },
+  {
+    "id": 117,
+    "timestamp": 1601456549.614,
+    "latitude": 51.52400618,
+    "longitude": 5.86534045,
+    "altitude": 77.71182166
+  },
+  {
+    "id": 119,
+    "timestamp": 1601456550.423,
+    "latitude": 51.52119717,
+    "longitude": 5.866995200000002,
+    "altitude": 48.26094181
+  },
+  {
+    "id": 120,
+    "timestamp": 1601456550.672,
+    "latitude": 51.52401297,
+    "longitude": 5.86533648,
+    "altitude": 70.63292937
+  },
+  {
+    "id": 121,
+    "timestamp": 1601456551.433,
+    "latitude": 51.52119085,
+    "longitude": 5.86699232,
+    "altitude": 52.03918552
+  },
+  {
+    "id": 122,
+    "timestamp": 1601456551.684,
+    "latitude": 51.52396093,
+    "longitude": 5.86528979,
+    "altitude": 89.18810019
+  },
+  {
+    "id": 124,
+    "timestamp": 1601456552.391,
+    "latitude": 51.52115928,
+    "longitude": 5.86699691,
+    "altitude": 59.43180947
+  },
+  {
+    "id": 123,
+    "timestamp": 1601456552.648,
+    "latitude": 51.52389712,
+    "longitude": 5.86520737,
+    "altitude": 84.26357981
+  },
+  {
+    "id": 125,
+    "timestamp": 1601456553.381,
+    "latitude": 51.52117716,
+    "longitude": 5.86697937,
+    "altitude": 59.0295005
+  },
+  {
+    "id": 126,
+    "timestamp": 1601456553.606,
+    "latitude": 51.52386966,
+    "longitude": 5.86518323,
+    "altitude": 80.23528554
+  },
+  {
+    "id": 127,
+    "timestamp": 1601456554.435,
+    "latitude": 51.52121796,
+    "longitude": 5.86695285,
+    "altitude": 52.20075433
+  },
+  {
+    "id": 128,
+    "timestamp": 1601456554.665,
+    "latitude": 51.5237923,
+    "longitude": 5.86510786,
+    "altitude": 76.35575209
+  },
+  {
+    "id": 130,
+    "timestamp": 1601456555.383,
+    "latitude": 51.52118124,
+    "longitude": 5.86696241,
+    "altitude": 52.36641616
+  },
+  {
+    "id": 129,
+    "timestamp": 1601456555.609,
+    "latitude": 51.52383681,
+    "longitude": 5.8651893,
+    "altitude": 95.55182052
+  },
+  {
+    "id": 132,
+    "timestamp": 1601456556.416,
+    "latitude": 51.52112099,
+    "longitude": 5.86697868,
+    "altitude": 50.84262291
+  },
+  {
+    "id": 131,
+    "timestamp": 1601456556.661,
+    "latitude": 51.52397607,
+    "longitude": 5.86532092,
+    "altitude": 88.01111339
+  },
+  {
+    "id": 133,
+    "timestamp": 1601456557.425,
+    "latitude": 51.52118617,
+    "longitude": 5.8669949,
+    "altitude": 57.23842469
+  },
+  {
+    "id": 134,
+    "timestamp": 1601456557.705,
+    "latitude": 51.52391477,
+    "longitude": 5.86528669,
+    "altitude": 111.1172166
+  },
+  {
+    "id": 135,
+    "timestamp": 1601456558.497,
+    "latitude": 51.5212251,
+    "longitude": 5.86699118,
+    "altitude": 55.51086612
+  },
+  {
+    "id": 136,
+    "timestamp": 1601456558.628,
+    "latitude": 51.52388518,
+    "longitude": 5.865231099999999,
+    "altitude": 102.68108051
+  },
+  {
+    "id": 137,
+    "timestamp": 1601456559.483,
+    "latitude": 51.52121843,
+    "longitude": 5.86696982,
+    "altitude": 60.21808597
+  },
+  {
+    "id": 138,
+    "timestamp": 1601456559.622,
+    "latitude": 51.5239054,
+    "longitude": 5.86525674,
+    "altitude": 95.238675
+  },
+  {
+    "id": 139,
+    "timestamp": 1601456560.384,
+    "latitude": 51.52118619,
+    "longitude": 5.86696272,
+    "altitude": 62.29376928
+  },
+  {
+    "id": 140,
+    "timestamp": 1601456560.71,
+    "latitude": 51.52386424,
+    "longitude": 5.86524499,
+    "altitude": 76.76259217
+  },
+  {
+    "id": 141,
+    "timestamp": 1601456561.427,
+    "latitude": 51.5211396,
+    "longitude": 5.8669887,
+    "altitude": 68.53993512
+  },
+  {
+    "id": 142,
+    "timestamp": 1601456562.437,
+    "latitude": 51.52111054,
+    "longitude": 5.86703643,
+    "altitude": 82.75108883
+  },
+  {
+    "id": 143,
+    "timestamp": 1601456563.376,
+    "latitude": 51.52112278,
+    "longitude": 5.86702057,
+    "altitude": 78.52340424
+  },
+  {
+    "id": 144,
+    "timestamp": 1601456564.429,
+    "latitude": 51.52112764,
+    "longitude": 5.86702841,
+    "altitude": 72.11886961
+  },
+  {
+    "id": 145,
+    "timestamp": 1601456565.358,
+    "latitude": 51.52112903,
+    "longitude": 5.86707047,
+    "altitude": 67.23154664
+  },
+  {
+    "id": 146,
+    "timestamp": 1601456565.61,
+    "latitude": 51.52382569,
+    "longitude": 5.86546413,
+    "altitude": 74.16219462
+  },
+  {
+    "id": 147,
+    "timestamp": 1601456566.409,
+    "latitude": 51.52112856,
+    "longitude": 5.86713986,
+    "altitude": 63.33521389
+  },
+  {
+    "id": 148,
+    "timestamp": 1601456566.633,
+    "latitude": 51.52380352,
+    "longitude": 5.86539337,
+    "altitude": 79.73601354
+  },
+  {
+    "id": 149,
+    "timestamp": 1601456567.377,
+    "latitude": 51.52113293,
+    "longitude": 5.86722455,
+    "altitude": 62.4252894
+  },
+  {
+    "id": 151,
+    "timestamp": 1601456568.392,
+    "latitude": 51.52114026,
+    "longitude": 5.86732807,
+    "altitude": 61.66012458
+  },
+  {
+    "id": 150,
+    "timestamp": 1601456568.655,
+    "latitude": 51.52377738,
+    "longitude": 5.86537394,
+    "altitude": 65.55281643
+  },
+  {
+    "id": 153,
+    "timestamp": 1601456569.38,
+    "latitude": 51.52114783,
+    "longitude": 5.86744027,
+    "altitude": 61.39258984
+  },
+  {
+    "id": 152,
+    "timestamp": 1601456569.615,
+    "latitude": 51.52380081,
+    "longitude": 5.86536915,
+    "altitude": 58.41436783
+  },
+  {
+    "id": 155,
+    "timestamp": 1601456570.454,
+    "latitude": 51.52115821,
+    "longitude": 5.86756464,
+    "altitude": 62.04453388
+  },
+  {
+    "id": 154,
+    "timestamp": 1601456570.711,
+    "latitude": 51.52375524,
+    "longitude": 5.86543992,
+    "altitude": 62.60960219
+  },
+  {
+    "id": 156,
+    "timestamp": 1601456571.447,
+    "latitude": 51.52116379,
+    "longitude": 5.86769191,
+    "altitude": 62.93093379
+  },
+  {
+    "id": 158,
+    "timestamp": 1601456572.414,
+    "latitude": 51.52117561,
+    "longitude": 5.86781989,
+    "altitude": 63.22975542
+  },
+  {
+    "id": 157,
+    "timestamp": 1601456572.659,
+    "latitude": 51.52380483,
+    "longitude": 5.86530083,
+    "altitude": 43.64196766
+  },
+  {
+    "id": 159,
+    "timestamp": 1601456573.362,
+    "latitude": 51.52115857,
+    "longitude": 5.86796044,
+    "altitude": 65.0872707
+  },
+  {
+    "id": 160,
+    "timestamp": 1601456574.399,
+    "latitude": 51.52116526,
+    "longitude": 5.86806597,
+    "altitude": 64.73027927
+  },
+  {
+    "id": 161,
+    "timestamp": 1601456575.394,
+    "latitude": 51.52117767,
+    "longitude": 5.86812439,
+    "altitude": 65.37677378
+  },
+  {
+    "id": 162,
+    "timestamp": 1601456576.391,
+    "latitude": 51.52118953,
+    "longitude": 5.868148400000001,
+    "altitude": 71.45273496
+  },
+  {
+    "id": 163,
+    "timestamp": 1601456577.382,
+    "latitude": 51.52120833,
+    "longitude": 5.86815892,
+    "altitude": 76.27903807
+  },
+  {
+    "id": 164,
+    "timestamp": 1601456579.446,
+    "latitude": 51.52118509,
+    "longitude": 5.86816421,
+    "altitude": 73.94023469
+  },
+  {
+    "id": 165,
+    "timestamp": 1601456580.377,
+    "latitude": 51.52116786,
+    "longitude": 5.86816568,
+    "altitude": 72.86984542
+  },
+  {
+    "id": 166,
+    "timestamp": 1601456581.394,
+    "latitude": 51.52114383,
+    "longitude": 5.86813586,
+    "altitude": 68.42575759999998
+  },
+  {
+    "id": 167,
+    "timestamp": 1601456582.426,
+    "latitude": 51.52112243,
+    "longitude": 5.8680789,
+    "altitude": 64.68350632
+  },
+  {
+    "id": 168,
+    "timestamp": 1601456583.339,
+    "latitude": 51.52110481,
+    "longitude": 5.86801187,
+    "altitude": 63.18287881
+  },
+  {
+    "id": 169,
+    "timestamp": 1601456584.4,
+    "latitude": 51.52108851,
+    "longitude": 5.86791322,
+    "altitude": 62.02385451
+  },
+  {
+    "id": 170,
+    "timestamp": 1601456585.369,
+    "latitude": 51.52107114,
+    "longitude": 5.86781303,
+    "altitude": 63.02581844
+  },
+  {
+    "id": 171,
+    "timestamp": 1601456586.438,
+    "latitude": 51.52105151,
+    "longitude": 5.86769422,
+    "altitude": 62.63344994
+  },
+  {
+    "id": 172,
+    "timestamp": 1601456587.414,
+    "latitude": 51.52102401,
+    "longitude": 5.8675793,
+    "altitude": 63.51864056
+  },
+  {
+    "id": 173,
+    "timestamp": 1601456588.391,
+    "latitude": 51.52100538,
+    "longitude": 5.86744473,
+    "altitude": 62.88790831
+  },
+  {
+    "id": 174,
+    "timestamp": 1601456589.401,
+    "latitude": 51.52098735,
+    "longitude": 5.86730823,
+    "altitude": 63.90125656
+  },
+  {
+    "id": 175,
+    "timestamp": 1601456590.438,
+    "latitude": 51.52096719,
+    "longitude": 5.86716342,
+    "altitude": 63.14451261
+  },
+  {
+    "id": 176,
+    "timestamp": 1601456590.631,
+    "latitude": 51.52327408,
+    "longitude": 5.86414073,
+    "altitude": 55.50446360000001
+  },
+  {
+    "id": 177,
+    "timestamp": 1601456591.372,
+    "latitude": 51.52093398,
+    "longitude": 5.86702865,
+    "altitude": 63.36482264
+  },
+  {
+    "id": 178,
+    "timestamp": 1601456592.397,
+    "latitude": 51.5209065,
+    "longitude": 5.86687811,
+    "altitude": 62.64342858
+  },
+  {
+    "id": 179,
+    "timestamp": 1601456593.367,
+    "latitude": 51.52088229,
+    "longitude": 5.86673613,
+    "altitude": 63.12535944
+  },
+  {
+    "id": 180,
+    "timestamp": 1601456593.559,
+    "latitude": 51.52299276,
+    "longitude": 5.86372055,
+    "altitude": 61.08214150000001
+  },
+  {
+    "id": 181,
+    "timestamp": 1601456595.418,
+    "latitude": 51.5208378,
+    "longitude": 5.8664463,
+    "altitude": 62.28553801
+  },
+  {
+    "id": 182,
+    "timestamp": 1601456595.532,
+    "latitude": 51.52281359,
+    "longitude": 5.86344911,
+    "altitude": 69.83327735
+  },
+  {
+    "id": 183,
+    "timestamp": 1601456596.394,
+    "latitude": 51.52081519,
+    "longitude": 5.86630417,
+    "altitude": 61.71942852
+  },
+  {
+    "id": 184,
+    "timestamp": 1601456596.593,
+    "latitude": 51.52272992,
+    "longitude": 5.86330407,
+    "altitude": 66.78453715
+  },
+  {
+    "id": 185,
+    "timestamp": 1601456597.356,
+    "latitude": 51.52078598,
+    "longitude": 5.86616323,
+    "altitude": 59.43933164
+  },
+  {
+    "id": 186,
+    "timestamp": 1601456597.541,
+    "latitude": 51.52263443,
+    "longitude": 5.86316867,
+    "altitude": 65.46216723
+  },
+  {
+    "id": 187,
+    "timestamp": 1601456598.394,
+    "latitude": 51.52073182,
+    "longitude": 5.86603067,
+    "altitude": 60.18291668
+  },
+  {
+    "id": 188,
+    "timestamp": 1601456598.582,
+    "latitude": 51.52257281,
+    "longitude": 5.86303119,
+    "altitude": 62.91919350000001
+  },
+  {
+    "id": 189,
+    "timestamp": 1601456599.406,
+    "latitude": 51.52072782,
+    "longitude": 5.86587899,
+    "altitude": 60.43456213
+  },
+  {
+    "id": 190,
+    "timestamp": 1601456599.501,
+    "latitude": 51.5225512,
+    "longitude": 5.86291991,
+    "altitude": 59.94117731
+  },
+  {
+    "id": 191,
+    "timestamp": 1601456600.405,
+    "latitude": 51.52071544,
+    "longitude": 5.86572717,
+    "altitude": 59.44364383
+  },
+  {
+    "id": 192,
+    "timestamp": 1601456600.48,
+    "latitude": 51.52241348,
+    "longitude": 5.86276058,
+    "altitude": 64.11489527
+  },
+  {
+    "id": 193,
+    "timestamp": 1601456601.38,
+    "latitude": 51.52068635,
+    "longitude": 5.86558653,
+    "altitude": 60.51840975
+  },
+  {
+    "id": 194,
+    "timestamp": 1601456601.503,
+    "latitude": 51.52229226,
+    "longitude": 5.86261586,
+    "altitude": 70.81506079
+  },
+  {
+    "id": 195,
+    "timestamp": 1601456602.381,
+    "latitude": 51.52067119,
+    "longitude": 5.86543316,
+    "altitude": 56.28829357
+  },
+  {
+    "id": 196,
+    "timestamp": 1601456602.598,
+    "latitude": 51.52242266,
+    "longitude": 5.86252562,
+    "altitude": 67.67069361
+  },
+  {
+    "id": 197,
+    "timestamp": 1601456603.422,
+    "latitude": 51.52064809,
+    "longitude": 5.86529355,
+    "altitude": 55.90511165
+  },
+  {
+    "id": 198,
+    "timestamp": 1601456603.513,
+    "latitude": 51.52252966,
+    "longitude": 5.86244699,
+    "altitude": 63.37084286
+  },
+  {
+    "id": 199,
+    "timestamp": 1601456604.418,
+    "latitude": 51.52061339,
+    "longitude": 5.86516976,
+    "altitude": 58.59780897
+  },
+  {
+    "id": 200,
+    "timestamp": 1601456604.48,
+    "latitude": 51.52227415,
+    "longitude": 5.86224486,
+    "altitude": 59.64828869
+  },
+  {
+    "id": 201,
+    "timestamp": 1601456605.37,
+    "latitude": 51.52058841,
+    "longitude": 5.86504732,
+    "altitude": 61.82284836
+  },
+  {
+    "id": 202,
+    "timestamp": 1601456605.525,
+    "latitude": 51.5220332,
+    "longitude": 5.86207135,
+    "altitude": 55.57952548
+  },
+  {
+    "id": 203,
+    "timestamp": 1601456606.389,
+    "latitude": 51.52057395,
+    "longitude": 5.86491091,
+    "altitude": 60.22657387
+  },
+  {
+    "id": 204,
+    "timestamp": 1601456606.466,
+    "latitude": 51.52188605,
+    "longitude": 5.86193076,
+    "altitude": 54.01194853
+  },
+  {
+    "id": 205,
+    "timestamp": 1601456606.822,
+    "latitude": 51.52332126,
+    "longitude": 5.86863951,
+    "altitude": 38.94982027
+  },
+  {
+    "id": 206,
+    "timestamp": 1601456607.367,
+    "latitude": 51.52054889,
+    "longitude": 5.86478885,
+    "altitude": 59.62937376
+  },
+  {
+    "id": 207,
+    "timestamp": 1601456607.524,
+    "latitude": 51.52175558,
+    "longitude": 5.86178929,
+    "altitude": 58.14179669
+  },
+  {
+    "id": 208,
+    "timestamp": 1601456608.431,
+    "latitude": 51.52052045,
+    "longitude": 5.86467051,
+    "altitude": 60.97681115
+  },
+  {
+    "id": 209,
+    "timestamp": 1601456608.495,
+    "latitude": 51.52164471,
+    "longitude": 5.86166425,
+    "altitude": 66.30868129
+  },
+  {
+    "id": 210,
+    "timestamp": 1601456609.417,
+    "latitude": 51.52051017,
+    "longitude": 5.86454795,
+    "altitude": 60.76005759
+  },
+  {
+    "id": 211,
+    "timestamp": 1601456609.458,
+    "latitude": 51.52151902,
+    "longitude": 5.86154224,
+    "altitude": 73.86961093
+  },
+  {
+    "id": 212,
+    "timestamp": 1601456610.374,
+    "latitude": 51.52047291,
+    "longitude": 5.86443659,
+    "altitude": 55.9713683
+  },
+  {
+    "id": 213,
+    "timestamp": 1601456610.518,
+    "latitude": 51.52143316,
+    "longitude": 5.8614125,
+    "altitude": 77.16352983
+  },
+  {
+    "id": 214,
+    "timestamp": 1601456611.373,
+    "latitude": 51.52045382,
+    "longitude": 5.86431904,
+    "altitude": 56.05103489999999
+  },
+  {
+    "id": 215,
+    "timestamp": 1601456611.417,
+    "latitude": 51.52138529,
+    "longitude": 5.8612805,
+    "altitude": 71.94622269
+  },
+  {
+    "id": 216,
+    "timestamp": 1601456612.388,
+    "latitude": 51.5204284,
+    "longitude": 5.86420212,
+    "altitude": 57.20868326
+  },
+  {
+    "id": 217,
+    "timestamp": 1601456612.438,
+    "latitude": 51.52133943,
+    "longitude": 5.86113649,
+    "altitude": 65.16462179
+  },
+  {
+    "id": 218,
+    "timestamp": 1601456613.344,
+    "latitude": 51.52040062,
+    "longitude": 5.86409219,
+    "altitude": 63.42076697
+  },
+  {
+    "id": 219,
+    "timestamp": 1601456613.5,
+    "latitude": 51.52122684,
+    "longitude": 5.86100533,
+    "altitude": 62.82402689
+  },
+  {
+    "id": 220,
+    "timestamp": 1601456615.416,
+    "latitude": 51.52036232,
+    "longitude": 5.86383924,
+    "altitude": 65.84538165
+  },
+  {
+    "id": 221,
+    "timestamp": 1601456615.442,
+    "latitude": 51.52104783,
+    "longitude": 5.86074932,
+    "altitude": 60.71671384
+  },
+  {
+    "id": 222,
+    "timestamp": 1601456616.441,
+    "latitude": 51.520337,
+    "longitude": 5.86370452,
+    "altitude": 61.76276591
+  },
+  {
+    "id": 223,
+    "timestamp": 1601456616.472,
+    "latitude": 51.520974,
+    "longitude": 5.86061694,
+    "altitude": 65.42661572
+  },
+  {
+    "id": 224,
+    "timestamp": 1601456617.392,
+    "latitude": 51.52030706,
+    "longitude": 5.8635817,
+    "altitude": 63.18889061
+  },
+  {
+    "id": 225,
+    "timestamp": 1601456617.422,
+    "latitude": 51.52090548,
+    "longitude": 5.86049426,
+    "altitude": 74.05530635
+  },
+  {
+    "id": 226,
+    "timestamp": 1601456618.356,
+    "latitude": 51.52027696,
+    "longitude": 5.86345624,
+    "altitude": 65.68760986
+  },
+  {
+    "id": 227,
+    "timestamp": 1601456618.49,
+    "latitude": 51.52083706,
+    "longitude": 5.86036295,
+    "altitude": 80.0455679
+  },
+  {
+    "id": 228,
+    "timestamp": 1601456619.385,
+    "latitude": 51.52024967,
+    "longitude": 5.86333312,
+    "altitude": 70.89014634
+  },
+  {
+    "id": 229,
+    "timestamp": 1601456619.415,
+    "latitude": 51.52077546,
+    "longitude": 5.86022562,
+    "altitude": 73.10962707
+  },
+  {
+    "id": 230,
+    "timestamp": 1601456620.402,
+    "latitude": 51.52023173,
+    "longitude": 5.86319974,
+    "altitude": 67.33383402
+  },
+  {
+    "id": 231,
+    "timestamp": 1601456620.428,
+    "latitude": 51.52068611,
+    "longitude": 5.860084400000001,
+    "altitude": 65.19688167
+  },
+  {
+    "id": 232,
+    "timestamp": 1601456621.345,
+    "latitude": 51.52020441,
+    "longitude": 5.86307849,
+    "altitude": 64.68400739
+  },
+  {
+    "id": 233,
+    "timestamp": 1601456621.368,
+    "latitude": 51.52059539,
+    "longitude": 5.85995297,
+    "altitude": 60.14419455
+  },
+  {
+    "id": 234,
+    "timestamp": 1601456622.395,
+    "latitude": 51.52018695,
+    "longitude": 5.86294164,
+    "altitude": 61.47105212
+  },
+  {
+    "id": 235,
+    "timestamp": 1601456622.409,
+    "latitude": 51.52049698,
+    "longitude": 5.85981297,
+    "altitude": 54.79467655
+  },
+  {
+    "id": 236,
+    "timestamp": 1601456623.418,
+    "latitude": 51.52015734,
+    "longitude": 5.86281746,
+    "altitude": 62.55820891
+  },
+  {
+    "id": 237,
+    "timestamp": 1601456623.429,
+    "latitude": 51.52039833,
+    "longitude": 5.85967999,
+    "altitude": 54.03447142
+  },
+  {
+    "id": 238,
+    "timestamp": 1601456624.387,
+    "latitude": 51.52013493,
+    "longitude": 5.86269165,
+    "altitude": 66.19579643
+  },
+  {
+    "id": 239,
+    "timestamp": 1601456624.406,
+    "latitude": 51.52032624,
+    "longitude": 5.85954625,
+    "altitude": 57.91006554
+  },
+  {
+    "id": 240,
+    "timestamp": 1601456625.364,
+    "latitude": 51.52009861,
+    "longitude": 5.86256989,
+    "altitude": 72.58252812
+  },
+  {
+    "id": 241,
+    "timestamp": 1601456625.378,
+    "latitude": 51.52024902,
+    "longitude": 5.85941401,
+    "altitude": 71.0921671
+  },
+  {
+    "id": 243,
+    "timestamp": 1601456626.425,
+    "latitude": 51.52008322,
+    "longitude": 5.86242294,
+    "altitude": 71.79175069
+  },
+  {
+    "id": 242,
+    "timestamp": 1601456626.44,
+    "latitude": 51.52016311,
+    "longitude": 5.85928293,
+    "altitude": 78.54758088
+  },
+  {
+    "id": 244,
+    "timestamp": 1601456627.34,
+    "latitude": 51.52006688,
+    "longitude": 5.86228174,
+    "altitude": 67.22960586
+  },
+  {
+    "id": 245,
+    "timestamp": 1601456627.448,
+    "latitude": 51.52007081,
+    "longitude": 5.85916332,
+    "altitude": 88.91831558
+  },
+  {
+    "id": 246,
+    "timestamp": 1601456628.43,
+    "latitude": 51.52004783,
+    "longitude": 5.86212572,
+    "altitude": 58.58245676
+  },
+  {
+    "id": 247,
+    "timestamp": 1601456628.448,
+    "latitude": 51.5199824,
+    "longitude": 5.85903083,
+    "altitude": 90.4135179
+  },
+  {
+    "id": 248,
+    "timestamp": 1601456629.416,
+    "latitude": 51.52002533,
+    "longitude": 5.8619943,
+    "altitude": 53.52867203
+  },
+  {
+    "id": 249,
+    "timestamp": 1601456629.416,
+    "latitude": 51.51988847,
+    "longitude": 5.85889416,
+    "altitude": 87.32448971
+  },
+  {
+    "id": 250,
+    "timestamp": 1601456630.427,
+    "latitude": 51.51998648,
+    "longitude": 5.86186933,
+    "altitude": 48.65297031
+  },
+  {
+    "id": 251,
+    "timestamp": 1601456630.427,
+    "latitude": 51.51979919,
+    "longitude": 5.85874358,
+    "altitude": 77.60086597
+  },
+  {
+    "id": 252,
+    "timestamp": 1601456631.373,
+    "latitude": 51.51995092,
+    "longitude": 5.8617496,
+    "altitude": 50.24341959
+  },
+  {
+    "id": 253,
+    "timestamp": 1601456631.373,
+    "latitude": 51.51972628,
+    "longitude": 5.85860305,
+    "altitude": 71.66953664
+  },
+  {
+    "id": 254,
+    "timestamp": 1601456632.422,
+    "latitude": 51.51993577,
+    "longitude": 5.86161444,
+    "altitude": 53.4319719
+  },
+  {
+    "id": 255,
+    "timestamp": 1601456632.422,
+    "latitude": 51.51965005,
+    "longitude": 5.85845077,
+    "altitude": 62.45419436
+  },
+  {
+    "id": 256,
+    "timestamp": 1601456633.372,
+    "latitude": 51.51990106,
+    "longitude": 5.86150279,
+    "altitude": 62.62311709
+  },
+  {
+    "id": 257,
+    "timestamp": 1601456633.372,
+    "latitude": 51.51956678,
+    "longitude": 5.85831612,
+    "altitude": 55.64665752
+  },
+  {
+    "id": 258,
+    "timestamp": 1601456634.371,
+    "latitude": 51.51946884,
+    "longitude": 5.85818315,
+    "altitude": 49.75679711
+  },
+  {
+    "id": 259,
+    "timestamp": 1601456634.371,
+    "latitude": 51.51987036,
+    "longitude": 5.861387799999998,
+    "altitude": 69.88878181
+  },
+  {
+    "id": 260,
+    "timestamp": 1601456635.375,
+    "latitude": 51.51984749,
+    "longitude": 5.86126737,
+    "altitude": 77.36378775
+  },
+  {
+    "id": 261,
+    "timestamp": 1601456635.375,
+    "latitude": 51.51940124,
+    "longitude": 5.85804033,
+    "altitude": 47.38473036
+  },
+  {
+    "id": 262,
+    "timestamp": 1601456636.424,
+    "latitude": 51.51983264,
+    "longitude": 5.86111892,
+    "altitude": 71.49864666
+  },
+  {
+    "id": 263,
+    "timestamp": 1601456636.424,
+    "latitude": 51.51932571,
+    "longitude": 5.85790696,
+    "altitude": 43.06258334
+  },
+  {
+    "id": 264,
+    "timestamp": 1601456637.349,
+    "latitude": 51.51981038,
+    "longitude": 5.86098125,
+    "altitude": 65.18039709
+  },
+  {
+    "id": 265,
+    "timestamp": 1601456637.349,
+    "latitude": 51.51922383,
+    "longitude": 5.8578278,
+    "altitude": 41.93464841
+  },
+  {
+    "id": 266,
+    "timestamp": 1601456638.384,
+    "latitude": 51.51978688,
+    "longitude": 5.86082475,
+    "altitude": 55.16178876
+  },
+  {
+    "id": 267,
+    "timestamp": 1601456638.384,
+    "latitude": 51.51915648,
+    "longitude": 5.8577653,
+    "altitude": 38.36249482
+  },
+  {
+    "id": 269,
+    "timestamp": 1601456639.36,
+    "latitude": 51.51899716,
+    "longitude": 5.85780034,
+    "altitude": 38.72997517
+  },
+  {
+    "id": 268,
+    "timestamp": 1601456639.374,
+    "latitude": 51.51974947,
+    "longitude": 5.86068137,
+    "altitude": 48.6186334
+  },
+  {
+    "id": 271,
+    "timestamp": 1601456640.369,
+    "latitude": 51.51858403,
+    "longitude": 5.85798825,
+    "altitude": 53.54932723
+  },
+  {
+    "id": 270,
+    "timestamp": 1601456640.408,
+    "latitude": 51.51972167,
+    "longitude": 5.86052736,
+    "altitude": 41.3998321
+  },
+  {
+    "id": 272,
+    "timestamp": 1601456641.416,
+    "latitude": 51.51967702,
+    "longitude": 5.86038783,
+    "altitude": 39.57324968
+  },
+  {
+    "id": 274,
+    "timestamp": 1601456642.339,
+    "latitude": 51.51815988,
+    "longitude": 5.85800067,
+    "altitude": 71.04505845
+  },
+  {
+    "id": 273,
+    "timestamp": 1601456642.399,
+    "latitude": 51.51963808,
+    "longitude": 5.86024867,
+    "altitude": 37.31109082
+  },
+  {
+    "id": 275,
+    "timestamp": 1601456643.349,
+    "latitude": 51.51959958,
+    "longitude": 5.86011395,
+    "altitude": 39.62066745
+  },
+  {
+    "id": 276,
+    "timestamp": 1601456653.371,
+    "latitude": 51.51852546,
+    "longitude": 5.85655059,
+    "altitude": 52.27387209
+  },
+  {
+    "id": 277,
+    "timestamp": 1601456654.39,
+    "latitude": 51.51843136,
+    "longitude": 5.85641848,
+    "altitude": 51.52735784
+  },
+  {
+    "id": 278,
+    "timestamp": 1601456655.324,
+    "latitude": 51.51832073,
+    "longitude": 5.85630539,
+    "altitude": 57.30568837
+  },
+  {
+    "id": 279,
+    "timestamp": 1601456656.378,
+    "latitude": 51.51822275,
+    "longitude": 5.8561723,
+    "altitude": 61.84268397
+  },
+  {
+    "id": 280,
+    "timestamp": 1601456657.335,
+    "latitude": 51.51809381,
+    "longitude": 5.85607136,
+    "altitude": 69.79855013
+  },
+  {
+    "id": 281,
+    "timestamp": 1601456658.387,
+    "latitude": 51.51796203,
+    "longitude": 5.85596034,
+    "altitude": 77.27880953
+  },
+  {
+    "id": 282,
+    "timestamp": 1601456659.379,
+    "latitude": 51.5178549,
+    "longitude": 5.85584823,
+    "altitude": 90.51727411
+  },
+  {
+    "id": 283,
+    "timestamp": 1601456660.39,
+    "latitude": 51.51776477,
+    "longitude": 5.85572554,
+    "altitude": 99.79117376
+  },
+  {
+    "id": 284,
+    "timestamp": 1601456661.305,
+    "latitude": 51.51765523,
+    "longitude": 5.8556254,
+    "altitude": 108.95429572
+  },
+  {
+    "id": 285,
+    "timestamp": 1601456662.316,
+    "latitude": 51.51755606,
+    "longitude": 5.85549972,
+    "altitude": 115.04723147
+  },
+  {
+    "id": 286,
+    "timestamp": 1601456663.31,
+    "latitude": 51.51746592,
+    "longitude": 5.85536508,
+    "altitude": 115.20126538
+  },
+  {
+    "id": 287,
+    "timestamp": 1601456664.401,
+    "latitude": 51.5173779,
+    "longitude": 5.85522018,
+    "altitude": 114.16230714
+  },
+  {
+    "id": 288,
+    "timestamp": 1601456665.35,
+    "latitude": 51.51731599,
+    "longitude": 5.85506347,
+    "altitude": 103.7405392
+  },
+  {
+    "id": 289,
+    "timestamp": 1601456666.308,
+    "latitude": 51.51726428,
+    "longitude": 5.85489513,
+    "altitude": 94.66076214
+  },
+  {
+    "id": 290,
+    "timestamp": 1601456667.329,
+    "latitude": 51.51720378,
+    "longitude": 5.85472452,
+    "altitude": 83.86572198
+  },
+  {
+    "id": 291,
+    "timestamp": 1601456668.307,
+    "latitude": 51.51714064,
+    "longitude": 5.85456848,
+    "altitude": 72.54471298
+  },
+  {
+    "id": 292,
+    "timestamp": 1601456669.396,
+    "latitude": 51.51712411,
+    "longitude": 5.85437775,
+    "altitude": 68.65445877
+  },
+  {
+    "id": 293,
+    "timestamp": 1601456670.387,
+    "latitude": 51.51706144,
+    "longitude": 5.85423807,
+    "altitude": 61.23278972
+  },
+  {
+    "id": 294,
+    "timestamp": 1601456671.344,
+    "latitude": 51.51698797,
+    "longitude": 5.85411098,
+    "altitude": 56.51547448
+  },
+  {
+    "id": 295,
+    "timestamp": 1601456672.308,
+    "latitude": 51.51690678,
+    "longitude": 5.85398547,
+    "altitude": 51.8374342
+  },
+  {
+    "id": 296,
+    "timestamp": 1601456673.324,
+    "latitude": 51.51682819,
+    "longitude": 5.85385477,
+    "altitude": 50.41633813
+  },
+  {
+    "id": 297,
+    "timestamp": 1601456674.317,
+    "latitude": 51.51675214,
+    "longitude": 5.85372499,
+    "altitude": 46.80011587
+  },
+  {
+    "id": 298,
+    "timestamp": 1601456675.366,
+    "latitude": 51.51662447,
+    "longitude": 5.85362644,
+    "altitude": 48.85639079
+  },
+  {
+    "id": 299,
+    "timestamp": 1601456676.346,
+    "latitude": 51.51651173,
+    "longitude": 5.85352468,
+    "altitude": 48.56032207
+  },
+  {
+    "id": 300,
+    "timestamp": 1601456677.326,
+    "latitude": 51.51639271,
+    "longitude": 5.85342458,
+    "altitude": 50.43245905
+  },
+  {
+    "id": 301,
+    "timestamp": 1601456678.382,
+    "latitude": 51.516291,
+    "longitude": 5.85330079,
+    "altitude": 50.26300829
+  },
+  {
+    "id": 302,
+    "timestamp": 1601456679.294,
+    "latitude": 51.51618626,
+    "longitude": 5.85319657,
+    "altitude": 54.49729914
+  },
+  {
+    "id": 303,
+    "timestamp": 1601456680.359,
+    "latitude": 51.51607624,
+    "longitude": 5.85307659,
+    "altitude": 58.36910984
+  },
+  {
+    "id": 304,
+    "timestamp": 1601456681.299,
+    "latitude": 51.51598058,
+    "longitude": 5.85296409,
+    "altitude": 65.81703101
+  },
+  {
+    "id": 305,
+    "timestamp": 1601456682.294,
+    "latitude": 51.5158916,
+    "longitude": 5.85283585,
+    "altitude": 71.36690419
+  },
+  {
+    "id": 306,
+    "timestamp": 1601456683.344,
+    "latitude": 51.51579806,
+    "longitude": 5.85270731,
+    "altitude": 77.37160554
+  },
+  {
+    "id": 307,
+    "timestamp": 1601456684.356,
+    "latitude": 51.51572233,
+    "longitude": 5.85257042,
+    "altitude": 82.2884893
+  },
+  {
+    "id": 308,
+    "timestamp": 1601456686.294,
+    "latitude": 51.51556292,
+    "longitude": 5.85230802,
+    "altitude": 100.25549974
+  },
+  {
+    "id": 309,
+    "timestamp": 1601456687.273,
+    "latitude": 51.51549625,
+    "longitude": 5.85216676,
+    "altitude": 116.71419337
+  },
+  {
+    "id": 310,
+    "timestamp": 1601456688.349,
+    "latitude": 51.51543882,
+    "longitude": 5.85201238,
+    "altitude": 127.8483847
+  },
+  {
+    "id": 311,
+    "timestamp": 1601456689.32,
+    "latitude": 51.51537395,
+    "longitude": 5.85187311,
+    "altitude": 130.32711862
+  },
+  {
+    "id": 312,
+    "timestamp": 1601456690.317,
+    "latitude": 51.51529937,
+    "longitude": 5.85171892,
+    "altitude": 123.0390668
+  },
+  {
+    "id": 313,
+    "timestamp": 1601456691.289,
+    "latitude": 51.51522665,
+    "longitude": 5.85157193,
+    "altitude": 116.58320894
+  },
+  {
+    "id": 314,
+    "timestamp": 1601456692.341,
+    "latitude": 51.51514715,
+    "longitude": 5.85141046,
+    "altitude": 103.20574059
+  },
+  {
+    "id": 315,
+    "timestamp": 1601456693.296,
+    "latitude": 51.51504593,
+    "longitude": 5.85129276,
+    "altitude": 94.01158689
+  },
+  {
+    "id": 316,
+    "timestamp": 1601456694.344,
+    "latitude": 51.51494705,
+    "longitude": 5.85115655,
+    "altitude": 80.92227238
+  },
+  {
+    "id": 317,
+    "timestamp": 1601456695.328,
+    "latitude": 51.51483361,
+    "longitude": 5.85105383,
+    "altitude": 73.66782683
+  },
+  {
+    "id": 318,
+    "timestamp": 1601456696.308,
+    "latitude": 51.51478567,
+    "longitude": 5.85089266,
+    "altitude": 63.83305493
+  },
+  {
+    "id": 319,
+    "timestamp": 1601456697.284,
+    "latitude": 51.5146744,
+    "longitude": 5.85078679,
+    "altitude": 56.71203195
+  },
+  {
+    "id": 320,
+    "timestamp": 1601456698.338,
+    "latitude": 51.51462046,
+    "longitude": 5.85062472,
+    "altitude": 49.17083857
+  },
+  {
+    "id": 321,
+    "timestamp": 1601456699.335,
+    "latitude": 51.51453375,
+    "longitude": 5.85050364,
+    "altitude": 47.69313083
+  },
+  {
+    "id": 322,
+    "timestamp": 1601456700.29,
+    "latitude": 51.51441644,
+    "longitude": 5.85041314,
+    "altitude": 40.73227471
+  },
+  {
+    "id": 323,
+    "timestamp": 1601456701.295,
+    "latitude": 51.51435054,
+    "longitude": 5.85029483,
+    "altitude": 37.7884156
+  },
+  {
+    "id": 324,
+    "timestamp": 1601456702.323,
+    "latitude": 51.51425114,
+    "longitude": 5.85024989,
+    "altitude": 35.09596334
+  },
+  {
+    "id": 325,
+    "timestamp": 1601456792.901,
+    "latitude": 51.52769886,
+    "longitude": 5.86954887,
+    "altitude": 40.34483885
+  },
+  {
+    "id": 326,
+    "timestamp": 1601456794.948,
+    "latitude": 51.52761561,
+    "longitude": 5.86920477,
+    "altitude": 37.40265319
+  },
+  {
+    "id": 327,
+    "timestamp": 1601456795.96,
+    "latitude": 51.52740988,
+    "longitude": 5.86950645,
+    "altitude": 34.80863269
+  },
+  {
+    "id": 328,
+    "timestamp": 1601456797.954,
+    "latitude": 51.52718815,
+    "longitude": 5.86971863,
+    "altitude": 33.99778399
+  },
+  {
+    "id": 329,
+    "timestamp": 1601456843.365,
+    "latitude": 51.51960183,
+    "longitude": 5.85903613,
+    "altitude": 42.56825954
+  },
+  {
+    "id": 330,
+    "timestamp": 1601456844.405,
+    "latitude": 51.51963139,
+    "longitude": 5.85913501,
+    "altitude": 43.21005929
+  },
+  {
+    "id": 331,
+    "timestamp": 1601456845.365,
+    "latitude": 51.51965115,
+    "longitude": 5.859243,
+    "altitude": 43.63102663
+  },
+  {
+    "id": 332,
+    "timestamp": 1601456846.393,
+    "latitude": 51.51967968,
+    "longitude": 5.85935573,
+    "altitude": 41.69075262
+  },
+  {
+    "id": 333,
+    "timestamp": 1601456847.412,
+    "latitude": 51.51969962,
+    "longitude": 5.8594748,
+    "altitude": 43.81727036
+  },
+  {
+    "id": 334,
+    "timestamp": 1601456848.394,
+    "latitude": 51.51972649,
+    "longitude": 5.85959036,
+    "altitude": 42.59655395
+  },
+  {
+    "id": 335,
+    "timestamp": 1601456849.433,
+    "latitude": 51.51974995,
+    "longitude": 5.8597151,
+    "altitude": 45.00236094
+  },
+  {
+    "id": 336,
+    "timestamp": 1601456850.479,
+    "latitude": 51.51976684,
+    "longitude": 5.85984363,
+    "altitude": 47.82624833
+  },
+  {
+    "id": 337,
+    "timestamp": 1601456851.436,
+    "latitude": 51.51977231,
+    "longitude": 5.85997386,
+    "altitude": 64.43756822
+  },
+  {
+    "id": 338,
+    "timestamp": 1601456852.376,
+    "latitude": 51.51977416,
+    "longitude": 5.86011997,
+    "altitude": 74.34139827
+  },
+  {
+    "id": 339,
+    "timestamp": 1601456853.379,
+    "latitude": 51.51957421,
+    "longitude": 5.86036055,
+    "altitude": 81.78562855
+  },
+  {
+    "id": 340,
+    "timestamp": 1601456854.437,
+    "latitude": 51.51967429,
+    "longitude": 5.8604556,
+    "altitude": 75.61351227
+  },
+  {
+    "id": 341,
+    "timestamp": 1601456855.428,
+    "latitude": 51.51975902,
+    "longitude": 5.86056787,
+    "altitude": 69.06638548
+  },
+  {
+    "id": 342,
+    "timestamp": 1601456856.402,
+    "latitude": 51.5198399,
+    "longitude": 5.86068583,
+    "altitude": 60.79472268
+  },
+  {
+    "id": 343,
+    "timestamp": 1601456857.413,
+    "latitude": 51.51989538,
+    "longitude": 5.86082142,
+    "altitude": 54.65999182
+  },
+  {
+    "id": 344,
+    "timestamp": 1601456858.434,
+    "latitude": 51.51994089,
+    "longitude": 5.86095783,
+    "altitude": 47.88695099
+  },
+  {
+    "id": 345,
+    "timestamp": 1601456859.378,
+    "latitude": 51.51997137,
+    "longitude": 5.86109551,
+    "altitude": 44.92267751
+  },
+  {
+    "id": 346,
+    "timestamp": 1601456860.385,
+    "latitude": 51.52000017,
+    "longitude": 5.86123794,
+    "altitude": 42.18404714
+  },
+  {
+    "id": 347,
+    "timestamp": 1601456861.426,
+    "latitude": 51.52001947,
+    "longitude": 5.86138013,
+    "altitude": 46.41600391
+  },
+  {
+    "id": 348,
+    "timestamp": 1601456862.407,
+    "latitude": 51.52007258,
+    "longitude": 5.86150189,
+    "altitude": 54.69349877
+  },
+  {
+    "id": 349,
+    "timestamp": 1601456863.41,
+    "latitude": 51.52007668,
+    "longitude": 5.86165023,
+    "altitude": 67.1206661
+  },
+  {
+    "id": 350,
+    "timestamp": 1601456864.46,
+    "latitude": 51.52009572,
+    "longitude": 5.86179393,
+    "altitude": 74.19383662
+  },
+  {
+    "id": 351,
+    "timestamp": 1601456865.434,
+    "latitude": 51.52010938,
+    "longitude": 5.86192498,
+    "altitude": 74.18495101
+  },
+  {
+    "id": 352,
+    "timestamp": 1601456866.441,
+    "latitude": 51.52012815,
+    "longitude": 5.86205042,
+    "altitude": 68.61780112
+  },
+  {
+    "id": 353,
+    "timestamp": 1601456867.431,
+    "latitude": 51.52013682,
+    "longitude": 5.86218169,
+    "altitude": 64.35611878
+  },
+  {
+    "id": 354,
+    "timestamp": 1601456868.461,
+    "latitude": 51.52015591,
+    "longitude": 5.86230704,
+    "altitude": 57.47915081
+  },
+  {
+    "id": 355,
+    "timestamp": 1601456869.402,
+    "latitude": 51.52016974,
+    "longitude": 5.86243494,
+    "altitude": 56.154071
+  },
+  {
+    "id": 356,
+    "timestamp": 1601456870.475,
+    "latitude": 51.5201941,
+    "longitude": 5.86256681,
+    "altitude": 52.73028093
+  },
+  {
+    "id": 357,
+    "timestamp": 1601456871.426,
+    "latitude": 51.52021983,
+    "longitude": 5.86269194,
+    "altitude": 55.56916254
+  },
+  {
+    "id": 358,
+    "timestamp": 1601456872.378,
+    "latitude": 51.52024573,
+    "longitude": 5.86282546,
+    "altitude": 61.73831502
+  },
+  {
+    "id": 359,
+    "timestamp": 1601456874.452,
+    "latitude": 51.52026865,
+    "longitude": 5.86311751,
+    "altitude": 64.83906053
+  },
+  {
+    "id": 360,
+    "timestamp": 1601456875.376,
+    "latitude": 51.52029464,
+    "longitude": 5.86324749,
+    "altitude": 64.6859965
+  },
+  {
+    "id": 361,
+    "timestamp": 1601456876.4,
+    "latitude": 51.52033243,
+    "longitude": 5.863379599999999,
+    "altitude": 61.55910434
+  },
+  {
+    "id": 362,
+    "timestamp": 1601456877.403,
+    "latitude": 51.52035892,
+    "longitude": 5.86351634,
+    "altitude": 61.65692866
+  },
+  {
+    "id": 363,
+    "timestamp": 1601456878.406,
+    "latitude": 51.52037826,
+    "longitude": 5.8636578,
+    "altitude": 61.64185536
+  },
+  {
+    "id": 364,
+    "timestamp": 1601456879.434,
+    "latitude": 51.52039688,
+    "longitude": 5.8637988,
+    "altitude": 66.42364624
+  },
+  {
+    "id": 365,
+    "timestamp": 1601456880.393,
+    "latitude": 51.52024054,
+    "longitude": 5.86400624,
+    "altitude": 66.29865846
+  },
+  {
+    "id": 366,
+    "timestamp": 1601456880.393,
+    "latitude": 51.51833018,
+    "longitude": 5.856504,
+    "altitude": 53.35346462
+  },
+  {
+    "id": 367,
+    "timestamp": 1601456881.342,
+    "latitude": 51.51844074,
+    "longitude": 5.85662974,
+    "altitude": 53.58561625
+  },
+  {
+    "id": 368,
+    "timestamp": 1601456881.461,
+    "latitude": 51.52034329,
+    "longitude": 5.86410302,
+    "altitude": 63.21198181
+  },
+  {
+    "id": 369,
+    "timestamp": 1601456882.407,
+    "latitude": 51.51855028,
+    "longitude": 5.85676869,
+    "altitude": 55.17823546
+  },
+  {
+    "id": 370,
+    "timestamp": 1601456882.425,
+    "latitude": 51.52043499,
+    "longitude": 5.86420349,
+    "altitude": 60.22041272
+  },
+  {
+    "id": 371,
+    "timestamp": 1601456883.429,
+    "latitude": 51.51863482,
+    "longitude": 5.85691096,
+    "altitude": 61.78893222
+  },
+  {
+    "id": 372,
+    "timestamp": 1601456883.442,
+    "latitude": 51.52049442,
+    "longitude": 5.86433331,
+    "altitude": 64.52301741
+  },
+  {
+    "id": 373,
+    "timestamp": 1601456884.442,
+    "latitude": 51.51871669,
+    "longitude": 5.85705376,
+    "altitude": 64.96059139
+  },
+  {
+    "id": 374,
+    "timestamp": 1601456884.454,
+    "latitude": 51.52055022,
+    "longitude": 5.86446258,
+    "altitude": 65.17039814
+  },
+  {
+    "id": 375,
+    "timestamp": 1601456885.397,
+    "latitude": 51.51905623,
+    "longitude": 5.85707516,
+    "altitude": 81.65675343
+  },
+  {
+    "id": 376,
+    "timestamp": 1601456885.397,
+    "latitude": 51.52058579999999,
+    "longitude": 5.86459267,
+    "altitude": 61.25369924
+  },
+  {
+    "id": 377,
+    "timestamp": 1601456886.426,
+    "latitude": 51.5190068,
+    "longitude": 5.85729451,
+    "altitude": 92.25360511
+  },
+  {
+    "id": 378,
+    "timestamp": 1601456886.445,
+    "latitude": 51.52059563,
+    "longitude": 5.86474299,
+    "altitude": 58.66696591
+  },
+  {
+    "id": 379,
+    "timestamp": 1601456887.366,
+    "latitude": 51.51895063,
+    "longitude": 5.85751549,
+    "altitude": 99.94586681
+  },
+  {
+    "id": 380,
+    "timestamp": 1601456887.38,
+    "latitude": 51.52060522,
+    "longitude": 5.86488691,
+    "altitude": 61.58597285
+  },
+  {
+    "id": 382,
+    "timestamp": 1601456888.439,
+    "latitude": 51.51897273,
+    "longitude": 5.85768456,
+    "altitude": 90.92443154
+  },
+  {
+    "id": 381,
+    "timestamp": 1601456888.454,
+    "latitude": 51.52062969,
+    "longitude": 5.86503125,
+    "altitude": 60.19354317
+  },
+  {
+    "id": 383,
+    "timestamp": 1601456889.427,
+    "latitude": 51.51904721,
+    "longitude": 5.85782958,
+    "altitude": 87.87602218
+  },
+  {
+    "id": 384,
+    "timestamp": 1601456889.44,
+    "latitude": 51.52065099,
+    "longitude": 5.86516931,
+    "altitude": 59.65769952
+  },
+  {
+    "id": 385,
+    "timestamp": 1601456890.453,
+    "latitude": 51.51912565,
+    "longitude": 5.85796657,
+    "altitude": 75.7272219
+  },
+  {
+    "id": 386,
+    "timestamp": 1601456890.453,
+    "latitude": 51.52066904,
+    "longitude": 5.86531238,
+    "altitude": 59.65648807
+  },
+  {
+    "id": 387,
+    "timestamp": 1601456891.383,
+    "latitude": 51.51922975,
+    "longitude": 5.85809017,
+    "altitude": 66.33345832
+  },
+  {
+    "id": 388,
+    "timestamp": 1601456891.383,
+    "latitude": 51.52068586,
+    "longitude": 5.86545604,
+    "altitude": 60.96067977
+  },
+  {
+    "id": 389,
+    "timestamp": 1601456892.475,
+    "latitude": 51.51936241,
+    "longitude": 5.85821226,
+    "altitude": 53.35589091
+  },
+  {
+    "id": 390,
+    "timestamp": 1601456892.475,
+    "latitude": 51.52071639,
+    "longitude": 5.86559438,
+    "altitude": 56.13829257
+  },
+  {
+    "id": 391,
+    "timestamp": 1601456893.434,
+    "latitude": 51.51946662,
+    "longitude": 5.85833738,
+    "altitude": 49.61915272
+  },
+  {
+    "id": 392,
+    "timestamp": 1601456893.434,
+    "latitude": 51.52077457,
+    "longitude": 5.86571725,
+    "altitude": 57.56908884
+  },
+  {
+    "id": 393,
+    "timestamp": 1601456894.43,
+    "latitude": 51.52078564,
+    "longitude": 5.86586009,
+    "altitude": 58.5766062
+  },
+  {
+    "id": 394,
+    "timestamp": 1601456894.43,
+    "latitude": 51.51961124,
+    "longitude": 5.85845608,
+    "altitude": 46.79368375
+  },
+  {
+    "id": 395,
+    "timestamp": 1601456895.441,
+    "latitude": 51.51970145,
+    "longitude": 5.85859811,
+    "altitude": 47.22823261
+  },
+  {
+    "id": 396,
+    "timestamp": 1601456895.441,
+    "latitude": 51.52079977,
+    "longitude": 5.86599716,
+    "altitude": 58.06512915
+  },
+  {
+    "id": 397,
+    "timestamp": 1601456896.381,
+    "latitude": 51.51978706,
+    "longitude": 5.85873311,
+    "altitude": 45.96074713
+  },
+  {
+    "id": 398,
+    "timestamp": 1601456896.381,
+    "latitude": 51.52082086,
+    "longitude": 5.86612724,
+    "altitude": 58.89048646
+  },
+  {
+    "id": 399,
+    "timestamp": 1601456897.427,
+    "latitude": 51.51983735,
+    "longitude": 5.85890495,
+    "altitude": 49.51335323
+  },
+  {
+    "id": 400,
+    "timestamp": 1601456897.427,
+    "latitude": 51.52083334,
+    "longitude": 5.86626733,
+    "altitude": 60.75544925
+  },
+  {
+    "id": 401,
+    "timestamp": 1601456898.449,
+    "latitude": 51.51989036,
+    "longitude": 5.85906154,
+    "altitude": 48.50497743
+  },
+  {
+    "id": 402,
+    "timestamp": 1601456898.449,
+    "latitude": 51.52086273,
+    "longitude": 5.86638435,
+    "altitude": 57.0914913
+  },
+  {
+    "id": 403,
+    "timestamp": 1601456899.446,
+    "latitude": 51.51993408,
+    "longitude": 5.85919407,
+    "altitude": 56.55993263
+  },
+  {
+    "id": 404,
+    "timestamp": 1601456899.446,
+    "latitude": 51.52088169,
+    "longitude": 5.86651361,
+    "altitude": 59.50001428
+  },
+  {
+    "id": 405,
+    "timestamp": 1601456900.425,
+    "latitude": 51.51996368,
+    "longitude": 5.85909266,
+    "altitude": 41.13888844
+  },
+  {
+    "id": 406,
+    "timestamp": 1601456900.425,
+    "latitude": 51.5209406,
+    "longitude": 5.86662732,
+    "altitude": 59.29432467
+  },
+  {
+    "id": 408,
+    "timestamp": 1601456901.379,
+    "latitude": 51.52094822,
+    "longitude": 5.86675962,
+    "altitude": 60.3623159
+  },
+  {
+    "id": 407,
+    "timestamp": 1601456901.391,
+    "latitude": 51.5201162,
+    "longitude": 5.85932121,
+    "altitude": 44.96019566
+  },
+  {
+    "id": 410,
+    "timestamp": 1601456902.392,
+    "latitude": 51.52096408,
+    "longitude": 5.8668891,
+    "altitude": 60.04839058
+  },
+  {
+    "id": 409,
+    "timestamp": 1601456902.413,
+    "latitude": 51.52027599,
+    "longitude": 5.85954053,
+    "altitude": 49.62652031
+  },
+  {
+    "id": 411,
+    "timestamp": 1601456903.401,
+    "latitude": 51.52098588,
+    "longitude": 5.86701572,
+    "altitude": 61.38776637
+  },
+  {
+    "id": 412,
+    "timestamp": 1601456904.388,
+    "latitude": 51.52101697,
+    "longitude": 5.86713268,
+    "altitude": 60.97852026
+  },
+  {
+    "id": 414,
+    "timestamp": 1601456905.367,
+    "latitude": 51.52103384,
+    "longitude": 5.867256299999998,
+    "altitude": 61.20776652
+  },
+  {
+    "id": 413,
+    "timestamp": 1601456905.5,
+    "latitude": 51.52083286,
+    "longitude": 5.86013899,
+    "altitude": 48.0819866
+  },
+  {
+    "id": 415,
+    "timestamp": 1601456906.461,
+    "latitude": 51.52106965,
+    "longitude": 5.86737635,
+    "altitude": 60.59240808
+  },
+  {
+    "id": 417,
+    "timestamp": 1601456907.444,
+    "latitude": 51.52108939,
+    "longitude": 5.86749933,
+    "altitude": 61.72404278
+  },
+  {
+    "id": 416,
+    "timestamp": 1601456907.461,
+    "latitude": 51.52099529,
+    "longitude": 5.86056642,
+    "altitude": 48.74814887
+  },
+  {
+    "id": 419,
+    "timestamp": 1601456908.41,
+    "latitude": 51.52111710000001,
+    "longitude": 5.86761341,
+    "altitude": 60.26733444
+  },
+  {
+    "id": 418,
+    "timestamp": 1601456908.519,
+    "latitude": 51.52101159,
+    "longitude": 5.86060063,
+    "altitude": 57.62673989
+  },
+  {
+    "id": 421,
+    "timestamp": 1601456909.491,
+    "latitude": 51.52111552,
+    "longitude": 5.86773159,
+    "altitude": 61.6357517
+  },
+  {
+    "id": 420,
+    "timestamp": 1601456909.503,
+    "latitude": 51.52103291,
+    "longitude": 5.86083882,
+    "altitude": 58.67247647
+  },
+  {
+    "id": 423,
+    "timestamp": 1601456910.423,
+    "latitude": 51.52112331,
+    "longitude": 5.86778745,
+    "altitude": 61.60430222
+  },
+  {
+    "id": 422,
+    "timestamp": 1601456910.445,
+    "latitude": 51.52104886,
+    "longitude": 5.86081971,
+    "altitude": 56.66852512
+  },
+  {
+    "id": 425,
+    "timestamp": 1601456911.399,
+    "latitude": 51.52114238,
+    "longitude": 5.86779294,
+    "altitude": 60.87881823
+  },
+  {
+    "id": 424,
+    "timestamp": 1601456911.515,
+    "latitude": 51.52107709,
+    "longitude": 5.86086883,
+    "altitude": 55.64194264
+  },
+  {
+    "id": 427,
+    "timestamp": 1601456912.45,
+    "latitude": 51.52115851,
+    "longitude": 5.86780791,
+    "altitude": 72.25030191
+  },
+  {
+    "id": 426,
+    "timestamp": 1601456912.464,
+    "latitude": 51.52104392,
+    "longitude": 5.86107715,
+    "altitude": 53.09780344
+  },
+  {
+    "id": 428,
+    "timestamp": 1601456913.47,
+    "latitude": 51.52101106,
+    "longitude": 5.86133047,
+    "altitude": 54.65986155
+  },
+  {
+    "id": 430,
+    "timestamp": 1601456914.452,
+    "latitude": 51.52116233,
+    "longitude": 5.86779454,
+    "altitude": 66.98934870000001
+  },
+  {
+    "id": 429,
+    "timestamp": 1601456914.485,
+    "latitude": 51.52120347,
+    "longitude": 5.86135815,
+    "altitude": 56.72286948
+  },
+  {
+    "id": 431,
+    "timestamp": 1601456915.397,
+    "latitude": 51.52116116,
+    "longitude": 5.86782988,
+    "altitude": 64.27787714
+  },
+  {
+    "id": 432,
+    "timestamp": 1601456915.522,
+    "latitude": 51.52137076,
+    "longitude": 5.86143817,
+    "altitude": 67.83456909
+  },
+  {
+    "id": 434,
+    "timestamp": 1601456916.442,
+    "latitude": 51.5211466,
+    "longitude": 5.86789964,
+    "altitude": 63.19743355
+  },
+  {
+    "id": 433,
+    "timestamp": 1601456916.474,
+    "latitude": 51.52144268,
+    "longitude": 5.86176241,
+    "altitude": 66.24505311
+  },
+  {
+    "id": 436,
+    "timestamp": 1601456917.455,
+    "latitude": 51.52113724,
+    "longitude": 5.86797113,
+    "altitude": 61.79605294
+  },
+  {
+    "id": 435,
+    "timestamp": 1601456917.493,
+    "latitude": 51.52163363,
+    "longitude": 5.86202014,
+    "altitude": 71.48911022
+  },
+  {
+    "id": 438,
+    "timestamp": 1601456918.499,
+    "latitude": 51.52114462,
+    "longitude": 5.86804236,
+    "altitude": 60.62214405
+  },
+  {
+    "id": 437,
+    "timestamp": 1601456918.547,
+    "latitude": 51.52175020000001,
+    "longitude": 5.86214731,
+    "altitude": 75.69531605
+  },
+  {
+    "id": 440,
+    "timestamp": 1601456919.433,
+    "latitude": 51.52113371,
+    "longitude": 5.86812183,
+    "altitude": 61.05074786
+  },
+  {
+    "id": 439,
+    "timestamp": 1601456919.474,
+    "latitude": 51.5216244,
+    "longitude": 5.86221461,
+    "altitude": 60.65904936
+  },
+  {
+    "id": 442,
+    "timestamp": 1601456920.436,
+    "latitude": 51.52113891,
+    "longitude": 5.86818525,
+    "altitude": 60.7562912
+  },
+  {
+    "id": 441,
+    "timestamp": 1601456920.481,
+    "latitude": 51.52152772,
+    "longitude": 5.86232036,
+    "altitude": 51.30534447
+  },
+  {
+    "id": 443,
+    "timestamp": 1601456921.405,
+    "latitude": 51.52113974,
+    "longitude": 5.86823264,
+    "altitude": 64.52528013
+  },
+  {
+    "id": 444,
+    "timestamp": 1601456922.488,
+    "latitude": 51.521151,
+    "longitude": 5.86826466,
+    "altitude": 69.83127039
+  },
+  {
+    "id": 445,
+    "timestamp": 1601456922.516,
+    "latitude": 51.5214435,
+    "longitude": 5.86281768,
+    "altitude": 44.34748539
+  },
+  {
+    "id": 447,
+    "timestamp": 1601456923.404,
+    "latitude": 51.52114391,
+    "longitude": 5.86827394,
+    "altitude": 71.94719126
+  },
+  {
+    "id": 446,
+    "timestamp": 1601456923.455,
+    "latitude": 51.52142079,
+    "longitude": 5.86300733,
+    "altitude": 40.43045774
+  },
+  {
+    "id": 448,
+    "timestamp": 1601456924.451,
+    "latitude": 51.52115603,
+    "longitude": 5.86826809,
+    "altitude": 70.97193214
+  },
+  {
+    "id": 449,
+    "timestamp": 1601456925.393,
+    "latitude": 51.52114581,
+    "longitude": 5.86826573,
+    "altitude": 71.21153987
+  },
+  {
+    "id": 450,
+    "timestamp": 1601456925.446,
+    "latitude": 51.52140854,
+    "longitude": 5.8632545,
+    "altitude": 37.39613692
+  },
+  {
+    "id": 452,
+    "timestamp": 1601456926.435,
+    "latitude": 51.52111758,
+    "longitude": 5.86827638,
+    "altitude": 71.34207897
+  },
+  {
+    "id": 451,
+    "timestamp": 1601456926.498,
+    "latitude": 51.5216117,
+    "longitude": 5.86343442,
+    "altitude": 35.82430278
+  },
+  {
+    "id": 454,
+    "timestamp": 1601456927.391,
+    "latitude": 51.52112551,
+    "longitude": 5.86827274,
+    "altitude": 71.41784739
+  },
+  {
+    "id": 453,
+    "timestamp": 1601456927.471,
+    "latitude": 51.52170404,
+    "longitude": 5.86353415,
+    "altitude": 34.16774916
+  },
+  {
+    "id": 456,
+    "timestamp": 1601456928.386,
+    "latitude": 51.52113682,
+    "longitude": 5.86826923,
+    "altitude": 72.55344325
+  },
+  {
+    "id": 455,
+    "timestamp": 1601456928.522,
+    "latitude": 51.52160266,
+    "longitude": 5.86388207,
+    "altitude": 33.92889922
+  },
+  {
+    "id": 458,
+    "timestamp": 1601456929.429,
+    "latitude": 51.52115544,
+    "longitude": 5.86826932,
+    "altitude": 74.13577163
+  },
+  {
+    "id": 457,
+    "timestamp": 1601456929.468,
+    "latitude": 51.52155338,
+    "longitude": 5.8640421,
+    "altitude": 32.28519381
+  },
+  {
+    "id": 459,
+    "timestamp": 1601456930.499,
+    "latitude": 51.52166072,
+    "longitude": 5.86424756,
+    "altitude": 40.01273417
+  },
+  {
+    "id": 461,
+    "timestamp": 1601456931.435,
+    "latitude": 51.52116015,
+    "longitude": 5.86827629,
+    "altitude": 75.46032646
+  },
+  {
+    "id": 460,
+    "timestamp": 1601456931.487,
+    "latitude": 51.52153399,
+    "longitude": 5.86428697,
+    "altitude": 47.86159643
+  },
+  {
+    "id": 463,
+    "timestamp": 1601456932.446,
+    "latitude": 51.52114198,
+    "longitude": 5.86828487,
+    "altitude": 74.51554832
+  },
+  {
+    "id": 462,
+    "timestamp": 1601456932.505,
+    "latitude": 51.52164606,
+    "longitude": 5.86433007,
+    "altitude": 46.04649554
+  },
+  {
+    "id": 464,
+    "timestamp": 1601456933.446,
+    "latitude": 51.52114058,
+    "longitude": 5.86828224,
+    "altitude": 73.77205017
+  },
+  {
+    "id": 465,
+    "timestamp": 1601456934.388,
+    "latitude": 51.52114209,
+    "longitude": 5.86827233,
+    "altitude": 71.92561927
+  },
+  {
+    "id": 466,
+    "timestamp": 1601456935.39,
+    "latitude": 51.52112561,
+    "longitude": 5.86824949,
+    "altitude": 67.88806432
+  },
+  {
+    "id": 467,
+    "timestamp": 1601456937.46,
+    "latitude": 51.521134,
+    "longitude": 5.86820667,
+    "altitude": 33.94997128
+  },
+  {
+    "id": 468,
+    "timestamp": 1601456938.46,
+    "latitude": 51.52114905,
+    "longitude": 5.86819818,
+    "altitude": 49.33429512
+  },
+  {
+    "id": 469,
+    "timestamp": 1601456939.45,
+    "latitude": 51.521151,
+    "longitude": 5.86822569,
+    "altitude": 56.96852828
+  },
+  {
+    "id": 470,
+    "timestamp": 1601456940.416,
+    "latitude": 51.5211211,
+    "longitude": 5.86824938,
+    "altitude": 62.44079812
+  },
+  {
+    "id": 471,
+    "timestamp": 1601456941.409,
+    "latitude": 51.52113182,
+    "longitude": 5.86825399,
+    "altitude": 65.51655427
+  },
+  {
+    "id": 472,
+    "timestamp": 1601456942.464,
+    "latitude": 51.52117841,
+    "longitude": 5.8682534,
+    "altitude": 69.78016437
+  },
+  {
+    "id": 473,
+    "timestamp": 1601456943.456,
+    "latitude": 51.52113748,
+    "longitude": 5.86827911,
+    "altitude": 72.6316843
+  },
+  {
+    "id": 474,
+    "timestamp": 1601456952.441,
+    "latitude": 51.52113362,
+    "longitude": 5.86816882,
+    "altitude": 60.97416243
+  },
+  {
+    "id": 475,
+    "timestamp": 1601456953.447,
+    "latitude": 51.52111721,
+    "longitude": 5.86810448,
+    "altitude": 61.73957645
+  },
+  {
+    "id": 476,
+    "timestamp": 1601456954.417,
+    "latitude": 51.5210994,
+    "longitude": 5.86802347,
+    "altitude": 61.43397815
+  },
+  {
+    "id": 477,
+    "timestamp": 1601456955.404,
+    "latitude": 51.52108199,
+    "longitude": 5.86792927,
+    "altitude": 61.8857583
+  },
+  {
+    "id": 478,
+    "timestamp": 1601456956.45,
+    "latitude": 51.52114948,
+    "longitude": 5.86779345,
+    "altitude": 61.86673155
+  },
+  {
+    "id": 479,
+    "timestamp": 1601456958.405,
+    "latitude": 51.52103968,
+    "longitude": 5.86759614,
+    "altitude": 60.98421337
+  },
+  {
+    "id": 480,
+    "timestamp": 1601456959.425,
+    "latitude": 51.52100972,
+    "longitude": 5.86748409,
+    "altitude": 61.61991025
+  },
+  {
+    "id": 481,
+    "timestamp": 1601456961.469,
+    "latitude": 51.52096031,
+    "longitude": 5.86724671,
+    "altitude": 61.42928965
+  },
+  {
+    "id": 482,
+    "timestamp": 1601456962.459,
+    "latitude": 51.52094479,
+    "longitude": 5.86712063,
+    "altitude": 60.58807124
+  },
+  {
+    "id": 483,
+    "timestamp": 1601456962.649,
+    "latitude": 51.5234389,
+    "longitude": 5.86439561,
+    "altitude": 69.38369567
+  },
+  {
+    "id": 484,
+    "timestamp": 1601456963.41,
+    "latitude": 51.52091795,
+    "longitude": 5.86699798,
+    "altitude": 60.72740928
+  },
+  {
+    "id": 485,
+    "timestamp": 1601456963.665,
+    "latitude": 51.52335687,
+    "longitude": 5.86427255,
+    "altitude": 70.38461752
+  },
+  {
+    "id": 486,
+    "timestamp": 1601456964.446,
+    "latitude": 51.52089692,
+    "longitude": 5.86686406,
+    "altitude": 60.20015313
+  },
+  {
+    "id": 487,
+    "timestamp": 1601456964.663,
+    "latitude": 51.52326907,
+    "longitude": 5.86414818,
+    "altitude": 72.10556261
+  },
+  {
+    "id": 488,
+    "timestamp": 1601456965.468,
+    "latitude": 51.52087325,
+    "longitude": 5.86673707,
+    "altitude": 61.04049774
+  },
+  {
+    "id": 489,
+    "timestamp": 1601456965.578,
+    "latitude": 51.52317588,
+    "longitude": 5.86402277,
+    "altitude": 74.20847574
+  },
+  {
+    "id": 490,
+    "timestamp": 1601456966.409,
+    "latitude": 51.52085391,
+    "longitude": 5.86661046,
+    "altitude": 60.32605106
+  },
+  {
+    "id": 491,
+    "timestamp": 1601456966.636,
+    "latitude": 51.5231014,
+    "longitude": 5.86390374,
+    "altitude": 74.43872185
+  },
+  {
+    "id": 492,
+    "timestamp": 1601456967.435,
+    "latitude": 51.52083015,
+    "longitude": 5.86647873,
+    "altitude": 61.17592364
+  },
+  {
+    "id": 493,
+    "timestamp": 1601456967.654,
+    "latitude": 51.52300457,
+    "longitude": 5.86377301,
+    "altitude": 74.88260887
+  },
+  {
+    "id": 494,
+    "timestamp": 1601456968.404,
+    "latitude": 51.52079892,
+    "longitude": 5.86637968,
+    "altitude": 65.04192162
+  },
+  {
+    "id": 495,
+    "timestamp": 1601456968.627,
+    "latitude": 51.52290451,
+    "longitude": 5.8636403,
+    "altitude": 74.63902821
+  },
+  {
+    "id": 496,
+    "timestamp": 1601456969.408,
+    "latitude": 51.52076976,
+    "longitude": 5.86623342,
+    "altitude": 64.94873984
+  },
+  {
+    "id": 497,
+    "timestamp": 1601456969.611,
+    "latitude": 51.52282289,
+    "longitude": 5.86351413,
+    "altitude": 75.26528275
+  },
+  {
+    "id": 498,
+    "timestamp": 1601456970.456,
+    "latitude": 51.52075153,
+    "longitude": 5.86608976,
+    "altitude": 63.91556063
+  },
+  {
+    "id": 499,
+    "timestamp": 1601456970.585,
+    "latitude": 51.52274377,
+    "longitude": 5.86337842,
+    "altitude": 70.91170423
+  },
+  {
+    "id": 500,
+    "timestamp": 1601456971.426,
+    "latitude": 51.52073298,
+    "longitude": 5.86595567,
+    "altitude": 61.23191704
+  },
+  {
+    "id": 501,
+    "timestamp": 1601456971.614,
+    "latitude": 51.52261957,
+    "longitude": 5.86323416,
+    "altitude": 74.13870469
+  },
+  {
+    "id": 502,
+    "timestamp": 1601456972.456,
+    "latitude": 51.5207098,
+    "longitude": 5.86582668,
+    "altitude": 61.4950879
+  },
+  {
+    "id": 503,
+    "timestamp": 1601456972.566,
+    "latitude": 51.52257394,
+    "longitude": 5.86312802,
+    "altitude": 67.69831419
+  },
+  {
+    "id": 504,
+    "timestamp": 1601456973.46,
+    "latitude": 51.52086974,
+    "longitude": 5.86563034,
+    "altitude": 62.47467858
+  },
+  {
+    "id": 505,
+    "timestamp": 1601456973.533,
+    "latitude": 51.5225268,
+    "longitude": 5.8630491,
+    "altitude": 64.66333098
+  },
+  {
+    "id": 506,
+    "timestamp": 1601456974.444,
+    "latitude": 51.52077041,
+    "longitude": 5.86552083,
+    "altitude": 59.34352946
+  },
+  {
+    "id": 507,
+    "timestamp": 1601456974.627,
+    "latitude": 51.52248376,
+    "longitude": 5.862992500000002,
+    "altitude": 60.03048404
+  },
+  {
+    "id": 508,
+    "timestamp": 1601456975.408,
+    "latitude": 51.52068207,
+    "longitude": 5.86541439,
+    "altitude": 58.97795893
+  },
+  {
+    "id": 509,
+    "timestamp": 1601456975.611,
+    "latitude": 51.52247505,
+    "longitude": 5.86296387,
+    "altitude": 59.20883578
+  },
+  {
+    "id": 510,
+    "timestamp": 1601456976.398,
+    "latitude": 51.5206128,
+    "longitude": 5.86529767,
+    "altitude": 60.48258169
+  },
+  {
+    "id": 511,
+    "timestamp": 1601456976.594,
+    "latitude": 51.52245986,
+    "longitude": 5.862913400000001,
+    "altitude": 57.85349341
+  },
+  {
+    "id": 512,
+    "timestamp": 1601456977.453,
+    "latitude": 51.52057316,
+    "longitude": 5.86516836,
+    "altitude": 61.85235397
+  },
+  {
+    "id": 513,
+    "timestamp": 1601456977.53,
+    "latitude": 51.52240512,
+    "longitude": 5.86283542,
+    "altitude": 65.0706885
+  },
+  {
+    "id": 514,
+    "timestamp": 1601456978.439,
+    "latitude": 51.52055518,
+    "longitude": 5.86503355,
+    "altitude": 58.52386072
+  },
+  {
+    "id": 515,
+    "timestamp": 1601456978.606,
+    "latitude": 51.52232931,
+    "longitude": 5.86272141,
+    "altitude": 68.70632899
+  },
+  {
+    "id": 516,
+    "timestamp": 1601456979.407,
+    "latitude": 51.52052629,
+    "longitude": 5.86491055,
+    "altitude": 61.60810927
+  },
+  {
+    "id": 517,
+    "timestamp": 1601456979.578,
+    "latitude": 51.52227342,
+    "longitude": 5.86261084,
+    "altitude": 65.38588857
+  },
+  {
+    "id": 518,
+    "timestamp": 1601456980.447,
+    "latitude": 51.52049473,
+    "longitude": 5.86478548,
+    "altitude": 62.40786178
+  },
+  {
+    "id": 519,
+    "timestamp": 1601456980.521,
+    "latitude": 51.52223731,
+    "longitude": 5.8624987,
+    "altitude": 59.92136745
+  },
+  {
+    "id": 520,
+    "timestamp": 1601456982.392,
+    "latitude": 51.52044755,
+    "longitude": 5.86451137,
+    "altitude": 57.33810666
+  },
+  {
+    "id": 521,
+    "timestamp": 1601456982.552,
+    "latitude": 51.52211268,
+    "longitude": 5.8622692,
+    "altitude": 62.41421214
+  },
+  {
+    "id": 522,
+    "timestamp": 1601456983.415,
+    "latitude": 51.5204289,
+    "longitude": 5.86436704,
+    "altitude": 60.90279454
+  },
+  {
+    "id": 523,
+    "timestamp": 1601456983.474,
+    "latitude": 51.52199165,
+    "longitude": 5.86216117,
+    "altitude": 69.14070191
+  },
+  {
+    "id": 524,
+    "timestamp": 1601456984.455,
+    "latitude": 51.52040509,
+    "longitude": 5.86422536,
+    "altitude": 63.19292439
+  },
+  {
+    "id": 525,
+    "timestamp": 1601456984.512,
+    "latitude": 51.52190494,
+    "longitude": 5.86207309,
+    "altitude": 70.91874576
+  },
+  {
+    "id": 526,
+    "timestamp": 1601456985.457,
+    "latitude": 51.52038232,
+    "longitude": 5.86408706,
+    "altitude": 64.02093935
+  },
+  {
+    "id": 527,
+    "timestamp": 1601456985.557,
+    "latitude": 51.52184686,
+    "longitude": 5.86201993,
+    "altitude": 74.54142737
+  },
+  {
+    "id": 528,
+    "timestamp": 1601456986.451,
+    "latitude": 51.52036678,
+    "longitude": 5.86394169,
+    "altitude": 56.11304262
+  },
+  {
+    "id": 529,
+    "timestamp": 1601456986.504,
+    "latitude": 51.52180552,
+    "longitude": 5.86199776,
+    "altitude": 77.93904818
+  },
+  {
+    "id": 530,
+    "timestamp": 1601456987.392,
+    "latitude": 51.52033226,
+    "longitude": 5.86381719,
+    "altitude": 56.26515832
+  },
+  {
+    "id": 531,
+    "timestamp": 1601456987.557,
+    "latitude": 51.5217931,
+    "longitude": 5.8619928,
+    "altitude": 81.77837047
+  },
+  {
+    "id": 532,
+    "timestamp": 1601456988.4,
+    "latitude": 51.52028992,
+    "longitude": 5.86368159,
+    "altitude": 60.64679441
+  },
+  {
+    "id": 533,
+    "timestamp": 1601456988.58,
+    "latitude": 51.52179829,
+    "longitude": 5.86200171,
+    "altitude": 82.14464170000002
+  },
+  {
+    "id": 534,
+    "timestamp": 1601456989.433,
+    "latitude": 51.52025949,
+    "longitude": 5.86354119,
+    "altitude": 61.57192297
+  },
+  {
+    "id": 535,
+    "timestamp": 1601456989.488,
+    "latitude": 51.52180828,
+    "longitude": 5.86200919,
+    "altitude": 83.49100507
+  },
+  {
+    "id": 536,
+    "timestamp": 1601456990.427,
+    "latitude": 51.52024911,
+    "longitude": 5.86339239,
+    "altitude": 57.77496238
+  },
+  {
+    "id": 537,
+    "timestamp": 1601456990.589,
+    "latitude": 51.52181743,
+    "longitude": 5.86201812,
+    "altitude": 85.30920634
+  },
+  {
+    "id": 538,
+    "timestamp": 1601456992.443,
+    "latitude": 51.52018867,
+    "longitude": 5.86312873,
+    "altitude": 59.86167238
+  },
+  {
+    "id": 539,
+    "timestamp": 1601456992.501,
+    "latitude": 51.52182983,
+    "longitude": 5.86202823,
+    "altitude": 88.84579013
+  },
+  {
+    "id": 540,
+    "timestamp": 1601456993.398,
+    "latitude": 51.52015157,
+    "longitude": 5.86301685,
+    "altitude": 66.74888792
+  },
+  {
+    "id": 541,
+    "timestamp": 1601456993.557,
+    "latitude": 51.52183623,
+    "longitude": 5.86202747,
+    "altitude": 87.76349356
+  },
+  {
+    "id": 542,
+    "timestamp": 1601456994.401,
+    "latitude": 51.52013396,
+    "longitude": 5.86289214,
+    "altitude": 69.99470675
+  },
+  {
+    "id": 543,
+    "timestamp": 1601456994.55,
+    "latitude": 51.52183942,
+    "longitude": 5.8620310999999985,
+    "altitude": 88.46110823
+  },
+  {
+    "id": 545,
+    "timestamp": 1601456995.394,
+    "latitude": 51.52011578,
+    "longitude": 5.86276229,
+    "altitude": 66.15227455
+  },
+  {
+    "id": 544,
+    "timestamp": 1601456995.566,
+    "latitude": 51.5218301,
+    "longitude": 5.86202491,
+    "altitude": 87.28386853
+  },
+  {
+    "id": 546,
+    "timestamp": 1601456996.415,
+    "latitude": 51.52009583,
+    "longitude": 5.86262957,
+    "altitude": 58.34726907
+  },
+  {
+    "id": 547,
+    "timestamp": 1601456996.574,
+    "latitude": 51.52183283,
+    "longitude": 5.86199577,
+    "altitude": 86.06723804
+  },
+  {
+    "id": 548,
+    "timestamp": 1601456997.399,
+    "latitude": 51.52007545,
+    "longitude": 5.86250737,
+    "altitude": 53.67014851
+  },
+  {
+    "id": 549,
+    "timestamp": 1601456997.561,
+    "latitude": 51.52182126,
+    "longitude": 5.86194033,
+    "altitude": 85.47103451
+  },
+  {
+    "id": 550,
+    "timestamp": 1601456999.458,
+    "latitude": 51.52004047,
+    "longitude": 5.86225928,
+    "altitude": 46.50784692
+  },
+  {
+    "id": 551,
+    "timestamp": 1601456999.531,
+    "latitude": 51.52173773,
+    "longitude": 5.86173666,
+    "altitude": 69.52078218
+  },
+  {
+    "id": 552,
+    "timestamp": 1601457000.422,
+    "latitude": 51.52001825,
+    "longitude": 5.86214493,
+    "altitude": 48.39159873
+  },
+  {
+    "id": 553,
+    "timestamp": 1601457000.567,
+    "latitude": 51.52167814,
+    "longitude": 5.86161422,
+    "altitude": 61.791867
+  },
+  {
+    "id": 554,
+    "timestamp": 1601457001.398,
+    "latitude": 51.51999433,
+    "longitude": 5.86202989,
+    "altitude": 60.72563655
+  },
+  {
+    "id": 555,
+    "timestamp": 1601457001.466,
+    "latitude": 51.5215831,
+    "longitude": 5.86149712,
+    "altitude": 56.15391849
+  },
+  {
+    "id": 556,
+    "timestamp": 1601457002.392,
+    "latitude": 51.51997454,
+    "longitude": 5.86191654,
+    "altitude": 68.28811316
+  },
+  {
+    "id": 557,
+    "timestamp": 1601457002.527,
+    "latitude": 51.52148774,
+    "longitude": 5.86137165,
+    "altitude": 50.68815761
+  },
+  {
+    "id": 558,
+    "timestamp": 1601457003.397,
+    "latitude": 51.51993481,
+    "longitude": 5.86181111,
+    "altitude": 74.32040237
+  },
+  {
+    "id": 559,
+    "timestamp": 1601457003.532,
+    "latitude": 51.52140025,
+    "longitude": 5.86125827,
+    "altitude": 50.5716637
+  },
+  {
+    "id": 560,
+    "timestamp": 1601457004.409,
+    "latitude": 51.51992368,
+    "longitude": 5.8616711,
+    "altitude": 65.94120304
+  },
+  {
+    "id": 561,
+    "timestamp": 1601457004.553,
+    "latitude": 51.52133133,
+    "longitude": 5.86114224,
+    "altitude": 52.77568618
+  },
+  {
+    "id": 562,
+    "timestamp": 1601457005.401,
+    "latitude": 51.51989416,
+    "longitude": 5.86154693,
+    "altitude": 60.34052772
+  },
+  {
+    "id": 563,
+    "timestamp": 1601457005.554,
+    "latitude": 51.52123543,
+    "longitude": 5.86103243,
+    "altitude": 60.56105299
+  },
+  {
+    "id": 564,
+    "timestamp": 1601457006.434,
+    "latitude": 51.51987324,
+    "longitude": 5.86140879,
+    "altitude": 51.06573309
+  },
+  {
+    "id": 565,
+    "timestamp": 1601457006.49,
+    "latitude": 51.52114764,
+    "longitude": 5.86092703,
+    "altitude": 67.53493202
+  },
+  {
+    "id": 566,
+    "timestamp": 1601457007.474,
+    "latitude": 51.51983898,
+    "longitude": 5.86128141,
+    "altitude": 44.53825309
+  },
+  {
+    "id": 567,
+    "timestamp": 1601457007.5,
+    "latitude": 51.52104954,
+    "longitude": 5.86081625,
+    "altitude": 76.6016364
+  },
+  {
+    "id": 568,
+    "timestamp": 1601457008.452,
+    "latitude": 51.51982731,
+    "longitude": 5.86114576,
+    "altitude": 38.19578454
+  },
+  {
+    "id": 569,
+    "timestamp": 1601457008.477,
+    "latitude": 51.52095995,
+    "longitude": 5.86071481,
+    "altitude": 79.36210434
+  },
+  {
+    "id": 570,
+    "timestamp": 1601457009.407,
+    "latitude": 51.51981854,
+    "longitude": 5.861016,
+    "altitude": 35.4821781
+  },
+  {
+    "id": 571,
+    "timestamp": 1601457009.44,
+    "latitude": 51.52090657,
+    "longitude": 5.86060314,
+    "altitude": 76.3150941
+  },
+  {
+    "id": 573,
+    "timestamp": 1601457010.434,
+    "latitude": 51.51985813,
+    "longitude": 5.86084213,
+    "altitude": 31.48842017
+  },
+  {
+    "id": 572,
+    "timestamp": 1601457010.467,
+    "latitude": 51.52088589,
+    "longitude": 5.8604771,
+    "altitude": 69.52942669
+  },
+  {
+    "id": 574,
+    "timestamp": 1601457011.454,
+    "latitude": 51.51987954,
+    "longitude": 5.86068357,
+    "altitude": 33.61734782
+  },
+  {
+    "id": 575,
+    "timestamp": 1601457011.488,
+    "latitude": 51.52087224,
+    "longitude": 5.86034783,
+    "altitude": 63.37910733
+  },
+  {
+    "id": 576,
+    "timestamp": 1601457012.473,
+    "latitude": 51.52070374,
+    "longitude": 5.86024378,
+    "altitude": 54.83128257
+  },
+  {
+    "id": 577,
+    "timestamp": 1601457013.403,
+    "latitude": 51.51976812,
+    "longitude": 5.86038788,
+    "altitude": 29.30176569
+  },
+  {
+    "id": 578,
+    "timestamp": 1601457013.423,
+    "latitude": 51.52036966,
+    "longitude": 5.86041287,
+    "altitude": 64.48924795
+  },
+  {
+    "id": 579,
+    "timestamp": 1601457014.462,
+    "latitude": 51.51970804,
+    "longitude": 5.86031409,
+    "altitude": 43.04466081
+  },
+  {
+    "id": 580,
+    "timestamp": 1601457014.48,
+    "latitude": 51.52022084,
+    "longitude": 5.86046043,
+    "altitude": 71.77453415
+  },
+  {
+    "id": 581,
+    "timestamp": 1601457015.433,
+    "latitude": 51.51954677,
+    "longitude": 5.86046098,
+    "altitude": 46.45208723
+  },
+  {
+    "id": 582,
+    "timestamp": 1601457015.468,
+    "latitude": 51.52013737,
+    "longitude": 5.86036714,
+    "altitude": 80.80518697
+  },
+  {
+    "id": 584,
+    "timestamp": 1601457016.42,
+    "latitude": 51.51925989,
+    "longitude": 5.8606759,
+    "altitude": 43.54238913
+  },
+  {
+    "id": 583,
+    "timestamp": 1601457016.46,
+    "latitude": 51.52008813,
+    "longitude": 5.86021556,
+    "altitude": 84.29338383
+  },
+  {
+    "id": 585,
+    "timestamp": 1601457017.418,
+    "latitude": 51.51906382,
+    "longitude": 5.86080217,
+    "altitude": 39.26232382
+  },
+  {
+    "id": 586,
+    "timestamp": 1601457017.436,
+    "latitude": 51.51981946,
+    "longitude": 5.86028503,
+    "altitude": 77.29358637
+  },
+  {
+    "id": 588,
+    "timestamp": 1601457018.452,
+    "latitude": 51.5191035,
+    "longitude": 5.86078555,
+    "altitude": 35.4524094
+  },
+  {
+    "id": 587,
+    "timestamp": 1601457018.466,
+    "latitude": 51.51976418,
+    "longitude": 5.86029638,
+    "altitude": 77.91540962
+  },
+  {
+    "id": 589,
+    "timestamp": 1601457019.383,
+    "latitude": 51.51977,
+    "longitude": 5.86032134,
+    "altitude": 74.10131324
+  },
+  {
+    "id": 590,
+    "timestamp": 1601457020.428,
+    "latitude": 51.51901586,
+    "longitude": 5.86091953,
+    "altitude": 35.14329093
+  },
+  {
+    "id": 591,
+    "timestamp": 1601457020.44,
+    "latitude": 51.51953362,
+    "longitude": 5.86044465,
+    "altitude": 61.97792032
+  },
+  {
+    "id": 593,
+    "timestamp": 1601457021.413,
+    "latitude": 51.51886714,
+    "longitude": 5.86071686,
+    "altitude": 27.89454451
+  },
+  {
+    "id": 592,
+    "timestamp": 1601457021.436,
+    "latitude": 51.51964891,
+    "longitude": 5.86046537,
+    "altitude": 68.42460045
+  },
+  {
+    "id": 594,
+    "timestamp": 1601457022.416,
+    "latitude": 51.5187848,
+    "longitude": 5.86057478,
+    "altitude": 30.10097665
+  },
+  {
+    "id": 595,
+    "timestamp": 1601457023.365,
+    "latitude": 51.51873983,
+    "longitude": 5.86046322,
+    "altitude": 34.78242341
+  },
+  {
+    "id": 596,
+    "timestamp": 1601457023.396,
+    "latitude": 51.51979769,
+    "longitude": 5.8587713,
+    "altitude": 65.899449
+  },
+  {
+    "id": 597,
+    "timestamp": 1601457024.379,
+    "latitude": 51.51871444,
+    "longitude": 5.86036834,
+    "altitude": 34.59307544
+  },
+  {
+    "id": 598,
+    "timestamp": 1601457024.409,
+    "latitude": 51.51958235,
+    "longitude": 5.85882714,
+    "altitude": 56.55156619
+  },
+  {
+    "id": 599,
+    "timestamp": 1601457025.391,
+    "latitude": 51.51870542,
+    "longitude": 5.86029638,
+    "altitude": 35.11684439
+  },
+  {
+    "id": 600,
+    "timestamp": 1601457025.404,
+    "latitude": 51.51936903,
+    "longitude": 5.85884368,
+    "altitude": 49.81396882
+  },
+  {
+    "id": 601,
+    "timestamp": 1601457026.399,
+    "latitude": 51.51928248,
+    "longitude": 5.8587713,
+    "altitude": 42.88334902
+  },
+  {
+    "id": 602,
+    "timestamp": 1601457027.42,
+    "latitude": 51.51912851,
+    "longitude": 5.85879738,
+    "altitude": 40.93006714
+  },
+  {
+    "id": 603,
+    "timestamp": 1601457029.389,
+    "latitude": 51.51890347,
+    "longitude": 5.85856541,
+    "altitude": 40.9539727
+  },
+  {
+    "id": 604,
+    "timestamp": 1601457029.603,
+    "latitude": 51.52202503,
+    "longitude": 5.86500229,
+    "altitude": 48.41847416
+  },
+  {
+    "id": 605,
+    "timestamp": 1601457030.404,
+    "latitude": 51.51892061,
+    "longitude": 5.85813479,
+    "altitude": 66.60693883
+  },
+  {
+    "id": 606,
+    "timestamp": 1601457030.604,
+    "latitude": 51.52202905,
+    "longitude": 5.86481951,
+    "altitude": 41.89336701
+  },
+  {
+    "id": 607,
+    "timestamp": 1601457031.367,
+    "latitude": 51.51886349,
+    "longitude": 5.85806707,
+    "altitude": 71.39325959
+  },
+  {
+    "id": 608,
+    "timestamp": 1601457031.554,
+    "latitude": 51.52187003,
+    "longitude": 5.86450361,
+    "altitude": 40.68053267
+  },
+  {
+    "id": 609,
+    "timestamp": 1601457031.578,
+    "latitude": 51.52274739,
+    "longitude": 5.86218332,
+    "altitude": 28.82806638
+  },
+  {
+    "id": 610,
+    "timestamp": 1601457032.393,
+    "latitude": 51.51898914,
+    "longitude": 5.85795706,
+    "altitude": 75.55509983
+  },
+  {
+    "id": 611,
+    "timestamp": 1601457032.541,
+    "latitude": 51.52177436,
+    "longitude": 5.86420671,
+    "altitude": 41.72544104
+  },
+  {
+    "id": 612,
+    "timestamp": 1601457033.444,
+    "latitude": 51.51899799,
+    "longitude": 5.85787629,
+    "altitude": 86.51307398
+  },
+  {
+    "id": 613,
+    "timestamp": 1601457033.525,
+    "latitude": 51.52172772,
+    "longitude": 5.86404416,
+    "altitude": 43.26393276
+  },
+  {
+    "id": 614,
+    "timestamp": 1601457034.44,
+    "latitude": 51.51891453,
+    "longitude": 5.85782295,
+    "altitude": 94.27762861
+  },
+  {
+    "id": 615,
+    "timestamp": 1601457034.518,
+    "latitude": 51.52233852,
+    "longitude": 5.86163978,
+    "altitude": 28.87540628
+  },
+  {
+    "id": 616,
+    "timestamp": 1601457035.429,
+    "latitude": 51.51884006,
+    "longitude": 5.85772158,
+    "altitude": 102.70162381
+  },
+  {
+    "id": 617,
+    "timestamp": 1601457035.49,
+    "latitude": 51.52171376,
+    "longitude": 5.86383319,
+    "altitude": 41.83756198
+  },
+  {
+    "id": 618,
+    "timestamp": 1601457036.552,
+    "latitude": 51.5217242,
+    "longitude": 5.86398865,
+    "altitude": 44.59733129999999
+  },
+  {
+    "id": 619,
+    "timestamp": 1601457037.568,
+    "latitude": 51.52224494,
+    "longitude": 5.86112193,
+    "altitude": 29.37379221
+  },
+  {
+    "id": 620,
+    "timestamp": 1601457038.562,
+    "latitude": 51.52227842,
+    "longitude": 5.8609527,
+    "altitude": 28.91059463
+  },
+  {
+    "id": 621,
+    "timestamp": 1601457039.374,
+    "latitude": 51.51852974,
+    "longitude": 5.85677753,
+    "altitude": 89.40353416
+  },
+  {
+    "id": 622,
+    "timestamp": 1601457039.532,
+    "latitude": 51.52207328,
+    "longitude": 5.86073785,
+    "altitude": 28.93354913
+  },
+  {
+    "id": 624,
+    "timestamp": 1601457040.509,
+    "latitude": 51.52177967,
+    "longitude": 5.86060562,
+    "altitude": 32.14424007
+  },
+  {
+    "id": 623,
+    "timestamp": 1601457041.377,
+    "latitude": 51.51836275,
+    "longitude": 5.85639603,
+    "altitude": 74.56164821
+  },
+  {
+    "id": 625,
+    "timestamp": 1601457042.437,
+    "latitude": 51.51827543,
+    "longitude": 5.85625317,
+    "altitude": 68.36793333
+  },
+  {
+    "id": 626,
+    "timestamp": 1601457043.445,
+    "latitude": 51.51817514,
+    "longitude": 5.85614379,
+    "altitude": 65.77406213
+  },
+  {
+    "id": 627,
+    "timestamp": 1601457043.489,
+    "latitude": 51.52137385,
+    "longitude": 5.86006309,
+    "altitude": 36.55880155
+  },
+  {
+    "id": 628,
+    "timestamp": 1601457044.405,
+    "latitude": 51.51806937,
+    "longitude": 5.85604227,
+    "altitude": 65.9277932
+  },
+  {
+    "id": 629,
+    "timestamp": 1601457044.476,
+    "latitude": 51.52132509,
+    "longitude": 5.85982878,
+    "altitude": 34.34538306
+  },
+  {
+    "id": 630,
+    "timestamp": 1601457045.412,
+    "latitude": 51.51796801,
+    "longitude": 5.85592952,
+    "altitude": 71.36232887
+  },
+  {
+    "id": 631,
+    "timestamp": 1601457045.464,
+    "latitude": 51.52105256,
+    "longitude": 5.85971094,
+    "altitude": 34.34893006
+  },
+  {
+    "id": 632,
+    "timestamp": 1601457046.356,
+    "latitude": 51.517862,
+    "longitude": 5.85582254,
+    "altitude": 78.77796853
+  },
+  {
+    "id": 633,
+    "timestamp": 1601457047.384,
+    "latitude": 51.51773891,
+    "longitude": 5.85571583,
+    "altitude": 88.68682386
+  },
+  {
+    "id": 634,
+    "timestamp": 1601457048.355,
+    "latitude": 51.51763953,
+    "longitude": 5.85559997,
+    "altitude": 96.87233085
+  },
+  {
+    "id": 635,
+    "timestamp": 1601457049.362,
+    "latitude": 51.51753875,
+    "longitude": 5.85548039,
+    "altitude": 108.43224101
+  },
+  {
+    "id": 636,
+    "timestamp": 1601457050.376,
+    "latitude": 51.51745524,
+    "longitude": 5.85534707,
+    "altitude": 114.6005792
+  },
+  {
+    "id": 637,
+    "timestamp": 1601457051.367,
+    "latitude": 51.51739336,
+    "longitude": 5.85520515,
+    "altitude": 122.51353149
+  },
+  {
+    "id": 638,
+    "timestamp": 1601457052.357,
+    "latitude": 51.51732884,
+    "longitude": 5.85505894,
+    "altitude": 126.63411227
+  },
+  {
+    "id": 639,
+    "timestamp": 1601457054.349,
+    "latitude": 51.51731567,
+    "longitude": 5.85508743,
+    "altitude": 122.10588668
+  },
+  {
+    "id": 640,
+    "timestamp": 1601457055.337,
+    "latitude": 51.5170404,
+    "longitude": 5.85549165,
+    "altitude": 117.21316571
+  },
+  {
+    "id": 641,
+    "timestamp": 1601457056.369,
+    "latitude": 51.51686044,
+    "longitude": 5.85578955,
+    "altitude": 118.86370085
+  },
+  {
+    "id": 642,
+    "timestamp": 1601457058.415,
+    "latitude": 51.51671365,
+    "longitude": 5.85610055,
+    "altitude": 132.6568983
+  },
+  {
+    "id": 643,
+    "timestamp": 1601457059.357,
+    "latitude": 51.51667644,
+    "longitude": 5.85611542,
+    "altitude": 104.89102131
+  },
+  {
+    "id": 644,
+    "timestamp": 1601457060.337,
+    "latitude": 51.5166778,
+    "longitude": 5.85618261,
+    "altitude": 98.04820896
+  },
+  {
+    "id": 645,
+    "timestamp": 1601457192.442,
+    "latitude": 51.51838015,
+    "longitude": 5.8565298,
+    "altitude": 56.66316997
+  },
+  {
+    "id": 646,
+    "timestamp": 1601457193.425,
+    "latitude": 51.51847575,
+    "longitude": 5.85666326,
+    "altitude": 55.58310013
+  },
+  {
+    "id": 647,
+    "timestamp": 1601457194.459,
+    "latitude": 51.5185826,
+    "longitude": 5.85679768,
+    "altitude": 54.55811261
+  },
+  {
+    "id": 648,
+    "timestamp": 1601457195.415,
+    "latitude": 51.51866815,
+    "longitude": 5.85693784,
+    "altitude": 59.11791147
+  },
+  {
+    "id": 649,
+    "timestamp": 1601457196.474,
+    "latitude": 51.51874299,
+    "longitude": 5.85709666,
+    "altitude": 62.35093139
+  },
+  {
+    "id": 650,
+    "timestamp": 1601457197.47,
+    "latitude": 51.51880091,
+    "longitude": 5.85725521,
+    "altitude": 71.98005984
+  },
+  {
+    "id": 651,
+    "timestamp": 1601457198.391,
+    "latitude": 51.5188552,
+    "longitude": 5.85741211,
+    "altitude": 77.76732934
+  },
+  {
+    "id": 652,
+    "timestamp": 1601457199.418,
+    "latitude": 51.51896261,
+    "longitude": 5.8575575,
+    "altitude": 89.13051265
+  },
+  {
+    "id": 653,
+    "timestamp": 1601457200.39,
+    "latitude": 51.51898961,
+    "longitude": 5.85773685,
+    "altitude": 96.07382731
+  },
+  {
+    "id": 654,
+    "timestamp": 1601457201.45,
+    "latitude": 51.51903581,
+    "longitude": 5.85791686,
+    "altitude": 103.7409051
+  },
+  {
+    "id": 655,
+    "timestamp": 1601457202.477,
+    "latitude": 51.51916251,
+    "longitude": 5.85800978,
+    "altitude": 89.08560262
+  },
+  {
+    "id": 656,
+    "timestamp": 1601457203.464,
+    "latitude": 51.51928286,
+    "longitude": 5.85812163,
+    "altitude": 76.87674734
+  },
+  {
+    "id": 657,
+    "timestamp": 1601457204.439,
+    "latitude": 51.51941492,
+    "longitude": 5.85823525,
+    "altitude": 64.61547156
+  },
+  {
+    "id": 658,
+    "timestamp": 1601457205.445,
+    "latitude": 51.51953738,
+    "longitude": 5.85836345,
+    "altitude": 58.14717319
+  },
+  {
+    "id": 659,
+    "timestamp": 1601457206.43,
+    "latitude": 51.51963533,
+    "longitude": 5.85849574,
+    "altitude": 49.85630352
+  },
+  {
+    "id": 660,
+    "timestamp": 1601457207.426,
+    "latitude": 51.51969255,
+    "longitude": 5.85864858,
+    "altitude": 49.23584207
+  },
+  {
+    "id": 661,
+    "timestamp": 1601457208.435,
+    "latitude": 51.51978557,
+    "longitude": 5.8587879,
+    "altitude": 45.86985939
+  },
+  {
+    "id": 662,
+    "timestamp": 1601457209.498,
+    "latitude": 51.51986213,
+    "longitude": 5.85893659,
+    "altitude": 48.84597759
+  },
+  {
+    "id": 663,
+    "timestamp": 1601457210.461,
+    "latitude": 51.51993481,
+    "longitude": 5.8590777,
+    "altitude": 55.87404052
+  },
+  {
+    "id": 664,
+    "timestamp": 1601457211.482,
+    "latitude": 51.5200076,
+    "longitude": 5.85923088,
+    "altitude": 71.75132589
+  },
+  {
+    "id": 665,
+    "timestamp": 1601457212.493,
+    "latitude": 51.52011278,
+    "longitude": 5.85937614,
+    "altitude": 80.25336
+  },
+  {
+    "id": 666,
+    "timestamp": 1601457213.432,
+    "latitude": 51.52019049,
+    "longitude": 5.85952754,
+    "altitude": 89.22530049
+  },
+  {
+    "id": 667,
+    "timestamp": 1601457214.469,
+    "latitude": 51.52028898,
+    "longitude": 5.85966613,
+    "altitude": 85.91199482
+  },
+  {
+    "id": 668,
+    "timestamp": 1601457215.5,
+    "latitude": 51.52039103,
+    "longitude": 5.85979325,
+    "altitude": 76.08643669
+  },
+  {
+    "id": 669,
+    "timestamp": 1601457216.486,
+    "latitude": 51.52049915,
+    "longitude": 5.85991854,
+    "altitude": 66.55434445
+  },
+  {
+    "id": 670,
+    "timestamp": 1601457217.445,
+    "latitude": 51.52059600000001,
+    "longitude": 5.86005038,
+    "altitude": 58.80737014
+  },
+  {
+    "id": 671,
+    "timestamp": 1601457218.544,
+    "latitude": 51.52070263,
+    "longitude": 5.86019078,
+    "altitude": 51.18259325
+  },
+  {
+    "id": 672,
+    "timestamp": 1601457219.536,
+    "latitude": 51.52080336,
+    "longitude": 5.86032455,
+    "altitude": 50.20136176
+  },
+  {
+    "id": 673,
+    "timestamp": 1601457220.526,
+    "latitude": 51.52089555,
+    "longitude": 5.86046497,
+    "altitude": 60.9902469
+  },
+  {
+    "id": 674,
+    "timestamp": 1601457222.52,
+    "latitude": 51.52104553,
+    "longitude": 5.86076029,
+    "altitude": 70.7692186
+  },
+  {
+    "id": 675,
+    "timestamp": 1601457223.487,
+    "latitude": 51.52111255,
+    "longitude": 5.86090031,
+    "altitude": 66.96368833
+  },
+  {
+    "id": 676,
+    "timestamp": 1601457224.532,
+    "latitude": 51.52122983,
+    "longitude": 5.86103715,
+    "altitude": 59.98477169
+  },
+  {
+    "id": 677,
+    "timestamp": 1601457225.49,
+    "latitude": 51.52132145,
+    "longitude": 5.86117227,
+    "altitude": 57.12226119
+  },
+  {
+    "id": 678,
+    "timestamp": 1601457227.514,
+    "latitude": 51.52149964,
+    "longitude": 5.8614607,
+    "altitude": 67.55764588
+  },
+  {
+    "id": 679,
+    "timestamp": 1601457228.926,
+    "latitude": 51.5231159,
+    "longitude": 5.86999061,
+    "altitude": 35.04941838
+  },
+  {
+    "id": 680,
+    "timestamp": 1601457229.554,
+    "latitude": 51.52167226,
+    "longitude": 5.86174425,
+    "altitude": 69.03833359
+  },
+  {
+    "id": 681,
+    "timestamp": 1601457229.958,
+    "latitude": 51.52315569,
+    "longitude": 5.86986611,
+    "altitude": 33.59705457
+  },
+  {
+    "id": 682,
+    "timestamp": 1601457230.578,
+    "latitude": 51.52181982,
+    "longitude": 5.86220121,
+    "altitude": 65.51315285
+  },
+  {
+    "id": 683,
+    "timestamp": 1601457231.974,
+    "latitude": 51.52332364,
+    "longitude": 5.86962568,
+    "altitude": 31.45853802
+  },
+  {
+    "id": 684,
+    "timestamp": 1601457232.515,
+    "latitude": 51.52203648,
+    "longitude": 5.86240422,
+    "altitude": 51.48681404
+  },
+  {
+    "id": 685,
+    "timestamp": 1601457233.968,
+    "latitude": 51.52349289,
+    "longitude": 5.86944556,
+    "altitude": 37.00936066
+  },
+  {
+    "id": 686,
+    "timestamp": 1601457235.895,
+    "latitude": 51.52353024,
+    "longitude": 5.86945035,
+    "altitude": 39.87623243
+  },
+  {
+    "id": 687,
+    "timestamp": 1601457236.921,
+    "latitude": 51.52355551,
+    "longitude": 5.86944295,
+    "altitude": 41.10602993
+  },
+  {
+    "id": 688,
+    "timestamp": 1601457237.952,
+    "latitude": 51.52357537,
+    "longitude": 5.86955128,
+    "altitude": 45.41012355
+  },
+  {
+    "id": 689,
+    "timestamp": 1601457238.898,
+    "latitude": 51.5235111,
+    "longitude": 5.86949819,
+    "altitude": 49.57262251
+  },
+  {
+    "id": 690,
+    "timestamp": 1601457239.88,
+    "latitude": 51.5233532,
+    "longitude": 5.86947555,
+    "altitude": 53.82252597
+  },
+  {
+    "id": 691,
+    "timestamp": 1601457241.836,
+    "latitude": 51.52310009,
+    "longitude": 5.86927194,
+    "altitude": 59.66839199
+  },
+  {
+    "id": 692,
+    "timestamp": 1601457242.871,
+    "latitude": 51.52300352,
+    "longitude": 5.86907479,
+    "altitude": 61.22119103
+  },
+  {
+    "id": 693,
+    "timestamp": 1601457243.415,
+    "latitude": 51.5198964,
+    "longitude": 5.86151855,
+    "altitude": 37.05199618
+  },
+  {
+    "id": 695,
+    "timestamp": 1601457243.614,
+    "latitude": 51.52294464,
+    "longitude": 5.8637102,
+    "altitude": 75.01977233
+  },
+  {
+    "id": 694,
+    "timestamp": 1601457243.844,
+    "latitude": 51.52292527,
+    "longitude": 5.8689779,
+    "altitude": 67.85870681
+  },
+  {
+    "id": 696,
+    "timestamp": 1601457244.464,
+    "latitude": 51.51993134,
+    "longitude": 5.86164876,
+    "altitude": 36.15511844
+  },
+  {
+    "id": 698,
+    "timestamp": 1601457244.703,
+    "latitude": 51.52304723,
+    "longitude": 5.863852,
+    "altitude": 69.46364696
+  },
+  {
+    "id": 697,
+    "timestamp": 1601457244.808,
+    "latitude": 51.52282435,
+    "longitude": 5.86883504,
+    "altitude": 71.71565045
+  },
+  {
+    "id": 699,
+    "timestamp": 1601457245.433,
+    "latitude": 51.51995242,
+    "longitude": 5.86177858,
+    "altitude": 43.24478934
+  },
+  {
+    "id": 701,
+    "timestamp": 1601457245.685,
+    "latitude": 51.52313489,
+    "longitude": 5.86398843,
+    "altitude": 67.97619973
+  },
+  {
+    "id": 700,
+    "timestamp": 1601457245.758,
+    "latitude": 51.52274531,
+    "longitude": 5.86867809,
+    "altitude": 68.013411
+  },
+  {
+    "id": 702,
+    "timestamp": 1601457247.487,
+    "latitude": 51.52002379,
+    "longitude": 5.86205458,
+    "altitude": 68.36488689
+  },
+  {
+    "id": 704,
+    "timestamp": 1601457247.627,
+    "latitude": 51.52329883,
+    "longitude": 5.86425275,
+    "altitude": 64.90067256
+  },
+  {
+    "id": 703,
+    "timestamp": 1601457247.761,
+    "latitude": 51.52259034,
+    "longitude": 5.86842122,
+    "altitude": 57.25611612
+  },
+  {
+    "id": 705,
+    "timestamp": 1601457248.447,
+    "latitude": 51.52003761,
+    "longitude": 5.86219392,
+    "altitude": 70.0614587
+  },
+  {
+    "id": 707,
+    "timestamp": 1601457248.668,
+    "latitude": 51.52339086,
+    "longitude": 5.86439593,
+    "altitude": 64.44066082
+  },
+  {
+    "id": 706,
+    "timestamp": 1601457248.807,
+    "latitude": 51.52255351,
+    "longitude": 5.86828836,
+    "altitude": 47.20033296
+  },
+  {
+    "id": 708,
+    "timestamp": 1601457249.499,
+    "latitude": 51.52005517,
+    "longitude": 5.86233798,
+    "altitude": 67.45083890000001
+  },
+  {
+    "id": 710,
+    "timestamp": 1601457249.714,
+    "latitude": 51.52346087,
+    "longitude": 5.86452028,
+    "altitude": 68.04524842
+  },
+  {
+    "id": 709,
+    "timestamp": 1601457249.752,
+    "latitude": 51.52261169,
+    "longitude": 5.86825957,
+    "altitude": 44.91656217
+  },
+  {
+    "id": 711,
+    "timestamp": 1601457250.441,
+    "latitude": 51.52008141,
+    "longitude": 5.862468700000001,
+    "altitude": 60.15528012
+  },
+  {
+    "id": 712,
+    "timestamp": 1601457250.687,
+    "latitude": 51.52248593,
+    "longitude": 5.86802388,
+    "altitude": 47.1513258
+  },
+  {
+    "id": 713,
+    "timestamp": 1601457250.687,
+    "latitude": 51.52357643,
+    "longitude": 5.86468469,
+    "altitude": 72.63765658
+  },
+  {
+    "id": 715,
+    "timestamp": 1601457251.479,
+    "latitude": 51.52009567,
+    "longitude": 5.86262273,
+    "altitude": 55.14706731
+  },
+  {
+    "id": 714,
+    "timestamp": 1601457251.72,
+    "latitude": 51.52237455,
+    "longitude": 5.86781749,
+    "altitude": 52.41886281
+  },
+  {
+    "id": 716,
+    "timestamp": 1601457251.737,
+    "latitude": 51.52277572,
+    "longitude": 5.86694125,
+    "altitude": 25.76694484
+  },
+  {
+    "id": 717,
+    "timestamp": 1601457251.737,
+    "latitude": 51.52366767,
+    "longitude": 5.86482514,
+    "altitude": 73.22563142
+  },
+  {
+    "id": 718,
+    "timestamp": 1601457252.47,
+    "latitude": 51.52011495,
+    "longitude": 5.86276978,
+    "altitude": 49.70190005
+  },
+  {
+    "id": 720,
+    "timestamp": 1601457252.676,
+    "latitude": 51.52222301,
+    "longitude": 5.86765915,
+    "altitude": 56.14308831
+  },
+  {
+    "id": 719,
+    "timestamp": 1601457252.703,
+    "latitude": 51.52281987,
+    "longitude": 5.8667848,
+    "altitude": 24.78632185
+  },
+  {
+    "id": 721,
+    "timestamp": 1601457252.703,
+    "latitude": 51.52374495,
+    "longitude": 5.86470054,
+    "altitude": 50.39309426
+  },
+  {
+    "id": 722,
+    "timestamp": 1601457253.465,
+    "latitude": 51.52013108,
+    "longitude": 5.86292286,
+    "altitude": 52.76947404
+  },
+  {
+    "id": 723,
+    "timestamp": 1601457253.652,
+    "latitude": 51.52205524,
+    "longitude": 5.86761066,
+    "altitude": 57.29348050000001
+  },
+  {
+    "id": 724,
+    "timestamp": 1601457254.428,
+    "latitude": 51.52016219,
+    "longitude": 5.86306784,
+    "altitude": 60.13745035
+  },
+  {
+    "id": 725,
+    "timestamp": 1601457254.642,
+    "latitude": 51.52201236,
+    "longitude": 5.86753978,
+    "altitude": 57.26615578
+  },
+  {
+    "id": 726,
+    "timestamp": 1601457254.671,
+    "latitude": 51.52277057,
+    "longitude": 5.86640765,
+    "altitude": 27.15838008
+  },
+  {
+    "id": 727,
+    "timestamp": 1601457254.671,
+    "latitude": 51.52369229,
+    "longitude": 5.86441119,
+    "altitude": 40.79231915
+  },
+  {
+    "id": 728,
+    "timestamp": 1601457255.409,
+    "latitude": 51.52018397,
+    "longitude": 5.8632179,
+    "altitude": 67.80411509
+  },
+  {
+    "id": 729,
+    "timestamp": 1601457255.601,
+    "latitude": 51.52197245,
+    "longitude": 5.86747987,
+    "altitude": 57.60705997
+  },
+  {
+    "id": 730,
+    "timestamp": 1601457255.647,
+    "latitude": 51.52355978,
+    "longitude": 5.86422568,
+    "altitude": 35.71954101
+  },
+  {
+    "id": 731,
+    "timestamp": 1601457256.454,
+    "latitude": 51.52022088,
+    "longitude": 5.86335129,
+    "altitude": 68.02148344
+  },
+  {
+    "id": 732,
+    "timestamp": 1601457256.577,
+    "latitude": 51.52192204,
+    "longitude": 5.8673575,
+    "altitude": 56.72942086
+  },
+  {
+    "id": 733,
+    "timestamp": 1601457256.735,
+    "latitude": 51.52359293,
+    "longitude": 5.86405156,
+    "altitude": 27.1680876
+  },
+  {
+    "id": 734,
+    "timestamp": 1601457257.453,
+    "latitude": 51.52024488,
+    "longitude": 5.86348072,
+    "altitude": 65.81320686
+  },
+  {
+    "id": 735,
+    "timestamp": 1601457257.554,
+    "latitude": 51.52183429,
+    "longitude": 5.86727148,
+    "altitude": 55.18073162
+  },
+  {
+    "id": 736,
+    "timestamp": 1601457257.694,
+    "latitude": 51.52271125,
+    "longitude": 5.86564946,
+    "altitude": 27.15281872
+  },
+  {
+    "id": 737,
+    "timestamp": 1601457257.709,
+    "latitude": 51.52357436,
+    "longitude": 5.86385032,
+    "altitude": 25.14261965
+  },
+  {
+    "id": 738,
+    "timestamp": 1601457258.491,
+    "latitude": 51.52028486,
+    "longitude": 5.8636027,
+    "altitude": 60.82159782
+  },
+  {
+    "id": 739,
+    "timestamp": 1601457258.565,
+    "latitude": 51.52178612,
+    "longitude": 5.86717475,
+    "altitude": 52.0439839
+  },
+  {
+    "id": 740,
+    "timestamp": 1601457258.594,
+    "latitude": 51.52257321,
+    "longitude": 5.86538857,
+    "altitude": 28.57371297
+  },
+  {
+    "id": 741,
+    "timestamp": 1601457259.42,
+    "latitude": 51.52030165,
+    "longitude": 5.86373657,
+    "altitude": 60.64408292
+  },
+  {
+    "id": 742,
+    "timestamp": 1601457259.581,
+    "latitude": 51.52165954,
+    "longitude": 5.86710761,
+    "altitude": 51.61949598
+  },
+  {
+    "id": 743,
+    "timestamp": 1601457260.433,
+    "latitude": 51.5203166,
+    "longitude": 5.8638782,
+    "altitude": 61.27919972
+  },
+  {
+    "id": 744,
+    "timestamp": 1601457260.597,
+    "latitude": 51.52157582,
+    "longitude": 5.86697984,
+    "altitude": 48.04298999
+  },
+  {
+    "id": 745,
+    "timestamp": 1601457261.5,
+    "latitude": 51.5203349,
+    "longitude": 5.86402382,
+    "altitude": 65.91471887
+  },
+  {
+    "id": 747,
+    "timestamp": 1601457261.537,
+    "latitude": 51.5214783,
+    "longitude": 5.86686885,
+    "altitude": 49.57249414
+  },
+  {
+    "id": 748,
+    "timestamp": 1601457261.57,
+    "latitude": 51.52206636,
+    "longitude": 5.86483421,
+    "altitude": 30.17053859
+  },
+  {
+    "id": 746,
+    "timestamp": 1601457261.773,
+    "latitude": 51.52393224,
+    "longitude": 5.86530904,
+    "altitude": 114.86266413
+  },
+  {
+    "id": 749,
+    "timestamp": 1601457262.432,
+    "latitude": 51.52023597,
+    "longitude": 5.86420671,
+    "altitude": 64.44750301
+  },
+  {
+    "id": 751,
+    "timestamp": 1601457262.508,
+    "latitude": 51.52139589,
+    "longitude": 5.86674971,
+    "altitude": 46.45806505
+  },
+  {
+    "id": 752,
+    "timestamp": 1601457262.553,
+    "latitude": 51.52197694,
+    "longitude": 5.86464198,
+    "altitude": 33.59160156
+  },
+  {
+    "id": 750,
+    "timestamp": 1601457262.781,
+    "latitude": 51.52403239,
+    "longitude": 5.86542236,
+    "altitude": 103.07341807
+  },
+  {
+    "id": 753,
+    "timestamp": 1601457263.456,
+    "latitude": 51.52031756,
+    "longitude": 5.86431492,
+    "altitude": 62.54611679
+  },
+  {
+    "id": 756,
+    "timestamp": 1601457263.5,
+    "latitude": 51.52135864,
+    "longitude": 5.86666869,
+    "altitude": 48.21966305
+  },
+  {
+    "id": 755,
+    "timestamp": 1601457263.514,
+    "latitude": 51.52178788,
+    "longitude": 5.86431182,
+    "altitude": 38.2908679
+  },
+  {
+    "id": 754,
+    "timestamp": 1601457263.76,
+    "latitude": 51.52399602,
+    "longitude": 5.86538706,
+    "altitude": 97.79262136
+  },
+  {
+    "id": 757,
+    "timestamp": 1601457264.501,
+    "latitude": 51.52039926,
+    "longitude": 5.86442524,
+    "altitude": 62.94023643
+  },
+  {
+    "id": 759,
+    "timestamp": 1601457264.527,
+    "latitude": 51.52128269,
+    "longitude": 5.8665654,
+    "altitude": 49.37793544
+  },
+  {
+    "id": 760,
+    "timestamp": 1601457264.554,
+    "latitude": 51.52169722,
+    "longitude": 5.86405152,
+    "altitude": 38.75349108
+  },
+  {
+    "id": 758,
+    "timestamp": 1601457264.756,
+    "latitude": 51.52402571,
+    "longitude": 5.86541251,
+    "altitude": 89.62633286
+  },
+  {
+    "id": 762,
+    "timestamp": 1601457265.475,
+    "latitude": 51.52044971,
+    "longitude": 5.86454629,
+    "altitude": 65.61209289
+  },
+  {
+    "id": 761,
+    "timestamp": 1601457265.506,
+    "latitude": 51.52125268,
+    "longitude": 5.86648996,
+    "altitude": 50.44992120000001
+  },
+  {
+    "id": 764,
+    "timestamp": 1601457265.537,
+    "latitude": 51.52168255,
+    "longitude": 5.86373786,
+    "altitude": 35.76752981
+  },
+  {
+    "id": 763,
+    "timestamp": 1601457265.763,
+    "latitude": 51.52402414,
+    "longitude": 5.86540605,
+    "altitude": 86.91488234
+  },
+  {
+    "id": 766,
+    "timestamp": 1601457266.483,
+    "latitude": 51.52049418,
+    "longitude": 5.86466889,
+    "altitude": 62.03542305
+  },
+  {
+    "id": 765,
+    "timestamp": 1601457266.523,
+    "latitude": 51.52121709,
+    "longitude": 5.8664248,
+    "altitude": 51.98583856
+  },
+  {
+    "id": 768,
+    "timestamp": 1601457266.561,
+    "latitude": 51.5216951,
+    "longitude": 5.86370201,
+    "altitude": 37.86604918
+  },
+  {
+    "id": 767,
+    "timestamp": 1601457266.799,
+    "latitude": 51.52405852,
+    "longitude": 5.86543608,
+    "altitude": 81.32839372
+  },
+  {
+    "id": 769,
+    "timestamp": 1601457267.439,
+    "latitude": 51.52050413,
+    "longitude": 5.86480679,
+    "altitude": 57.91675818
+  },
+  {
+    "id": 771,
+    "timestamp": 1601457267.464,
+    "latitude": 51.52119592,
+    "longitude": 5.86632572,
+    "altitude": 52.5158418
+  },
+  {
+    "id": 772,
+    "timestamp": 1601457267.598,
+    "latitude": 51.52172231,
+    "longitude": 5.86355454,
+    "altitude": 34.97512955
+  },
+  {
+    "id": 770,
+    "timestamp": 1601457267.708,
+    "latitude": 51.52409645,
+    "longitude": 5.86547978,
+    "altitude": 77.53701312
+  },
+  {
+    "id": 773,
+    "timestamp": 1601457268.513,
+    "latitude": 51.52053426,
+    "longitude": 5.86494841,
+    "altitude": 58.85840731
+  },
+  {
+    "id": 775,
+    "timestamp": 1601457268.538,
+    "latitude": 51.52114815,
+    "longitude": 5.86618022,
+    "altitude": 52.5670748
+  },
+  {
+    "id": 774,
+    "timestamp": 1601457268.769,
+    "latitude": 51.52406954,
+    "longitude": 5.86543771,
+    "altitude": 74.67040378
+  },
+  {
+    "id": 776,
+    "timestamp": 1601457269.406,
+    "latitude": 51.52055454,
+    "longitude": 5.8650817,
+    "altitude": 61.00543584
+  },
+  {
+    "id": 778,
+    "timestamp": 1601457269.516,
+    "latitude": 51.52105414,
+    "longitude": 5.86603774,
+    "altitude": 53.23917599
+  },
+  {
+    "id": 779,
+    "timestamp": 1601457269.539,
+    "latitude": 51.52150772,
+    "longitude": 5.86294903,
+    "altitude": 37.39885827
+  },
+  {
+    "id": 777,
+    "timestamp": 1601457269.765,
+    "latitude": 51.52408626,
+    "longitude": 5.86545603,
+    "altitude": 71.94124616
+  },
+  {
+    "id": 780,
+    "timestamp": 1601457270.505,
+    "latitude": 51.52059048,
+    "longitude": 5.86521233,
+    "altitude": 57.54589489
+  },
+  {
+    "id": 781,
+    "timestamp": 1601457270.516,
+    "latitude": 51.52101019,
+    "longitude": 5.86588636,
+    "altitude": 52.23816754
+  },
+  {
+    "id": 782,
+    "timestamp": 1601457270.756,
+    "latitude": 51.52408339,
+    "longitude": 5.86544567,
+    "altitude": 70.92581043
+  },
+  {
+    "id": 783,
+    "timestamp": 1601457271.459,
+    "latitude": 51.52061331,
+    "longitude": 5.86533597,
+    "altitude": 56.95333691
+  },
+  {
+    "id": 785,
+    "timestamp": 1601457271.471,
+    "latitude": 51.52095094,
+    "longitude": 5.86564016,
+    "altitude": 58.45099247
+  },
+  {
+    "id": 786,
+    "timestamp": 1601457271.5,
+    "latitude": 51.52140506,
+    "longitude": 5.86251513,
+    "altitude": 37.2520428
+  },
+  {
+    "id": 784,
+    "timestamp": 1601457271.727,
+    "latitude": 51.52403388,
+    "longitude": 5.86540598,
+    "altitude": 90.27640026
+  },
+  {
+    "id": 789,
+    "timestamp": 1601457272.447,
+    "latitude": 51.52064023,
+    "longitude": 5.86546272,
+    "altitude": 57.26484086
+  },
+  {
+    "id": 790,
+    "timestamp": 1601457272.461,
+    "latitude": 51.52091242,
+    "longitude": 5.86545492,
+    "altitude": 59.52771841
+  },
+  {
+    "id": 787,
+    "timestamp": 1601457272.475,
+    "latitude": 51.52117275,
+    "longitude": 5.86244075,
+    "altitude": 45.12744612
+  },
+  {
+    "id": 788,
+    "timestamp": 1601457272.699,
+    "latitude": 51.52391756,
+    "longitude": 5.86528764,
+    "altitude": 95.4738697
+  },
+  {
+    "id": 791,
+    "timestamp": 1601457273.503,
+    "latitude": 51.52065937,
+    "longitude": 5.86559554,
+    "altitude": 60.26358839
+  },
+  {
+    "id": 792,
+    "timestamp": 1601457273.515,
+    "latitude": 51.52086276,
+    "longitude": 5.8652667,
+    "altitude": 61.77651597
+  },
+  {
+    "id": 793,
+    "timestamp": 1601457273.53,
+    "latitude": 51.52102733,
+    "longitude": 5.86223582,
+    "altitude": 53.15307366
+  },
+  {
+    "id": 794,
+    "timestamp": 1601457274.512,
+    "latitude": 51.52069247,
+    "longitude": 5.86570583,
+    "altitude": 55.99656073
+  },
+  {
+    "id": 796,
+    "timestamp": 1601457274.512,
+    "latitude": 51.52077563,
+    "longitude": 5.86512937,
+    "altitude": 58.05899479
+  },
+  {
+    "id": 795,
+    "timestamp": 1601457274.541,
+    "latitude": 51.52095512,
+    "longitude": 5.86206727,
+    "altitude": 53.13713602
+  },
+  {
+    "id": 797,
+    "timestamp": 1601457275.468,
+    "latitude": 51.52071271,
+    "longitude": 5.86582726,
+    "altitude": 55.94565833
+  },
+  {
+    "id": 799,
+    "timestamp": 1601457275.468,
+    "latitude": 51.52067579,
+    "longitude": 5.86500668,
+    "altitude": 59.36240143
+  },
+  {
+    "id": 800,
+    "timestamp": 1601457275.534,
+    "latitude": 51.52113658,
+    "longitude": 5.86196685,
+    "altitude": 52.10147984
+  },
+  {
+    "id": 798,
+    "timestamp": 1601457275.708,
+    "latitude": 51.52398322,
+    "longitude": 5.86535604,
+    "altitude": 87.39117912
+  },
+  {
+    "id": 801,
+    "timestamp": 1601457276.491,
+    "latitude": 51.52072825,
+    "longitude": 5.86595833,
+    "altitude": 57.90416153
+  },
+  {
+    "id": 803,
+    "timestamp": 1601457276.507,
+    "latitude": 51.52076657,
+    "longitude": 5.86491387,
+    "altitude": 53.79719273
+  },
+  {
+    "id": 804,
+    "timestamp": 1601457276.539,
+    "latitude": 51.52128942,
+    "longitude": 5.86180213,
+    "altitude": 47.97423581
+  },
+  {
+    "id": 802,
+    "timestamp": 1601457276.762,
+    "latitude": 51.52406347,
+    "longitude": 5.86544876,
+    "altitude": 86.11358706
+  },
+  {
+    "id": 805,
+    "timestamp": 1601457277.465,
+    "latitude": 51.52075667,
+    "longitude": 5.866077099999999,
+    "altitude": 56.59439295
+  },
+  {
+    "id": 807,
+    "timestamp": 1601457277.465,
+    "latitude": 51.5206109,
+    "longitude": 5.86479163,
+    "altitude": 56.70195885
+  },
+  {
+    "id": 808,
+    "timestamp": 1601457277.515,
+    "latitude": 51.52129315,
+    "longitude": 5.86163854,
+    "altitude": 43.78045592
+  },
+  {
+    "id": 806,
+    "timestamp": 1601457277.746,
+    "latitude": 51.52410357,
+    "longitude": 5.86549571,
+    "altitude": 82.03595869
+  },
+  {
+    "id": 810,
+    "timestamp": 1601457278.421,
+    "latitude": 51.52078352,
+    "longitude": 5.86619694,
+    "altitude": 55.43724014
+  },
+  {
+    "id": 811,
+    "timestamp": 1601457278.421,
+    "latitude": 51.52056368,
+    "longitude": 5.86477218,
+    "altitude": 55.88587064
+  },
+  {
+    "id": 809,
+    "timestamp": 1601457278.766,
+    "latitude": 51.52417967,
+    "longitude": 5.86540978,
+    "altitude": 58.150535
+  },
+  {
+    "id": 813,
+    "timestamp": 1601457279.462,
+    "latitude": 51.52080911,
+    "longitude": 5.86631672,
+    "altitude": 57.91205361
+  },
+  {
+    "id": 814,
+    "timestamp": 1601457279.462,
+    "latitude": 51.52052542,
+    "longitude": 5.8646430999999986,
+    "altitude": 50.84410936
+  },
+  {
+    "id": 812,
+    "timestamp": 1601457279.734,
+    "latitude": 51.52401893,
+    "longitude": 5.86526789,
+    "altitude": 53.89712136
+  },
+  {
+    "id": 815,
+    "timestamp": 1601457280.442,
+    "latitude": 51.52082867,
+    "longitude": 5.86644181,
+    "altitude": 54.68067048
+  },
+  {
+    "id": 816,
+    "timestamp": 1601457280.471,
+    "latitude": 51.52107932,
+    "longitude": 5.86137895,
+    "altitude": 41.80783641
+  },
+  {
+    "id": 818,
+    "timestamp": 1601457281.507,
+    "latitude": 51.52085207,
+    "longitude": 5.86658293,
+    "altitude": 57.56285836
+  },
+  {
+    "id": 819,
+    "timestamp": 1601457281.546,
+    "latitude": 51.52125075,
+    "longitude": 5.86130191,
+    "altitude": 38.18255184
+  },
+  {
+    "id": 817,
+    "timestamp": 1601457281.769,
+    "latitude": 51.52400151,
+    "longitude": 5.86531453,
+    "altitude": 56.79963108
+  },
+  {
+    "id": 822,
+    "timestamp": 1601457282.431,
+    "latitude": 51.52014363,
+    "longitude": 5.86408781,
+    "altitude": 60.48453621
+  },
+  {
+    "id": 820,
+    "timestamp": 1601457282.444,
+    "latitude": 51.52087226,
+    "longitude": 5.86671348,
+    "altitude": 58.40425832
+  },
+  {
+    "id": 821,
+    "timestamp": 1601457282.595,
+    "latitude": 51.52134918,
+    "longitude": 5.86125928,
+    "altitude": 34.99526339
+  },
+  {
+    "id": 824,
+    "timestamp": 1601457283.376,
+    "latitude": 51.51985159,
+    "longitude": 5.86385834,
+    "altitude": 58.14861362
+  },
+  {
+    "id": 823,
+    "timestamp": 1601457283.498,
+    "latitude": 51.52089259,
+    "longitude": 5.86685451,
+    "altitude": 59.45423388
+  },
+  {
+    "id": 826,
+    "timestamp": 1601457284.423,
+    "latitude": 51.51970444,
+    "longitude": 5.863811,
+    "altitude": 56.1054578
+  },
+  {
+    "id": 825,
+    "timestamp": 1601457284.453,
+    "latitude": 51.52091822,
+    "longitude": 5.86698535,
+    "altitude": 60.00066681
+  },
+  {
+    "id": 827,
+    "timestamp": 1601457284.484,
+    "latitude": 51.52112647,
+    "longitude": 5.86119418,
+    "altitude": 33.66095478
+  },
+  {
+    "id": 829,
+    "timestamp": 1601457285.406,
+    "latitude": 51.51969574,
+    "longitude": 5.86368682,
+    "altitude": 48.32588298
+  },
+  {
+    "id": 828,
+    "timestamp": 1601457285.467,
+    "latitude": 51.52093642,
+    "longitude": 5.86712334,
+    "altitude": 60.69232852
+  },
+  {
+    "id": 830,
+    "timestamp": 1601457285.511,
+    "latitude": 51.52100087,
+    "longitude": 5.86100232,
+    "altitude": 36.20414003
+  },
+  {
+    "id": 832,
+    "timestamp": 1601457287.428,
+    "latitude": 51.51959962,
+    "longitude": 5.86356268,
+    "altitude": 35.02728575
+  },
+  {
+    "id": 831,
+    "timestamp": 1601457287.459,
+    "latitude": 51.52097607,
+    "longitude": 5.86725898,
+    "altitude": 63.76309841
+  },
+  {
+    "id": 833,
+    "timestamp": 1601457287.49,
+    "latitude": 51.52066428,
+    "longitude": 5.86094682,
+    "altitude": 44.74309329
+  },
+  {
+    "id": 835,
+    "timestamp": 1601457288.399,
+    "latitude": 51.51951875,
+    "longitude": 5.86341268,
+    "altitude": 31.48913218
+  },
+  {
+    "id": 834,
+    "timestamp": 1601457288.536,
+    "latitude": 51.52101814,
+    "longitude": 5.86729267,
+    "altitude": 77.93939857
+  },
+  {
+    "id": 837,
+    "timestamp": 1601457289.429,
+    "latitude": 51.51949319,
+    "longitude": 5.86326309,
+    "altitude": 31.35234944
+  },
+  {
+    "id": 836,
+    "timestamp": 1601457289.457,
+    "latitude": 51.52101137,
+    "longitude": 5.86727832,
+    "altitude": 77.27447719
+  },
+  {
+    "id": 839,
+    "timestamp": 1601457290.349,
+    "latitude": 51.51930786,
+    "longitude": 5.86320654,
+    "altitude": 33.63743812
+  },
+  {
+    "id": 838,
+    "timestamp": 1601457290.506,
+    "latitude": 51.52102741,
+    "longitude": 5.86723444,
+    "altitude": 71.31719014
+  },
+  {
+    "id": 840,
+    "timestamp": 1601457291.425,
+    "latitude": 51.52101008,
+    "longitude": 5.86722812,
+    "altitude": 68.03717663
+  },
+  {
+    "id": 842,
+    "timestamp": 1601457292.421,
+    "latitude": 51.51905097,
+    "longitude": 5.8630356,
+    "altitude": 36.7790384
+  },
+  {
+    "id": 841,
+    "timestamp": 1601457292.46,
+    "latitude": 51.52097406,
+    "longitude": 5.86720892,
+    "altitude": 54.44895003
+  },
+  {
+    "id": 844,
+    "timestamp": 1601457293.42,
+    "latitude": 51.51899075,
+    "longitude": 5.86287614,
+    "altitude": 39.01787861
+  },
+  {
+    "id": 843,
+    "timestamp": 1601457293.483,
+    "latitude": 51.52095196,
+    "longitude": 5.86722569,
+    "altitude": 53.72244906
+  },
+  {
+    "id": 846,
+    "timestamp": 1601457294.438,
+    "latitude": 51.51892493,
+    "longitude": 5.862674299999999,
+    "altitude": 37.55842779
+  },
+  {
+    "id": 845,
+    "timestamp": 1601457294.488,
+    "latitude": 51.52097976,
+    "longitude": 5.86722242,
+    "altitude": 54.20346148
+  },
+  {
+    "id": 847,
+    "timestamp": 1601457295.447,
+    "latitude": 51.52096186,
+    "longitude": 5.8671901,
+    "altitude": 47.5809294
+  },
+  {
+    "id": 848,
+    "timestamp": 1601457296.473,
+    "latitude": 51.52093669,
+    "longitude": 5.86720255,
+    "altitude": 46.94519064
+  },
+  {
+    "id": 850,
+    "timestamp": 1601457297.389,
+    "latitude": 51.51873286,
+    "longitude": 5.86200358,
+    "altitude": 40.60454699
+  },
+  {
+    "id": 849,
+    "timestamp": 1601457297.431,
+    "latitude": 51.52097620000001,
+    "longitude": 5.86721812,
+    "altitude": 54.9864938
+  },
+  {
+    "id": 852,
+    "timestamp": 1601457298.351,
+    "latitude": 51.51872717,
+    "longitude": 5.86172791,
+    "altitude": 48.01302772
+  },
+  {
+    "id": 851,
+    "timestamp": 1601457298.496,
+    "latitude": 51.52095992,
+    "longitude": 5.86723432,
+    "altitude": 47.30236215
+  },
+  {
+    "id": 853,
+    "timestamp": 1601457299.466,
+    "latitude": 51.52098376,
+    "longitude": 5.86722534,
+    "altitude": 57.61827578
+  },
+  {
+    "id": 854,
+    "timestamp": 1601457300.382,
+    "latitude": 51.51855684,
+    "longitude": 5.86139089,
+    "altitude": 52.32034039
+  },
+  {
+    "id": 855,
+    "timestamp": 1601457300.425,
+    "latitude": 51.52099213,
+    "longitude": 5.86725767,
+    "altitude": 70.78799649
+  },
+  {
+    "id": 856,
+    "timestamp": 1601457301.401,
+    "latitude": 51.51872188,
+    "longitude": 5.86113788,
+    "altitude": 58.96369287
+  },
+  {
+    "id": 857,
+    "timestamp": 1601457301.43,
+    "latitude": 51.52097285,
+    "longitude": 5.86733783,
+    "altitude": 99.58951835
+  },
+  {
+    "id": 858,
+    "timestamp": 1601457302.422,
+    "latitude": 51.52097011,
+    "longitude": 5.86725439,
+    "altitude": 84.96383353
+  },
+  {
+    "id": 859,
+    "timestamp": 1601457303.413,
+    "latitude": 51.52098387,
+    "longitude": 5.86727156,
+    "altitude": 80.19601267
+  },
+  {
+    "id": 861,
+    "timestamp": 1601457304.433,
+    "latitude": 51.5184834,
+    "longitude": 5.86089608,
+    "altitude": 53.73047514
+  },
+  {
+    "id": 860,
+    "timestamp": 1601457304.479,
+    "latitude": 51.5209805,
+    "longitude": 5.86727542,
+    "altitude": 75.19328259999997
+  },
+  {
+    "id": 862,
+    "timestamp": 1601457305.389,
+    "latitude": 51.51839810000001,
+    "longitude": 5.86090166,
+    "altitude": 47.04071054
+  },
+  {
+    "id": 863,
+    "timestamp": 1601457305.467,
+    "latitude": 51.52100753,
+    "longitude": 5.86725362,
+    "altitude": 73.27096754
+  },
+  {
+    "id": 865,
+    "timestamp": 1601457306.438,
+    "latitude": 51.51823523,
+    "longitude": 5.86055033,
+    "altitude": 64.81840339
+  },
+  {
+    "id": 864,
+    "timestamp": 1601457306.487,
+    "latitude": 51.52098163,
+    "longitude": 5.86726378,
+    "altitude": 78.14388335
+  },
+  {
+    "id": 866,
+    "timestamp": 1601457307.446,
+    "latitude": 51.52104057,
+    "longitude": 5.86724102,
+    "altitude": 78.21242242
+  },
+  {
+    "id": 867,
+    "timestamp": 1601457308.504,
+    "latitude": 51.52107455,
+    "longitude": 5.86723892,
+    "altitude": 82.15932657
+  },
+  {
+    "id": 868,
+    "timestamp": 1601457309.486,
+    "latitude": 51.5210056,
+    "longitude": 5.86728157,
+    "altitude": 81.47373504
+  },
+  {
+    "id": 869,
+    "timestamp": 1601457310.502,
+    "latitude": 51.52100567,
+    "longitude": 5.86727267,
+    "altitude": 84.26939985
+  },
+  {
+    "id": 870,
+    "timestamp": 1601457311.507,
+    "latitude": 51.52097936,
+    "longitude": 5.86726864,
+    "altitude": 77.96002791
+  },
+  {
+    "id": 871,
+    "timestamp": 1601457312.461,
+    "latitude": 51.52096517,
+    "longitude": 5.86727837,
+    "altitude": 78.66853652
+  },
+  {
+    "id": 872,
+    "timestamp": 1601457313.466,
+    "latitude": 51.52094835,
+    "longitude": 5.8672606,
+    "altitude": 69.54021751
+  },
+  {
+    "id": 874,
+    "timestamp": 1601457314.431,
+    "latitude": 51.52009149,
+    "longitude": 5.86124946,
+    "altitude": 44.07110791
+  },
+  {
+    "id": 873,
+    "timestamp": 1601457315.459,
+    "latitude": 51.52098912,
+    "longitude": 5.86723065,
+    "altitude": 63.52812186
+  },
+  {
+    "id": 875,
+    "timestamp": 1601457317.465,
+    "latitude": 51.52095446,
+    "longitude": 5.86725537,
+    "altitude": 72.33040839
+  },
+  {
+    "id": 876,
+    "timestamp": 1601457317.465,
+    "latitude": 51.52007887,
+    "longitude": 5.86157664,
+    "altitude": 37.74888081
+  },
+  {
+    "id": 877,
+    "timestamp": 1601457318.548,
+    "latitude": 51.52102822,
+    "longitude": 5.86721024,
+    "altitude": 60.62823013
+  },
+  {
+    "id": 878,
+    "timestamp": 1601457319.411,
+    "latitude": 51.52099678,
+    "longitude": 5.86721601,
+    "altitude": 62.97919755
+  },
+  {
+    "id": 880,
+    "timestamp": 1601457320.403,
+    "latitude": 51.519882,
+    "longitude": 5.86164657,
+    "altitude": 31.70971642
+  },
+  {
+    "id": 879,
+    "timestamp": 1601457320.518,
+    "latitude": 51.52098324,
+    "longitude": 5.86722432,
+    "altitude": 59.599213
+  },
+  {
+    "id": 881,
+    "timestamp": 1601457321.477,
+    "latitude": 51.52096152,
+    "longitude": 5.86725019,
+    "altitude": 75.70586442
+  },
+  {
+    "id": 882,
+    "timestamp": 1601457321.477,
+    "latitude": 51.52001226,
+    "longitude": 5.86170465,
+    "altitude": 28.92178945
+  },
+  {
+    "id": 883,
+    "timestamp": 1601457322.512,
+    "latitude": 51.52094792,
+    "longitude": 5.86723287,
+    "altitude": 65.27924739999999
+  },
+  {
+    "id": 884,
+    "timestamp": 1601457322.512,
+    "latitude": 51.52016315,
+    "longitude": 5.86183183,
+    "altitude": 27.8172028
+  },
+  {
+    "id": 885,
+    "timestamp": 1601457323.459,
+    "latitude": 51.52017705,
+    "longitude": 5.86196613,
+    "altitude": 27.47681678
+  },
+  {
+    "id": 886,
+    "timestamp": 1601457324.513,
+    "latitude": 51.52016841,
+    "longitude": 5.86222494,
+    "altitude": 27.41154791
+  },
+  {
+    "id": 887,
+    "timestamp": 1601457325.474,
+    "latitude": 51.52029026,
+    "longitude": 5.8624193,
+    "altitude": 27.54060138
+  },
+  {
+    "id": 888,
+    "timestamp": 1601457326.497,
+    "latitude": 51.52095655,
+    "longitude": 5.86722926,
+    "altitude": 59.41334583
+  },
+  {
+    "id": 889,
+    "timestamp": 1601457327.5,
+    "latitude": 51.52097723,
+    "longitude": 5.86724469,
+    "altitude": 59.08631406
+  },
+  {
+    "id": 890,
+    "timestamp": 1601457327.524,
+    "latitude": 51.5206058,
+    "longitude": 5.86270365,
+    "altitude": 27.75408449
+  },
+  {
+    "id": 892,
+    "timestamp": 1601457328.515,
+    "latitude": 51.52099101,
+    "longitude": 5.86728518,
+    "altitude": 58.22477517
+  },
+  {
+    "id": 891,
+    "timestamp": 1601457328.531,
+    "latitude": 51.52070171,
+    "longitude": 5.86287491,
+    "altitude": 28.083125
+  },
+  {
+    "id": 893,
+    "timestamp": 1601457329.482,
+    "latitude": 51.52099826,
+    "longitude": 5.86735231,
+    "altitude": 59.03220839
+  },
+  {
+    "id": 894,
+    "timestamp": 1601457329.502,
+    "latitude": 51.52072874,
+    "longitude": 5.86305402,
+    "altitude": 28.32407086
+  },
+  {
+    "id": 895,
+    "timestamp": 1601457331.423,
+    "latitude": 51.52102989,
+    "longitude": 5.86753367,
+    "altitude": 60.22504523
+  },
+  {
+    "id": 896,
+    "timestamp": 1601457331.546,
+    "latitude": 51.52106701,
+    "longitude": 5.86336657,
+    "altitude": 28.53743459
+  },
+  {
+    "id": 897,
+    "timestamp": 1601457332.462,
+    "latitude": 51.52104988,
+    "longitude": 5.86764438,
+    "altitude": 60.11506237
+  },
+  {
+    "id": 898,
+    "timestamp": 1601457332.503,
+    "latitude": 51.52122494,
+    "longitude": 5.86351938,
+    "altitude": 28.71672444
+  },
+  {
+    "id": 899,
+    "timestamp": 1601457333.485,
+    "latitude": 51.52107134,
+    "longitude": 5.86776165,
+    "altitude": 60.44100668
+  },
+  {
+    "id": 900,
+    "timestamp": 1601457333.513,
+    "latitude": 51.5211956,
+    "longitude": 5.86369641,
+    "altitude": 28.84279445
+  },
+  {
+    "id": 901,
+    "timestamp": 1601457334.431,
+    "latitude": 51.52109366,
+    "longitude": 5.86787372,
+    "altitude": 60.47754528
+  },
+  {
+    "id": 902,
+    "timestamp": 1601457334.567,
+    "latitude": 51.52124105,
+    "longitude": 5.86386248,
+    "altitude": 28.86443951
+  },
+  {
+    "id": 903,
+    "timestamp": 1601457335.475,
+    "latitude": 51.5211075,
+    "longitude": 5.86800004,
+    "altitude": 60.87519476
+  },
+  {
+    "id": 904,
+    "timestamp": 1601457335.531,
+    "latitude": 51.52139769,
+    "longitude": 5.86398016,
+    "altitude": 29.01869942
+  },
+  {
+    "id": 905,
+    "timestamp": 1601457337.475,
+    "latitude": 51.52114588,
+    "longitude": 5.86821181,
+    "altitude": 61.68859724
+  },
+  {
+    "id": 906,
+    "timestamp": 1601457337.529,
+    "latitude": 51.52149382,
+    "longitude": 5.86431997,
+    "altitude": 29.05295387
+  },
+  {
+    "id": 907,
+    "timestamp": 1601457339.474,
+    "latitude": 51.52119063,
+    "longitude": 5.86824643,
+    "altitude": 59.54046179
+  },
+  {
+    "id": 908,
+    "timestamp": 1601457339.548,
+    "latitude": 51.52175883,
+    "longitude": 5.86455028,
+    "altitude": 30.36862397
+  },
+  {
+    "id": 909,
+    "timestamp": 1601457340.513,
+    "latitude": 51.52121228,
+    "longitude": 5.8682578,
+    "altitude": 66.65715664
+  },
+  {
+    "id": 910,
+    "timestamp": 1601457342.481,
+    "latitude": 51.52116965,
+    "longitude": 5.86824854,
+    "altitude": 67.72410944
+  },
+  {
+    "id": 911,
+    "timestamp": 1601457343.423,
+    "latitude": 51.52114186,
+    "longitude": 5.86821747,
+    "altitude": 66.38240693
+  },
+  {
+    "id": 912,
+    "timestamp": 1601457344.466,
+    "latitude": 51.52112015,
+    "longitude": 5.86817224,
+    "altitude": 65.64415577
+  },
+  {
+    "id": 913,
+    "timestamp": 1601457345.422,
+    "latitude": 51.52112698,
+    "longitude": 5.86809989,
+    "altitude": 65.18649684
+  },
+  {
+    "id": 914,
+    "timestamp": 1601457346.458,
+    "latitude": 51.52109904,
+    "longitude": 5.86801627,
+    "altitude": 62.88607578
+  },
+  {
+    "id": 915,
+    "timestamp": 1601457347.488,
+    "latitude": 51.52107437,
+    "longitude": 5.86792657,
+    "altitude": 62.44834573
+  },
+  {
+    "id": 916,
+    "timestamp": 1601457348.43,
+    "latitude": 51.52106321,
+    "longitude": 5.86782025,
+    "altitude": 60.94026894
+  },
+  {
+    "id": 917,
+    "timestamp": 1601457350.455,
+    "latitude": 51.52102619,
+    "longitude": 5.86759775,
+    "altitude": 59.75643420000001
+  },
+  {
+    "id": 918,
+    "timestamp": 1601457352.464,
+    "latitude": 51.52098282,
+    "longitude": 5.86737877,
+    "altitude": 61.29951977
+  },
+  {
+    "id": 919,
+    "timestamp": 1601457352.716,
+    "latitude": 51.52343384,
+    "longitude": 5.86432738,
+    "altitude": 49.79122486
+  },
+  {
+    "id": 920,
+    "timestamp": 1601457353.474,
+    "latitude": 51.52096079,
+    "longitude": 5.86726537,
+    "altitude": 61.59280931
+  },
+  {
+    "id": 921,
+    "timestamp": 1601457353.721,
+    "latitude": 51.52334735,
+    "longitude": 5.8642066,
+    "altitude": 52.34940055
+  },
+  {
+    "id": 922,
+    "timestamp": 1601457354.463,
+    "latitude": 51.52084389,
+    "longitude": 5.86716888,
+    "altitude": 48.81893487
+  },
+  {
+    "id": 923,
+    "timestamp": 1601457354.71,
+    "latitude": 51.52326148,
+    "longitude": 5.8640894,
+    "altitude": 57.14675266
+  },
+  {
+    "id": 924,
+    "timestamp": 1601457355.503,
+    "latitude": 51.52086926,
+    "longitude": 5.86703613,
+    "altitude": 52.11272458
+  },
+  {
+    "id": 925,
+    "timestamp": 1601457355.621,
+    "latitude": 51.52318244,
+    "longitude": 5.86398025,
+    "altitude": 63.25503673
+  },
+  {
+    "id": 926,
+    "timestamp": 1601457356.514,
+    "latitude": 51.52088667,
+    "longitude": 5.8669147000000015,
+    "altitude": 54.87588985
+  },
+  {
+    "id": 927,
+    "timestamp": 1601457356.649,
+    "latitude": 51.52310543,
+    "longitude": 5.86386263,
+    "altitude": 67.85403354
+  },
+  {
+    "id": 928,
+    "timestamp": 1601457357.475,
+    "latitude": 51.52088244,
+    "longitude": 5.86680196,
+    "altitude": 57.3756348
+  },
+  {
+    "id": 929,
+    "timestamp": 1601457357.61,
+    "latitude": 51.52300119,
+    "longitude": 5.86373191,
+    "altitude": 71.09621103
+  },
+  {
+    "id": 930,
+    "timestamp": 1601457358.464,
+    "latitude": 51.52086864,
+    "longitude": 5.86669123,
+    "altitude": 58.35410097
+  },
+  {
+    "id": 931,
+    "timestamp": 1601457358.638,
+    "latitude": 51.52290852,
+    "longitude": 5.86360418,
+    "altitude": 72.33018401
+  },
+  {
+    "id": 932,
+    "timestamp": 1601457359.433,
+    "latitude": 51.52084265,
+    "longitude": 5.86658396,
+    "altitude": 57.08151481
+  },
+  {
+    "id": 933,
+    "timestamp": 1601457359.646,
+    "latitude": 51.52283189999999,
+    "longitude": 5.86348807,
+    "altitude": 71.95964731
+  },
+  {
+    "id": 934,
+    "timestamp": 1601457360.46,
+    "latitude": 51.520823,
+    "longitude": 5.86645766,
+    "altitude": 59.71956513
+  },
+  {
+    "id": 935,
+    "timestamp": 1601457360.683,
+    "latitude": 51.52275974,
+    "longitude": 5.86336304,
+    "altitude": 66.82518775
+  },
+  {
+    "id": 936,
+    "timestamp": 1601457361.416,
+    "latitude": 51.52079341,
+    "longitude": 5.86634664,
+    "altitude": 57.62011052
+  },
+  {
+    "id": 937,
+    "timestamp": 1601457361.642,
+    "latitude": 51.52267174,
+    "longitude": 5.86323489,
+    "altitude": 63.76183979
+  },
+  {
+    "id": 938,
+    "timestamp": 1601457362.494,
+    "latitude": 51.52076171,
+    "longitude": 5.86623961,
+    "altitude": 59.11545203
+  },
+  {
+    "id": 939,
+    "timestamp": 1601457362.623,
+    "latitude": 51.52259453,
+    "longitude": 5.86310611,
+    "altitude": 61.03373221
+  },
+  {
+    "id": 940,
+    "timestamp": 1601457363.479,
+    "latitude": 51.52081559,
+    "longitude": 5.8660776,
+    "altitude": 85.83730739
+  },
+  {
+    "id": 941,
+    "timestamp": 1601457363.668,
+    "latitude": 51.52253137,
+    "longitude": 5.86298315,
+    "altitude": 63.10613174
+  },
+  {
+    "id": 945,
+    "timestamp": 1601457364.47,
+    "latitude": 51.5208027,
+    "longitude": 5.86592652,
+    "altitude": 77.56752900000002
+  },
+  {
+    "id": 942,
+    "timestamp": 1601457364.648,
+    "latitude": 51.52246002,
+    "longitude": 5.86285912,
+    "altitude": 63.29881057
+  },
+  {
+    "id": 943,
+    "timestamp": 1601457365.462,
+    "latitude": 51.52075222,
+    "longitude": 5.86588084,
+    "altitude": 72.51030764
+  },
+  {
+    "id": 944,
+    "timestamp": 1601457365.547,
+    "latitude": 51.52235541,
+    "longitude": 5.86273003,
+    "altitude": 69.09175176
+  },
+  {
+    "id": 946,
+    "timestamp": 1601457367.47,
+    "latitude": 51.52063229,
+    "longitude": 5.8656811,
+    "altitude": 62.7396694
+  },
+  {
+    "id": 947,
+    "timestamp": 1601457367.559,
+    "latitude": 51.5221821,
+    "longitude": 5.86247467,
+    "altitude": 76.38405019
+  },
+  {
+    "id": 948,
+    "timestamp": 1601457368.524,
+    "latitude": 51.52062399,
+    "longitude": 5.86556671,
+    "altitude": 58.16338674
+  },
+  {
+    "id": 949,
+    "timestamp": 1601457368.618,
+    "latitude": 51.52211371,
+    "longitude": 5.86233887,
+    "altitude": 69.91613074
+  },
+  {
+    "id": 951,
+    "timestamp": 1601457369.448,
+    "latitude": 51.52060401,
+    "longitude": 5.86546217,
+    "altitude": 59.13620995
+  },
+  {
+    "id": 950,
+    "timestamp": 1601457369.523,
+    "latitude": 51.52202053,
+    "longitude": 5.86221648,
+    "altitude": 65.27238364
+  },
+  {
+    "id": 952,
+    "timestamp": 1601457370.465,
+    "latitude": 51.5205955,
+    "longitude": 5.86533754,
+    "altitude": 58.03038509
+  },
+  {
+    "id": 953,
+    "timestamp": 1601457370.554,
+    "latitude": 51.52194379,
+    "longitude": 5.8620902,
+    "altitude": 59.15322896
+  },
+  {
+    "id": 955,
+    "timestamp": 1601457371.492,
+    "latitude": 51.52057446,
+    "longitude": 5.8652197,
+    "altitude": 57.41144954
+  },
+  {
+    "id": 954,
+    "timestamp": 1601457371.577,
+    "latitude": 51.52187378,
+    "longitude": 5.86196967,
+    "altitude": 57.87000519
+  },
+  {
+    "id": 956,
+    "timestamp": 1601457373.444,
+    "latitude": 51.52054494,
+    "longitude": 5.86498739,
+    "altitude": 59.53610332
+  },
+  {
+    "id": 957,
+    "timestamp": 1601457373.529,
+    "latitude": 51.52173691,
+    "longitude": 5.86173315,
+    "altitude": 66.80724304
+  },
+  {
+    "id": 958,
+    "timestamp": 1601457374.481,
+    "latitude": 51.52057157,
+    "longitude": 5.86485344,
+    "altitude": 60.70487759
+  },
+  {
+    "id": 959,
+    "timestamp": 1601457374.536,
+    "latitude": 51.52164506,
+    "longitude": 5.86161236,
+    "altitude": 71.20691399
+  },
+  {
+    "id": 960,
+    "timestamp": 1601457375.451,
+    "latitude": 51.52055065,
+    "longitude": 5.86471646,
+    "altitude": 58.91807045
+  },
+  {
+    "id": 961,
+    "timestamp": 1601457375.523,
+    "latitude": 51.5215705,
+    "longitude": 5.86149589,
+    "altitude": 75.49398362
+  },
+  {
+    "id": 962,
+    "timestamp": 1601457376.538,
+    "latitude": 51.52053241,
+    "longitude": 5.86460142,
+    "altitude": 55.71551583
+  },
+  {
+    "id": 963,
+    "timestamp": 1601457376.624,
+    "latitude": 51.52149798,
+    "longitude": 5.86136311,
+    "altitude": 69.64022634
+  },
+  {
+    "id": 964,
+    "timestamp": 1601457377.516,
+    "latitude": 51.52053205,
+    "longitude": 5.86450459,
+    "altitude": 59.36411699
+  },
+  {
+    "id": 965,
+    "timestamp": 1601457377.579,
+    "latitude": 51.52142376,
+    "longitude": 5.86124516,
+    "altitude": 62.6683696
+  },
+  {
+    "id": 966,
+    "timestamp": 1601457378.485,
+    "latitude": 51.52069681,
+    "longitude": 5.86433735,
+    "altitude": 90.28962661
+  },
+  {
+    "id": 968,
+    "timestamp": 1601457378.537,
+    "latitude": 51.52133582,
+    "longitude": 5.86112681,
+    "altitude": 56.57808246
+  },
+  {
+    "id": 967,
+    "timestamp": 1601457379.51,
+    "latitude": 51.52055893,
+    "longitude": 5.86425494,
+    "altitude": 89.18823538
+  },
+  {
+    "id": 969,
+    "timestamp": 1601457379.564,
+    "latitude": 51.52124867,
+    "longitude": 5.86102808,
+    "altitude": 54.65577247
+  },
+  {
+    "id": 970,
+    "timestamp": 1601457380.509,
+    "latitude": 51.5204574,
+    "longitude": 5.86416889,
+    "altitude": 81.26549606
+  },
+  {
+    "id": 971,
+    "timestamp": 1601457380.538,
+    "latitude": 51.52117456,
+    "longitude": 5.86096121,
+    "altitude": 53.59204163
+  },
+  {
+    "id": 972,
+    "timestamp": 1601457381.476,
+    "latitude": 51.52038244,
+    "longitude": 5.86409158,
+    "altitude": 75.83966562
+  },
+  {
+    "id": 973,
+    "timestamp": 1601457381.519,
+    "latitude": 51.52113303,
+    "longitude": 5.86091866,
+    "altitude": 52.05222724
+  },
+  {
+    "id": 974,
+    "timestamp": 1601457382.514,
+    "latitude": 51.52037886,
+    "longitude": 5.86402221,
+    "altitude": 68.75397589
+  },
+  {
+    "id": 975,
+    "timestamp": 1601457382.546,
+    "latitude": 51.52108263,
+    "longitude": 5.86088377,
+    "altitude": 51.00757709
+  },
+  {
+    "id": 976,
+    "timestamp": 1601457383.49,
+    "latitude": 51.52105962,
+    "longitude": 5.8608265,
+    "altitude": 59.30499854
+  },
+  {
+    "id": 977,
+    "timestamp": 1601457384.564,
+    "latitude": 51.52100483,
+    "longitude": 5.86075474,
+    "altitude": 68.01003253
+  },
+  {
+    "id": 978,
+    "timestamp": 1601457385.502,
+    "latitude": 51.52041985,
+    "longitude": 5.86398861,
+    "altitude": 67.17558804
+  },
+  {
+    "id": 979,
+    "timestamp": 1601457385.543,
+    "latitude": 51.5209643,
+    "longitude": 5.86070845,
+    "altitude": 77.34933355
+  },
+  {
+    "id": 980,
+    "timestamp": 1601457386.491,
+    "latitude": 51.52043779,
+    "longitude": 5.86398345,
+    "altitude": 58.36456504
+  },
+  {
+    "id": 981,
+    "timestamp": 1601457386.538,
+    "latitude": 51.52088514,
+    "longitude": 5.86069293,
+    "altitude": 91.53188273
+  },
+  {
+    "id": 983,
+    "timestamp": 1601457387.464,
+    "latitude": 51.52042837,
+    "longitude": 5.86399964,
+    "altitude": 62.62259114
+  },
+  {
+    "id": 982,
+    "timestamp": 1601457387.528,
+    "latitude": 51.52084927,
+    "longitude": 5.86070024,
+    "altitude": 96.84231817
+  },
+  {
+    "id": 985,
+    "timestamp": 1601457388.489,
+    "latitude": 51.52040575,
+    "longitude": 5.86401292,
+    "altitude": 64.23177143
+  },
+  {
+    "id": 984,
+    "timestamp": 1601457388.55,
+    "latitude": 51.52086629,
+    "longitude": 5.86070423,
+    "altitude": 97.40699614
+  },
+  {
+    "id": 986,
+    "timestamp": 1601457389.459,
+    "latitude": 51.52042651,
+    "longitude": 5.86400515,
+    "altitude": 67.06961593
+  },
+  {
+    "id": 987,
+    "timestamp": 1601457389.492,
+    "latitude": 51.5208877,
+    "longitude": 5.86072458,
+    "altitude": 97.76812606
+  },
+  {
+    "id": 988,
+    "timestamp": 1601457390.444,
+    "latitude": 51.52046966,
+    "longitude": 5.86408694,
+    "altitude": 117.60102049
+  },
+  {
+    "id": 989,
+    "timestamp": 1601457390.582,
+    "latitude": 51.52090605,
+    "longitude": 5.86073496,
+    "altitude": 99.7465369
+  },
+  {
+    "id": 990,
+    "timestamp": 1601457391.542,
+    "latitude": 51.52091959,
+    "longitude": 5.86074024,
+    "altitude": 99.62392468
+  },
+  {
+    "id": 991,
+    "timestamp": 1601457392.531,
+    "latitude": 51.52092872,
+    "longitude": 5.86074894,
+    "altitude": 105.89399243
+  },
+  {
+    "id": 992,
+    "timestamp": 1601457393.519,
+    "latitude": 51.52093354,
+    "longitude": 5.86074818,
+    "altitude": 103.88299899
+  },
+  {
+    "id": 993,
+    "timestamp": 1601457394.504,
+    "latitude": 51.52093486,
+    "longitude": 5.86073351,
+    "altitude": 99.565746
+  },
+  {
+    "id": 994,
+    "timestamp": 1601457395.514,
+    "latitude": 51.52093522,
+    "longitude": 5.86073214,
+    "altitude": 97.39445296
+  },
+  {
+    "id": 995,
+    "timestamp": 1601457396.52,
+    "latitude": 51.52093348,
+    "longitude": 5.86070994,
+    "altitude": 93.63776779
+  },
+  {
+    "id": 996,
+    "timestamp": 1601457397.495,
+    "latitude": 51.5209338,
+    "longitude": 5.86073293,
+    "altitude": 112.27348465
+  },
+  {
+    "id": 997,
+    "timestamp": 1601457398.554,
+    "latitude": 51.52093515,
+    "longitude": 5.86077393,
+    "altitude": 127.66540809
+  },
+  {
+    "id": 998,
+    "timestamp": 1601457399.538,
+    "latitude": 51.52093508,
+    "longitude": 5.86078599,
+    "altitude": 129.24187286
+  },
+  {
+    "id": 999,
+    "timestamp": 1601457400.526,
+    "latitude": 51.52093306,
+    "longitude": 5.86075844,
+    "altitude": 125.85621343
+  },
+  {
+    "id": 1000,
+    "timestamp": 1601457401.515,
+    "latitude": 51.52093236,
+    "longitude": 5.86075138,
+    "altitude": 117.39044591
+  },
+  {
+    "id": 1001,
+    "timestamp": 1601457402.551,
+    "latitude": 51.52092972,
+    "longitude": 5.8607063,
+    "altitude": 97.76369134
+  },
+  {
+    "id": 1002,
+    "timestamp": 1601457403.47,
+    "latitude": 51.52092786,
+    "longitude": 5.86067328,
+    "altitude": 73.9884256
+  },
+  {
+    "id": 1003,
+    "timestamp": 1601457406.543,
+    "latitude": 51.52092814,
+    "longitude": 5.86067751,
+    "altitude": 73.71962552
+  },
+  {
+    "id": 1004,
+    "timestamp": 1601457407.516,
+    "latitude": 51.52092917,
+    "longitude": 5.86069542,
+    "altitude": 77.85519554
+  },
+  {
+    "id": 1005,
+    "timestamp": 1601457408.588,
+    "latitude": 51.52093023,
+    "longitude": 5.86071416,
+    "altitude": 93.68251686
+  },
+  {
+    "id": 1006,
+    "timestamp": 1601457410.585,
+    "latitude": 51.52092972,
+    "longitude": 5.86070422,
+    "altitude": 94.72707802
+  },
+  {
+    "id": 1007,
+    "timestamp": 1601457411.45,
+    "latitude": 51.52067859,
+    "longitude": 5.86077042,
+    "altitude": 95.78942905
+  },
+  {
+    "id": 1008,
+    "timestamp": 1601457412.576,
+    "latitude": 51.52077585,
+    "longitude": 5.86077739,
+    "altitude": 128.95708431
+  },
+  {
+    "id": 1009,
+    "timestamp": 1601457413.568,
+    "latitude": 51.52085171,
+    "longitude": 5.86081947,
+    "altitude": 144.48883666
+  },
+  {
+    "id": 1010,
+    "timestamp": 1601457414.507,
+    "latitude": 51.52090427,
+    "longitude": 5.86086129,
+    "altitude": 159.49384174
+  },
+  {
+    "id": 1011,
+    "timestamp": 1601457417.487,
+    "latitude": 51.52094691,
+    "longitude": 5.86077826,
+    "altitude": 144.56799789
+  },
+  {
+    "id": 1012,
+    "timestamp": 1601457419.488,
+    "latitude": 51.52094639,
+    "longitude": 5.86069102,
+    "altitude": 109.05036282
+  },
+  {
+    "id": 1013,
+    "timestamp": 1601457420.544,
+    "latitude": 51.52094257,
+    "longitude": 5.8606988,
+    "altitude": 99.06568218
+  },
+  {
+    "id": 1014,
+    "timestamp": 1601457421.475,
+    "latitude": 51.52093736,
+    "longitude": 5.86067138,
+    "altitude": 76.98334865
+  },
+  {
+    "id": 1015,
+    "timestamp": 1601457422.587,
+    "latitude": 51.52093359,
+    "longitude": 5.86066457,
+    "altitude": 58.67708672
+  },
+  {
+    "id": 1016,
+    "timestamp": 1601457427.509,
+    "latitude": 51.52092985,
+    "longitude": 5.86068557,
+    "altitude": 46.81732105
+  },
+  {
+    "id": 1017,
+    "timestamp": 1601457428.53,
+    "latitude": 51.52098535,
+    "longitude": 5.8606926,
+    "altitude": 50.29024949
+  },
+  {
+    "id": 1018,
+    "timestamp": 1601457429.511,
+    "latitude": 51.5210093,
+    "longitude": 5.86073296,
+    "altitude": 53.74005144
+  },
+  {
+    "id": 1019,
+    "timestamp": 1601457430.558,
+    "latitude": 51.52104272,
+    "longitude": 5.86080534,
+    "altitude": 61.28000184
+  },
+  {
+    "id": 1020,
+    "timestamp": 1601457431.478,
+    "latitude": 51.52106796,
+    "longitude": 5.86090346,
+    "altitude": 75.25544261
+  },
+  {
+    "id": 1021,
+    "timestamp": 1601457432.561,
+    "latitude": 51.52112856,
+    "longitude": 5.86104282,
+    "altitude": 79.94630773
+  },
+  {
+    "id": 1022,
+    "timestamp": 1601457433.542,
+    "latitude": 51.52122674,
+    "longitude": 5.86118504,
+    "altitude": 76.51480255
+  },
+  {
+    "id": 1023,
+    "timestamp": 1601457434.558,
+    "latitude": 51.52134952,
+    "longitude": 5.86132506,
+    "altitude": 67.35843333
+  },
+  {
+    "id": 1024,
+    "timestamp": 1601457435.563,
+    "latitude": 51.52143658,
+    "longitude": 5.86147092,
+    "altitude": 60.45365237
+  },
+  {
+    "id": 1026,
+    "timestamp": 1601457436.439,
+    "latitude": 51.52050714,
+    "longitude": 5.86445266,
+    "altitude": 57.25646561
+  },
+  {
+    "id": 1025,
+    "timestamp": 1601457436.577,
+    "latitude": 51.52155694,
+    "longitude": 5.86161521,
+    "altitude": 58.44654981
+  },
+  {
+    "id": 1028,
+    "timestamp": 1601457437.435,
+    "latitude": 51.52052821,
+    "longitude": 5.86458045,
+    "altitude": 60.71482802
+  },
+  {
+    "id": 1027,
+    "timestamp": 1601457437.615,
+    "latitude": 51.52166247,
+    "longitude": 5.86176182,
+    "altitude": 66.59427423
+  },
+  {
+    "id": 1030,
+    "timestamp": 1601457438.529,
+    "latitude": 51.52055534,
+    "longitude": 5.86471393,
+    "altitude": 61.48276665
+  },
+  {
+    "id": 1029,
+    "timestamp": 1601457438.6,
+    "latitude": 51.52177055,
+    "longitude": 5.86190834,
+    "altitude": 72.17245835
+  },
+  {
+    "id": 1032,
+    "timestamp": 1601457439.503,
+    "latitude": 51.52057069,
+    "longitude": 5.86484293,
+    "altitude": 59.65184088
+  },
+  {
+    "id": 1031,
+    "timestamp": 1601457439.569,
+    "latitude": 51.52188137,
+    "longitude": 5.86204484,
+    "altitude": 68.81405631
+  },
+  {
+    "id": 1034,
+    "timestamp": 1601457440.446,
+    "latitude": 51.52058148,
+    "longitude": 5.86497855,
+    "altitude": 56.42483953
+  },
+  {
+    "id": 1033,
+    "timestamp": 1601457440.618,
+    "latitude": 51.5219601,
+    "longitude": 5.86217872,
+    "altitude": 60.90401652
+  },
+  {
+    "id": 1036,
+    "timestamp": 1601457441.499,
+    "latitude": 51.52060629,
+    "longitude": 5.86512556,
+    "altitude": 60.00288712
+  },
+  {
+    "id": 1035,
+    "timestamp": 1601457441.588,
+    "latitude": 51.52214957,
+    "longitude": 5.86233718,
+    "altitude": 63.35349264
+  },
+  {
+    "id": 1038,
+    "timestamp": 1601457442.462,
+    "latitude": 51.52062562,
+    "longitude": 5.86526567,
+    "altitude": 59.68278944
+  },
+  {
+    "id": 1037,
+    "timestamp": 1601457442.632,
+    "latitude": 51.52222351,
+    "longitude": 5.86248209,
+    "altitude": 64.25193042
+  },
+  {
+    "id": 1040,
+    "timestamp": 1601457443.482,
+    "latitude": 51.52064624,
+    "longitude": 5.8654023,
+    "altitude": 57.13463227
+  },
+  {
+    "id": 1039,
+    "timestamp": 1601457443.565,
+    "latitude": 51.52227147,
+    "longitude": 5.86261483,
+    "altitude": 70.32201893
+  },
+  {
+    "id": 1042,
+    "timestamp": 1601457444.515,
+    "latitude": 51.52066839,
+    "longitude": 5.86552967,
+    "altitude": 56.22099637
+  },
+  {
+    "id": 1041,
+    "timestamp": 1601457444.593,
+    "latitude": 51.52232456,
+    "longitude": 5.86275446,
+    "altitude": 74.52411984
+  },
+  {
+    "id": 1044,
+    "timestamp": 1601457445.443,
+    "latitude": 51.52068061,
+    "longitude": 5.86565408,
+    "altitude": 58.96067225
+  },
+  {
+    "id": 1043,
+    "timestamp": 1601457445.662,
+    "latitude": 51.52241399,
+    "longitude": 5.86289147,
+    "altitude": 71.95563791
+  },
+  {
+    "id": 1046,
+    "timestamp": 1601457446.493,
+    "latitude": 51.52070683,
+    "longitude": 5.86577135,
+    "altitude": 58.12343578
+  },
+  {
+    "id": 1045,
+    "timestamp": 1601457446.623,
+    "latitude": 51.52251913,
+    "longitude": 5.86302349,
+    "altitude": 65.87371876
+  },
+  {
+    "id": 1048,
+    "timestamp": 1601457447.424,
+    "latitude": 51.52072341,
+    "longitude": 5.86588059,
+    "altitude": 55.16240516
+  },
+  {
+    "id": 1047,
+    "timestamp": 1601457447.652,
+    "latitude": 51.52260923,
+    "longitude": 5.86315968,
+    "altitude": 62.46800883
+  },
+  {
+    "id": 1050,
+    "timestamp": 1601457448.478,
+    "latitude": 51.52075566,
+    "longitude": 5.86599155,
+    "altitude": 53.82356381
+  },
+  {
+    "id": 1049,
+    "timestamp": 1601457448.6,
+    "latitude": 51.52268056,
+    "longitude": 5.86329323,
+    "altitude": 64.49956596
+  },
+  {
+    "id": 1052,
+    "timestamp": 1601457449.508,
+    "latitude": 51.52076155,
+    "longitude": 5.8661157,
+    "altitude": 56.96590718
+  },
+  {
+    "id": 1051,
+    "timestamp": 1601457449.65,
+    "latitude": 51.52277470000001,
+    "longitude": 5.86343929,
+    "altitude": 65.37837691
+  },
+  {
+    "id": 1054,
+    "timestamp": 1601457450.469,
+    "latitude": 51.52078631,
+    "longitude": 5.86622436,
+    "altitude": 55.42385812
+  },
+  {
+    "id": 1053,
+    "timestamp": 1601457450.673,
+    "latitude": 51.52287249,
+    "longitude": 5.86358459,
+    "altitude": 67.49948741
+  },
+  {
+    "id": 1056,
+    "timestamp": 1601457451.454,
+    "latitude": 51.52082184,
+    "longitude": 5.86633956,
+    "altitude": 56.47135566
+  },
+  {
+    "id": 1055,
+    "timestamp": 1601457451.61,
+    "latitude": 51.52294992,
+    "longitude": 5.86371808,
+    "altitude": 69.80014236
+  },
+  {
+    "id": 1058,
+    "timestamp": 1601457452.513,
+    "latitude": 51.52083956,
+    "longitude": 5.86646179,
+    "altitude": 58.02588829999999
+  },
+  {
+    "id": 1057,
+    "timestamp": 1601457452.644,
+    "latitude": 51.52306749,
+    "longitude": 5.86387376,
+    "altitude": 68.13654664
+  },
+  {
+    "id": 1060,
+    "timestamp": 1601457453.526,
+    "latitude": 51.52085141,
+    "longitude": 5.86657952,
+    "altitude": 57.17956095
+  },
+  {
+    "id": 1059,
+    "timestamp": 1601457453.691,
+    "latitude": 51.52315524,
+    "longitude": 5.86401305,
+    "altitude": 66.27248535
+  },
+  {
+    "id": 1062,
+    "timestamp": 1601457454.455,
+    "latitude": 51.52086484,
+    "longitude": 5.86669681,
+    "altitude": 57.76889934
+  },
+  {
+    "id": 1061,
+    "timestamp": 1601457454.723,
+    "latitude": 51.52322314,
+    "longitude": 5.86413633,
+    "altitude": 63.91994132
+  },
+  {
+    "id": 1064,
+    "timestamp": 1601457455.464,
+    "latitude": 51.52087959,
+    "longitude": 5.86682086,
+    "altitude": 58.54327308
+  },
+  {
+    "id": 1063,
+    "timestamp": 1601457455.649,
+    "latitude": 51.52331335,
+    "longitude": 5.86427686,
+    "altitude": 66.28734409
+  },
+  {
+    "id": 1066,
+    "timestamp": 1601457456.505,
+    "latitude": 51.52090435,
+    "longitude": 5.86693675,
+    "altitude": 58.97804174
+  },
+  {
+    "id": 1065,
+    "timestamp": 1601457456.665,
+    "latitude": 51.52340574,
+    "longitude": 5.86442221,
+    "altitude": 69.2959912
+  },
+  {
+    "id": 1068,
+    "timestamp": 1601457457.477,
+    "latitude": 51.52093842,
+    "longitude": 5.86704717,
+    "altitude": 59.95813361
+  },
+  {
+    "id": 1067,
+    "timestamp": 1601457457.658,
+    "latitude": 51.52349364,
+    "longitude": 5.86456331,
+    "altitude": 72.49853133
+  },
+  {
+    "id": 1070,
+    "timestamp": 1601457458.527,
+    "latitude": 51.52095371,
+    "longitude": 5.86716979,
+    "altitude": 60.09967741
+  },
+  {
+    "id": 1069,
+    "timestamp": 1601457458.71,
+    "latitude": 51.52360301,
+    "longitude": 5.86472049,
+    "altitude": 73.89691602
+  },
+  {
+    "id": 1072,
+    "timestamp": 1601457459.465,
+    "latitude": 51.52097005,
+    "longitude": 5.86728477,
+    "altitude": 60.38052156
+  },
+  {
+    "id": 1071,
+    "timestamp": 1601457459.771,
+    "latitude": 51.52368955,
+    "longitude": 5.86485292,
+    "altitude": 73.22504869
+  },
+  {
+    "id": 1074,
+    "timestamp": 1601457460.511,
+    "latitude": 51.52099193,
+    "longitude": 5.86740267,
+    "altitude": 59.87733123
+  },
+  {
+    "id": 1073,
+    "timestamp": 1601457460.734,
+    "latitude": 51.52378897,
+    "longitude": 5.86499539,
+    "altitude": 70.94172115
+  },
+  {
+    "id": 1076,
+    "timestamp": 1601457461.463,
+    "latitude": 51.52100287,
+    "longitude": 5.86752382,
+    "altitude": 60.78709941
+  },
+  {
+    "id": 1075,
+    "timestamp": 1601457461.747,
+    "latitude": 51.52386606,
+    "longitude": 5.86512153,
+    "altitude": 71.61151929
+  },
+  {
+    "id": 1078,
+    "timestamp": 1601457462.513,
+    "latitude": 51.52102731,
+    "longitude": 5.86763811,
+    "altitude": 59.32447235
+  },
+  {
+    "id": 1077,
+    "timestamp": 1601457462.731,
+    "latitude": 51.52389505,
+    "longitude": 5.86521404,
+    "altitude": 91.74806318
+  },
+  {
+    "id": 1079,
+    "timestamp": 1601457463.485,
+    "latitude": 51.52105039999999,
+    "longitude": 5.86775418,
+    "altitude": 60.38816738
+  },
+  {
+    "id": 1081,
+    "timestamp": 1601457464.528,
+    "latitude": 51.52107343,
+    "longitude": 5.86787137,
+    "altitude": 59.75459808
+  },
+  {
+    "id": 1080,
+    "timestamp": 1601457464.746,
+    "latitude": 51.52400562,
+    "longitude": 5.86547985,
+    "altitude": 74.91137477
+  },
+  {
+    "id": 1082,
+    "timestamp": 1601457465.485,
+    "latitude": 51.52109572,
+    "longitude": 5.86798665,
+    "altitude": 60.79276296
+  },
+  {
+    "id": 1084,
+    "timestamp": 1601457466.52,
+    "latitude": 51.52113798,
+    "longitude": 5.86809373,
+    "altitude": 60.36108451
+  },
+  {
+    "id": 1083,
+    "timestamp": 1601457466.747,
+    "latitude": 51.52412002,
+    "longitude": 5.86555526,
+    "altitude": 84.86285904
+  },
+  {
+    "id": 1085,
+    "timestamp": 1601457467.448,
+    "latitude": 51.5211443,
+    "longitude": 5.86819924,
+    "altitude": 60.94303035
+  },
+  {
+    "id": 1087,
+    "timestamp": 1601457468.507,
+    "latitude": 51.52116063,
+    "longitude": 5.86825375,
+    "altitude": 61.98310458
+  },
+  {
+    "id": 1086,
+    "timestamp": 1601457468.794,
+    "latitude": 51.5241768,
+    "longitude": 5.86516974,
+    "altitude": 78.66695775
+  },
+  {
+    "id": 1089,
+    "timestamp": 1601457469.529,
+    "latitude": 51.52119082,
+    "longitude": 5.86827242,
+    "altitude": 69.12232961
+  },
+  {
+    "id": 1088,
+    "timestamp": 1601457469.728,
+    "latitude": 51.52410878,
+    "longitude": 5.86532275,
+    "altitude": 75.06593737
+  },
+  {
+    "id": 1090,
+    "timestamp": 1601457472.487,
+    "latitude": 51.5211925,
+    "longitude": 5.86826401,
+    "altitude": 70.16945091
+  },
+  {
+    "id": 1092,
+    "timestamp": 1601457473.468,
+    "latitude": 51.52121870000001,
+    "longitude": 5.86824333,
+    "altitude": 69.21039371
+  },
+  {
+    "id": 1091,
+    "timestamp": 1601457473.766,
+    "latitude": 51.52393339,
+    "longitude": 5.86533445,
+    "altitude": 55.4360671
+  },
+  {
+    "id": 1093,
+    "timestamp": 1601457475.448,
+    "latitude": 51.52113682,
+    "longitude": 5.86818453,
+    "altitude": 64.57511479
+  },
+  {
+    "id": 1095,
+    "timestamp": 1601457476.506,
+    "latitude": 51.52111849,
+    "longitude": 5.86811319,
+    "altitude": 62.37168152
+  },
+  {
+    "id": 1094,
+    "timestamp": 1601457476.778,
+    "latitude": 51.52386207,
+    "longitude": 5.86514347,
+    "altitude": 72.04299457
+  },
+  {
+    "id": 1097,
+    "timestamp": 1601457477.449,
+    "latitude": 51.52110387,
+    "longitude": 5.86803115,
+    "altitude": 61.75087771
+  },
+  {
+    "id": 1096,
+    "timestamp": 1601457477.736,
+    "latitude": 51.5238369,
+    "longitude": 5.86508224,
+    "altitude": 79.42530096
+  },
+  {
+    "id": 1099,
+    "timestamp": 1601457478.479,
+    "latitude": 51.52108362,
+    "longitude": 5.86793216,
+    "altitude": 60.93432006
+  },
+  {
+    "id": 1098,
+    "timestamp": 1601457478.729,
+    "latitude": 51.52374197,
+    "longitude": 5.86496902,
+    "altitude": 88.59933731
+  },
+  {
+    "id": 1101,
+    "timestamp": 1601457479.478,
+    "latitude": 51.52106217,
+    "longitude": 5.86782942,
+    "altitude": 60.84073684
+  },
+  {
+    "id": 1100,
+    "timestamp": 1601457479.689,
+    "latitude": 51.52364852,
+    "longitude": 5.86485054,
+    "altitude": 86.31188941
+  },
+  {
+    "id": 1103,
+    "timestamp": 1601457480.445,
+    "latitude": 51.52104489,
+    "longitude": 5.86771992,
+    "altitude": 60.70472731
+  },
+  {
+    "id": 1102,
+    "timestamp": 1601457480.734,
+    "latitude": 51.52361244,
+    "longitude": 5.86478386,
+    "altitude": 83.56877068
+  },
+  {
+    "id": 1104,
+    "timestamp": 1601457481.462,
+    "latitude": 51.52102044,
+    "longitude": 5.86760852,
+    "altitude": 61.10667116
+  },
+  {
+    "id": 1105,
+    "timestamp": 1601457482.493,
+    "latitude": 51.52100371,
+    "longitude": 5.86748767,
+    "altitude": 60.3563194
+  },
+  {
+    "id": 1107,
+    "timestamp": 1601457483.497,
+    "latitude": 51.52098255,
+    "longitude": 5.86737324,
+    "altitude": 60.16028921
+  },
+  {
+    "id": 1106,
+    "timestamp": 1601457483.732,
+    "latitude": 51.52349603,
+    "longitude": 5.864558799999998,
+    "altitude": 74.17515101
+  },
+  {
+    "id": 1108,
+    "timestamp": 1601457484.519,
+    "latitude": 51.52096118,
+    "longitude": 5.86725649,
+    "altitude": 59.57785833
+  },
+  {
+    "id": 1110,
+    "timestamp": 1601457485.521,
+    "latitude": 51.52094065,
+    "longitude": 5.86714155,
+    "altitude": 59.96804922
+  },
+  {
+    "id": 1109,
+    "timestamp": 1601457485.665,
+    "latitude": 51.5233955,
+    "longitude": 5.86439182,
+    "altitude": 68.84408236
+  },
+  {
+    "id": 1111,
+    "timestamp": 1601457486.524,
+    "latitude": 51.52091777,
+    "longitude": 5.86702379,
+    "altitude": 59.10272005
+  },
+  {
+    "id": 1112,
+    "timestamp": 1601457486.75,
+    "latitude": 51.52338442,
+    "longitude": 5.8643377,
+    "altitude": 65.58505795
+  },
+  {
+    "id": 1114,
+    "timestamp": 1601457487.492,
+    "latitude": 51.52091719,
+    "longitude": 5.86689726,
+    "altitude": 59.61963472
+  },
+  {
+    "id": 1113,
+    "timestamp": 1601457487.728,
+    "latitude": 51.5233868,
+    "longitude": 5.86429442,
+    "altitude": 62.65785236
+  },
+  {
+    "id": 1115,
+    "timestamp": 1601457488.484,
+    "latitude": 51.5208956,
+    "longitude": 5.86677859,
+    "altitude": 59.81773153
+  },
+  {
+    "id": 1116,
+    "timestamp": 1601457488.745,
+    "latitude": 51.52339969,
+    "longitude": 5.86425614,
+    "altitude": 59.5040993
+  },
+  {
+    "id": 1117,
+    "timestamp": 1601457489.519,
+    "latitude": 51.52086408,
+    "longitude": 5.86667011,
+    "altitude": 59.94844633
+  },
+  {
+    "id": 1118,
+    "timestamp": 1601457489.655,
+    "latitude": 51.52327072,
+    "longitude": 5.86411523,
+    "altitude": 61.65787461
+  },
+  {
+    "id": 1119,
+    "timestamp": 1601457490.493,
+    "latitude": 51.52096634,
+    "longitude": 5.86650858,
+    "altitude": 60.97422313
+  },
+  {
+    "id": 1120,
+    "timestamp": 1601457490.71,
+    "latitude": 51.52316928,
+    "longitude": 5.86399588,
+    "altitude": 62.71106982
+  },
+  {
+    "id": 1121,
+    "timestamp": 1601457491.489,
+    "latitude": 51.52089071,
+    "longitude": 5.86641637,
+    "altitude": 64.17567887
+  },
+  {
+    "id": 1122,
+    "timestamp": 1601457491.64,
+    "latitude": 51.52309138,
+    "longitude": 5.86390204,
+    "altitude": 66.96653453
+  },
+  {
+    "id": 1123,
+    "timestamp": 1601457492.535,
+    "latitude": 51.52081958,
+    "longitude": 5.86630732,
+    "altitude": 59.35220629
+  },
+  {
+    "id": 1124,
+    "timestamp": 1601457492.667,
+    "latitude": 51.52301924,
+    "longitude": 5.86380771,
+    "altitude": 69.26183238
+  },
+  {
+    "id": 1126,
+    "timestamp": 1601457493.434,
+    "latitude": 51.52078009,
+    "longitude": 5.86620913,
+    "altitude": 59.92081679
+  },
+  {
+    "id": 1125,
+    "timestamp": 1601457493.629,
+    "latitude": 51.5229363,
+    "longitude": 5.86371134,
+    "altitude": 72.21065297
+  },
+  {
+    "id": 1128,
+    "timestamp": 1601457494.447,
+    "latitude": 51.52075111,
+    "longitude": 5.86609237,
+    "altitude": 56.90849145
+  },
+  {
+    "id": 1127,
+    "timestamp": 1601457494.693,
+    "latitude": 51.52286207,
+    "longitude": 5.86361698,
+    "altitude": 73.88262092
+  },
+  {
+    "id": 1129,
+    "timestamp": 1601457495.436,
+    "latitude": 51.52072718,
+    "longitude": 5.86598253,
+    "altitude": 56.63068966
+  },
+  {
+    "id": 1130,
+    "timestamp": 1601457495.682,
+    "latitude": 51.52281926,
+    "longitude": 5.86354094,
+    "altitude": 75.75535053
+  },
+  {
+    "id": 1131,
+    "timestamp": 1601457496.488,
+    "latitude": 51.52070699,
+    "longitude": 5.86586919,
+    "altitude": 57.36199334
+  },
+  {
+    "id": 1132,
+    "timestamp": 1601457496.71,
+    "latitude": 51.52278197,
+    "longitude": 5.86345922,
+    "altitude": 75.21876962
+  },
+  {
+    "id": 1134,
+    "timestamp": 1601457497.463,
+    "latitude": 51.52069052,
+    "longitude": 5.86575594,
+    "altitude": 56.56062103
+  },
+  {
+    "id": 1133,
+    "timestamp": 1601457497.608,
+    "latitude": 51.52270594,
+    "longitude": 5.86335945,
+    "altitude": 71.21727581
+  },
+  {
+    "id": 1136,
+    "timestamp": 1601457498.509,
+    "latitude": 51.52067612,
+    "longitude": 5.86563599,
+    "altitude": 54.63982704
+  },
+  {
+    "id": 1135,
+    "timestamp": 1601457498.632,
+    "latitude": 51.52257488,
+    "longitude": 5.86324507,
+    "altitude": 69.16153418
+  },
+  {
+    "id": 1137,
+    "timestamp": 1601457499.461,
+    "latitude": 51.52063944,
+    "longitude": 5.86553273,
+    "altitude": 58.1628069
+  },
+  {
+    "id": 1138,
+    "timestamp": 1601457499.654,
+    "latitude": 51.52258362,
+    "longitude": 5.86318483,
+    "altitude": 65.93864975
+  },
+  {
+    "id": 1140,
+    "timestamp": 1601457500.525,
+    "latitude": 51.52062670000001,
+    "longitude": 5.86541055,
+    "altitude": 58.6018522
+  },
+  {
+    "id": 1139,
+    "timestamp": 1601457500.61,
+    "latitude": 51.52256859,
+    "longitude": 5.86311466,
+    "altitude": 61.40449702
+  },
+  {
+    "id": 1142,
+    "timestamp": 1601457501.514,
+    "latitude": 51.52060443,
+    "longitude": 5.86529673,
+    "altitude": 58.57699025
+  },
+  {
+    "id": 1141,
+    "timestamp": 1601457501.665,
+    "latitude": 51.52253927,
+    "longitude": 5.86303768,
+    "altitude": 60.48235667
+  },
+  {
+    "id": 1144,
+    "timestamp": 1601457502.521,
+    "latitude": 51.52059078,
+    "longitude": 5.86517223,
+    "altitude": 56.44430122
+  },
+  {
+    "id": 1143,
+    "timestamp": 1601457502.632,
+    "latitude": 51.52250189,
+    "longitude": 5.86295845,
+    "altitude": 58.64547373
+  },
+  {
+    "id": 1145,
+    "timestamp": 1601457503.484,
+    "latitude": 51.52055325,
+    "longitude": 5.86506811,
+    "altitude": 60.109563
+  },
+  {
+    "id": 1146,
+    "timestamp": 1601457503.581,
+    "latitude": 51.5224398,
+    "longitude": 5.86287339,
+    "altitude": 62.35600154
+  },
+  {
+    "id": 1147,
+    "timestamp": 1601457504.487,
+    "latitude": 51.52053417,
+    "longitude": 5.8649529000000005,
+    "altitude": 61.10246049
+  },
+  {
+    "id": 1148,
+    "timestamp": 1601457504.639,
+    "latitude": 51.52234846,
+    "longitude": 5.86277864,
+    "altitude": 67.29530426
+  },
+  {
+    "id": 1149,
+    "timestamp": 1601457505.517,
+    "latitude": 51.52050561,
+    "longitude": 5.86484171,
+    "altitude": 59.79159131
+  },
+  {
+    "id": 1150,
+    "timestamp": 1601457505.616,
+    "latitude": 51.52227061,
+    "longitude": 5.86269669,
+    "altitude": 72.91126787
+  },
+  {
+    "id": 1152,
+    "timestamp": 1601457506.465,
+    "latitude": 51.52049064,
+    "longitude": 5.86472426,
+    "altitude": 56.96961843
+  },
+  {
+    "id": 1151,
+    "timestamp": 1601457506.642,
+    "latitude": 51.52222158,
+    "longitude": 5.86261792,
+    "altitude": 76.29365462
+  },
+  {
+    "id": 1153,
+    "timestamp": 1601457507.468,
+    "latitude": 51.52047645,
+    "longitude": 5.86460614,
+    "altitude": 62.06228305
+  },
+  {
+    "id": 1154,
+    "timestamp": 1601457507.639,
+    "latitude": 51.52216727,
+    "longitude": 5.86253643,
+    "altitude": 78.55584357
+  },
+  {
+    "id": 1155,
+    "timestamp": 1601457508.476,
+    "latitude": 51.52044305,
+    "longitude": 5.86449467,
+    "altitude": 64.16099331
+  },
+  {
+    "id": 1156,
+    "timestamp": 1601457508.649,
+    "latitude": 51.52212511,
+    "longitude": 5.86244649,
+    "altitude": 74.2267366
+  },
+  {
+    "id": 1157,
+    "timestamp": 1601457509.461,
+    "latitude": 51.52040947,
+    "longitude": 5.86438631,
+    "altitude": 65.43264414
+  },
+  {
+    "id": 1158,
+    "timestamp": 1601457509.644,
+    "latitude": 51.52206615,
+    "longitude": 5.86235001,
+    "altitude": 65.13499119
+  },
+  {
+    "id": 1159,
+    "timestamp": 1601457510.485,
+    "latitude": 51.52040297,
+    "longitude": 5.86425647,
+    "altitude": 64.55502073
+  },
+  {
+    "id": 1160,
+    "timestamp": 1601457510.561,
+    "latitude": 51.52201352,
+    "longitude": 5.86226264,
+    "altitude": 60.09459325
+  },
+  {
+    "id": 1161,
+    "timestamp": 1601457511.49,
+    "latitude": 51.52038161,
+    "longitude": 5.86414412,
+    "altitude": 64.05936049
+  },
+  {
+    "id": 1162,
+    "timestamp": 1601457511.563,
+    "latitude": 51.521932,
+    "longitude": 5.86217106,
+    "altitude": 55.77122254
+  },
+  {
+    "id": 1163,
+    "timestamp": 1601457512.473,
+    "latitude": 51.52036743,
+    "longitude": 5.86402735,
+    "altitude": 66.23882673
+  },
+  {
+    "id": 1164,
+    "timestamp": 1601457512.564,
+    "latitude": 51.52187388,
+    "longitude": 5.86208632,
+    "altitude": 51.85146878
+  },
+  {
+    "id": 1165,
+    "timestamp": 1601457513.448,
+    "latitude": 51.52033574,
+    "longitude": 5.86391537,
+    "altitude": 67.08728619
+  },
+  {
+    "id": 1166,
+    "timestamp": 1601457513.617,
+    "latitude": 51.52183778,
+    "longitude": 5.86200468,
+    "altitude": 52.08373985
+  },
+  {
+    "id": 1167,
+    "timestamp": 1601457514.473,
+    "latitude": 51.52033585,
+    "longitude": 5.86378059,
+    "altitude": 63.15872535
+  },
+  {
+    "id": 1168,
+    "timestamp": 1601457514.628,
+    "latitude": 51.52181346,
+    "longitude": 5.86192239,
+    "altitude": 50.65055837
+  },
+  {
+    "id": 1169,
+    "timestamp": 1601457515.487,
+    "latitude": 51.52031106,
+    "longitude": 5.86366488,
+    "altitude": 61.86796335
+  },
+  {
+    "id": 1170,
+    "timestamp": 1601457515.557,
+    "latitude": 51.52176515,
+    "longitude": 5.86184205,
+    "altitude": 55.13083495
+  },
+  {
+    "id": 1172,
+    "timestamp": 1601457516.462,
+    "latitude": 51.52029229,
+    "longitude": 5.86354532,
+    "altitude": 57.84800732
+  },
+  {
+    "id": 1171,
+    "timestamp": 1601457516.639,
+    "latitude": 51.52170634,
+    "longitude": 5.86175592,
+    "altitude": 63.08780835
+  },
+  {
+    "id": 1174,
+    "timestamp": 1601457517.469,
+    "latitude": 51.52024968,
+    "longitude": 5.86343938,
+    "altitude": 57.22377466
+  },
+  {
+    "id": 1173,
+    "timestamp": 1601457517.525,
+    "latitude": 51.52163223,
+    "longitude": 5.86169129,
+    "altitude": 70.64526191
+  },
+  {
+    "id": 1176,
+    "timestamp": 1601457518.513,
+    "latitude": 51.52021997,
+    "longitude": 5.86332685,
+    "altitude": 58.09105922
+  },
+  {
+    "id": 1175,
+    "timestamp": 1601457518.576,
+    "latitude": 51.52155274,
+    "longitude": 5.86164606,
+    "altitude": 75.60087926
+  },
+  {
+    "id": 1177,
+    "timestamp": 1601457519.527,
+    "latitude": 51.52019636,
+    "longitude": 5.86321707,
+    "altitude": 62.04993847
+  },
+  {
+    "id": 1178,
+    "timestamp": 1601457519.578,
+    "latitude": 51.52145092,
+    "longitude": 5.86164064,
+    "altitude": 80.20868607
+  },
+  {
+    "id": 1179,
+    "timestamp": 1601457520.483,
+    "latitude": 51.52017691,
+    "longitude": 5.86310742,
+    "altitude": 66.13623708
+  },
+  {
+    "id": 1180,
+    "timestamp": 1601457520.531,
+    "latitude": 51.52148929,
+    "longitude": 5.86164745,
+    "altitude": 81.98812419
+  },
+  {
+    "id": 1181,
+    "timestamp": 1601457521.501,
+    "latitude": 51.52013897,
+    "longitude": 5.86300322,
+    "altitude": 72.40559871
+  },
+  {
+    "id": 1182,
+    "timestamp": 1601457521.544,
+    "latitude": 51.52151634,
+    "longitude": 5.86165551,
+    "altitude": 84.10527083
+  },
+  {
+    "id": 1184,
+    "timestamp": 1601457522.447,
+    "latitude": 51.52012567,
+    "longitude": 5.8628841,
+    "altitude": 70.92902458
+  },
+  {
+    "id": 1183,
+    "timestamp": 1601457522.593,
+    "latitude": 51.52157134,
+    "longitude": 5.86166051,
+    "altitude": 85.30158766
+  },
+  {
+    "id": 1185,
+    "timestamp": 1601457523.441,
+    "latitude": 51.52010207,
+    "longitude": 5.8627667,
+    "altitude": 65.87642124
+  },
+  {
+    "id": 1186,
+    "timestamp": 1601457523.593,
+    "latitude": 51.52157947,
+    "longitude": 5.86166341,
+    "altitude": 85.89208884
+  },
+  {
+    "id": 1188,
+    "timestamp": 1601457524.512,
+    "latitude": 51.52007911,
+    "longitude": 5.8626445999999985,
+    "altitude": 57.24051964
+  },
+  {
+    "id": 1187,
+    "timestamp": 1601457524.556,
+    "latitude": 51.52158722,
+    "longitude": 5.86165049,
+    "altitude": 82.03476664
+  },
+  {
+    "id": 1189,
+    "timestamp": 1601457525.522,
+    "latitude": 51.52006097,
+    "longitude": 5.86253102,
+    "altitude": 51.21972558
+  },
+  {
+    "id": 1190,
+    "timestamp": 1601457525.565,
+    "latitude": 51.52157163,
+    "longitude": 5.86161069,
+    "altitude": 76.88313694
+  },
+  {
+    "id": 1191,
+    "timestamp": 1601457526.531,
+    "latitude": 51.52004825,
+    "longitude": 5.86241112,
+    "altitude": 44.49172259
+  },
+  {
+    "id": 1192,
+    "timestamp": 1601457526.577,
+    "latitude": 51.52154605,
+    "longitude": 5.86153968,
+    "altitude": 69.07278323
+  },
+  {
+    "id": 1194,
+    "timestamp": 1601457527.475,
+    "latitude": 51.52002298,
+    "longitude": 5.86230455,
+    "altitude": 43.78961821
+  },
+  {
+    "id": 1193,
+    "timestamp": 1601457527.541,
+    "latitude": 51.52151289,
+    "longitude": 5.86145267,
+    "altitude": 62.52867952
+  },
+  {
+    "id": 1195,
+    "timestamp": 1601457528.525,
+    "latitude": 51.52000664,
+    "longitude": 5.86218569,
+    "altitude": 45.04330976
+  },
+  {
+    "id": 1196,
+    "timestamp": 1601457528.57,
+    "latitude": 51.52146412,
+    "longitude": 5.86135478,
+    "altitude": 54.82638895
+  },
+  {
+    "id": 1198,
+    "timestamp": 1601457529.454,
+    "latitude": 51.5199925,
+    "longitude": 5.86207693,
+    "altitude": 55.58671281
+  },
+  {
+    "id": 1197,
+    "timestamp": 1601457529.511,
+    "latitude": 51.52138925,
+    "longitude": 5.86126647,
+    "altitude": 54.09634437
+  },
+  {
+    "id": 1199,
+    "timestamp": 1601457530.532,
+    "latitude": 51.51997101,
+    "longitude": 5.86197051,
+    "altitude": 63.54460576
+  },
+  {
+    "id": 1200,
+    "timestamp": 1601457530.6,
+    "latitude": 51.52132812,
+    "longitude": 5.86117486,
+    "altitude": 53.3873205
+  },
+  {
+    "id": 1201,
+    "timestamp": 1601457531.468,
+    "latitude": 51.51994779,
+    "longitude": 5.86187642,
+    "altitude": 72.83723152
+  },
+  {
+    "id": 1202,
+    "timestamp": 1601457531.519,
+    "latitude": 51.52126086,
+    "longitude": 5.86109564,
+    "altitude": 58.1907004
+  },
+  {
+    "id": 1203,
+    "timestamp": 1601457532.464,
+    "latitude": 51.51993108,
+    "longitude": 5.86175753,
+    "altitude": 70.25719903
+  },
+  {
+    "id": 1204,
+    "timestamp": 1601457532.498,
+    "latitude": 51.52118677,
+    "longitude": 5.86101435,
+    "altitude": 66.04972876
+  },
+  {
+    "id": 1205,
+    "timestamp": 1601457533.465,
+    "latitude": 51.5198994,
+    "longitude": 5.86164877,
+    "altitude": 67.35739576
+  },
+  {
+    "id": 1206,
+    "timestamp": 1601457533.513,
+    "latitude": 51.52111021,
+    "longitude": 5.86093736,
+    "altitude": 74.67957734
+  },
+  {
+    "id": 1207,
+    "timestamp": 1601457534.523,
+    "latitude": 51.51987895,
+    "longitude": 5.86152668,
+    "altitude": 59.42411452
+  },
+  {
+    "id": 1208,
+    "timestamp": 1601457534.549,
+    "latitude": 51.5210466,
+    "longitude": 5.86085889,
+    "altitude": 80.09668459999997
+  },
+  {
+    "id": 1210,
+    "timestamp": 1601457535.499,
+    "latitude": 51.51984444,
+    "longitude": 5.86142065,
+    "altitude": 52.79979044
+  },
+  {
+    "id": 1209,
+    "timestamp": 1601457535.535,
+    "latitude": 51.52099746,
+    "longitude": 5.86078301,
+    "altitude": 85.89854125
+  },
+  {
+    "id": 1211,
+    "timestamp": 1601457536.464,
+    "latitude": 51.51983244,
+    "longitude": 5.8613,
+    "altitude": 44.96532364
+  },
+  {
+    "id": 1212,
+    "timestamp": 1601457536.51,
+    "latitude": 51.52096807,
+    "longitude": 5.86069041,
+    "altitude": 83.36988754
+  },
+  {
+    "id": 1213,
+    "timestamp": 1601457537.479,
+    "latitude": 51.51979199,
+    "longitude": 5.86119327,
+    "altitude": 39.17480042
+  },
+  {
+    "id": 1214,
+    "timestamp": 1601457537.514,
+    "latitude": 51.52093093,
+    "longitude": 5.86059516,
+    "altitude": 78.09802573
+  },
+  {
+    "id": 1216,
+    "timestamp": 1601457538.483,
+    "latitude": 51.51976835,
+    "longitude": 5.86108304,
+    "altitude": 34.55004681
+  },
+  {
+    "id": 1215,
+    "timestamp": 1601457538.524,
+    "latitude": 51.52090222,
+    "longitude": 5.86049481,
+    "altitude": 68.89778546
+  },
+  {
+    "id": 1217,
+    "timestamp": 1601457539.444,
+    "latitude": 51.51973161,
+    "longitude": 5.86097993,
+    "altitude": 32.35486198
+  },
+  {
+    "id": 1218,
+    "timestamp": 1601457539.488,
+    "latitude": 51.52086397,
+    "longitude": 5.8604032,
+    "altitude": 61.98479109
+  },
+  {
+    "id": 1219,
+    "timestamp": 1601457540.469,
+    "latitude": 51.51970237,
+    "longitude": 5.8608662,
+    "altitude": 30.31838758
+  },
+  {
+    "id": 1220,
+    "timestamp": 1601457540.503,
+    "latitude": 51.52082053,
+    "longitude": 5.86030913,
+    "altitude": 54.02393411
+  },
+  {
+    "id": 1222,
+    "timestamp": 1601457541.48,
+    "latitude": 51.51965614,
+    "longitude": 5.8607655,
+    "altitude": 32.58075925
+  },
+  {
+    "id": 1221,
+    "timestamp": 1601457541.543,
+    "latitude": 51.52075103,
+    "longitude": 5.86022388,
+    "altitude": 49.4005885
+  },
+  {
+    "id": 1224,
+    "timestamp": 1601457542.431,
+    "latitude": 51.51959662,
+    "longitude": 5.86068249,
+    "altitude": 36.96234313
+  },
+  {
+    "id": 1223,
+    "timestamp": 1601457542.5,
+    "latitude": 51.52069169,
+    "longitude": 5.86014068,
+    "altitude": 45.05280755
+  },
+  {
+    "id": 1225,
+    "timestamp": 1601457543.443,
+    "latitude": 51.51947608,
+    "longitude": 5.86061284,
+    "altitude": 50.45485438
+  },
+  {
+    "id": 1226,
+    "timestamp": 1601457543.482,
+    "latitude": 51.52060526,
+    "longitude": 5.86006069,
+    "altitude": 43.9438143
+  },
+  {
+    "id": 1227,
+    "timestamp": 1601457544.423,
+    "latitude": 51.51939471,
+    "longitude": 5.860542400000001,
+    "altitude": 64.35381224
+  },
+  {
+    "id": 1228,
+    "timestamp": 1601457544.564,
+    "latitude": 51.52052947,
+    "longitude": 5.85997549,
+    "altitude": 40.52039008
+  },
+  {
+    "id": 1229,
+    "timestamp": 1601457545.45,
+    "latitude": 51.51943387,
+    "longitude": 5.8604113,
+    "altitude": 79.21765675
+  },
+  {
+    "id": 1230,
+    "timestamp": 1601457545.485,
+    "latitude": 51.52046002,
+    "longitude": 5.85989946,
+    "altitude": 40.73757579
+  },
+  {
+    "id": 1231,
+    "timestamp": 1601457546.519,
+    "latitude": 51.51949089,
+    "longitude": 5.86027018,
+    "altitude": 86.80002774
+  },
+  {
+    "id": 1232,
+    "timestamp": 1601457546.534,
+    "latitude": 51.52036804,
+    "longitude": 5.85982526,
+    "altitude": 39.67457571
+  },
+  {
+    "id": 1234,
+    "timestamp": 1601457547.421,
+    "latitude": 51.51940598,
+    "longitude": 5.86020651,
+    "altitude": 93.30297238
+  },
+  {
+    "id": 1233,
+    "timestamp": 1601457547.462,
+    "latitude": 51.52033052,
+    "longitude": 5.85973814,
+    "altitude": 45.36922732
+  },
+  {
+    "id": 1236,
+    "timestamp": 1601457548.49,
+    "latitude": 51.5193548,
+    "longitude": 5.86021864,
+    "altitude": 94.14704161
+  },
+  {
+    "id": 1235,
+    "timestamp": 1601457548.537,
+    "latitude": 51.52017937,
+    "longitude": 5.85968683,
+    "altitude": 55.16743643
+  },
+  {
+    "id": 1237,
+    "timestamp": 1601457549.475,
+    "latitude": 51.52021059,
+    "longitude": 5.85958094,
+    "altitude": 66.46068676
+  },
+  {
+    "id": 1238,
+    "timestamp": 1601457550.507,
+    "latitude": 51.52004122,
+    "longitude": 5.85953672,
+    "altitude": 76.14363124
+  },
+  {
+    "id": 1239,
+    "timestamp": 1601457551.5,
+    "latitude": 51.51999001,
+    "longitude": 5.85946148,
+    "altitude": 87.79378145
+  },
+  {
+    "id": 1240,
+    "timestamp": 1601457552.493,
+    "latitude": 51.51992757,
+    "longitude": 5.85938256,
+    "altitude": 93.47583907
+  },
+  {
+    "id": 1241,
+    "timestamp": 1601457553.507,
+    "latitude": 51.51987461,
+    "longitude": 5.85929818,
+    "altitude": 98.1982852
+  },
+  {
+    "id": 1242,
+    "timestamp": 1601457554.448,
+    "latitude": 51.51983907,
+    "longitude": 5.85919204,
+    "altitude": 90.51609484
+  },
+  {
+    "id": 1243,
+    "timestamp": 1601457555.436,
+    "latitude": 51.51968073,
+    "longitude": 5.85910855,
+    "altitude": 80.05197427
+  },
+  {
+    "id": 1244,
+    "timestamp": 1601457556.468,
+    "latitude": 51.51952752,
+    "longitude": 5.85902487,
+    "altitude": 67.65011507
+  },
+  {
+    "id": 1245,
+    "timestamp": 1601457557.429,
+    "latitude": 51.51939803,
+    "longitude": 5.85895179,
+    "altitude": 62.8175039
+  },
+  {
+    "id": 1246,
+    "timestamp": 1601457558.498,
+    "latitude": 51.51939947,
+    "longitude": 5.85884355,
+    "altitude": 52.76865774
+  },
+  {
+    "id": 1247,
+    "timestamp": 1601457559.472,
+    "latitude": 51.51936638,
+    "longitude": 5.85874939,
+    "altitude": 51.06509213
+  },
+  {
+    "id": 1248,
+    "timestamp": 1601457560.479,
+    "latitude": 51.51943516,
+    "longitude": 5.85864732,
+    "altitude": 46.54016578
+  },
+  {
+    "id": 1249,
+    "timestamp": 1601457561.459,
+    "latitude": 51.51947241,
+    "longitude": 5.85854665,
+    "altitude": 46.60896834
+  },
+  {
+    "id": 1250,
+    "timestamp": 1601457562.508,
+    "latitude": 51.51952303,
+    "longitude": 5.85845046,
+    "altitude": 44.75767143
+  },
+  {
+    "id": 1251,
+    "timestamp": 1601457563.448,
+    "latitude": 51.51951832,
+    "longitude": 5.85836418,
+    "altitude": 48.51102311
+  },
+  {
+    "id": 1252,
+    "timestamp": 1601457564.528,
+    "latitude": 51.51950009,
+    "longitude": 5.85826464,
+    "altitude": 51.5545677
+  },
+  {
+    "id": 1253,
+    "timestamp": 1601457565.447,
+    "latitude": 51.51944448,
+    "longitude": 5.85818436,
+    "altitude": 54.96786247
+  },
+  {
+    "id": 1254,
+    "timestamp": 1601457566.46,
+    "latitude": 51.51946967,
+    "longitude": 5.85805965,
+    "altitude": 68.24079254
+  },
+  {
+    "id": 1255,
+    "timestamp": 1601457582.435,
+    "latitude": 51.51851582,
+    "longitude": 5.85670726,
+    "altitude": 53.88092883
+  },
+  {
+    "id": 1256,
+    "timestamp": 1601457584.472,
+    "latitude": 51.51837744,
+    "longitude": 5.85654674,
+    "altitude": 52.47251865
+  },
+  {
+    "id": 1257,
+    "timestamp": 1601457585.459,
+    "latitude": 51.51832124,
+    "longitude": 5.8564636,
+    "altitude": 54.50656514
+  },
+  {
+    "id": 1258,
+    "timestamp": 1601457586.521,
+    "latitude": 51.51825516,
+    "longitude": 5.85638139,
+    "altitude": 56.54212423
+  },
+  {
+    "id": 1259,
+    "timestamp": 1601457587.487,
+    "latitude": 51.51819326,
+    "longitude": 5.85630486,
+    "altitude": 61.18621945
+  },
+  {
+    "id": 1260,
+    "timestamp": 1601457588.463,
+    "latitude": 51.5181241,
+    "longitude": 5.85623102,
+    "altitude": 67.52391007
+  },
+  {
+    "id": 1261,
+    "timestamp": 1601457589.461,
+    "latitude": 51.51804801,
+    "longitude": 5.85616264,
+    "altitude": 77.92816364
+  },
+  {
+    "id": 1262,
+    "timestamp": 1601457590.465,
+    "latitude": 51.51797218,
+    "longitude": 5.85609457,
+    "altitude": 84.89501071
+  },
+  {
+    "id": 1263,
+    "timestamp": 1601457591.449,
+    "latitude": 51.5178958,
+    "longitude": 5.85603013,
+    "altitude": 90.54599869
+  },
+  {
+    "id": 1264,
+    "timestamp": 1601457592.459,
+    "latitude": 51.51778979,
+    "longitude": 5.85598586,
+    "altitude": 101.26391602
+  },
+  {
+    "id": 1265,
+    "timestamp": 1601457593.393,
+    "latitude": 51.51771275,
+    "longitude": 5.85588364,
+    "altitude": 84.33697657
+  },
+  {
+    "id": 1266,
+    "timestamp": 1601457594.428,
+    "latitude": 51.51764289,
+    "longitude": 5.85581673,
+    "altitude": 93.56682298
+  },
+  {
+    "id": 1267,
+    "timestamp": 1601457595.45,
+    "latitude": 51.51761014,
+    "longitude": 5.85573322,
+    "altitude": 104.28124495
+  },
+  {
+    "id": 1268,
+    "timestamp": 1601457596.409,
+    "latitude": 51.51757961,
+    "longitude": 5.85564808,
+    "altitude": 111.04377152
+  },
+  {
+    "id": 1269,
+    "timestamp": 1601457597.425,
+    "latitude": 51.5175277,
+    "longitude": 5.85560592,
+    "altitude": 108.88104997
+  },
+  {
+    "id": 1270,
+    "timestamp": 1601457598.458,
+    "latitude": 51.51750041,
+    "longitude": 5.85560829,
+    "altitude": 112.31600161
+  },
+  {
+    "id": 1271,
+    "timestamp": 1601457599.4,
+    "latitude": 51.51748271,
+    "longitude": 5.85559132,
+    "altitude": 110.25171589
+  },
+  {
+    "id": 1272,
+    "timestamp": 1601457600.501,
+    "latitude": 51.51748044,
+    "longitude": 5.85560689,
+    "altitude": 113.06254766
+  },
+  {
+    "id": 1273,
+    "timestamp": 1601457603.487,
+    "latitude": 51.51760241,
+    "longitude": 5.85606701,
+    "altitude": 104.23470841
+  },
+  {
+    "id": 1274,
+    "timestamp": 1601457604.475,
+    "latitude": 51.51765454,
+    "longitude": 5.85621901,
+    "altitude": 87.06730467
+  },
+  {
+    "id": 1275,
+    "timestamp": 1601457630.512,
+    "latitude": 51.51857422,
+    "longitude": 5.85666631,
+    "altitude": 67.9929592
+  },
+  {
+    "id": 1276,
+    "timestamp": 1601457631.527,
+    "latitude": 51.51864635,
+    "longitude": 5.85675326,
+    "altitude": 63.95361695
+  },
+  {
+    "id": 1277,
+    "timestamp": 1601457632.484,
+    "latitude": 51.51870822,
+    "longitude": 5.85684299,
+    "altitude": 59.34085889
+  },
+  {
+    "id": 1278,
+    "timestamp": 1601457633.44,
+    "latitude": 51.51877513,
+    "longitude": 5.85693412,
+    "altitude": 56.48952538
+  },
+  {
+    "id": 1279,
+    "timestamp": 1601457634.456,
+    "latitude": 51.51883926,
+    "longitude": 5.85702971,
+    "altitude": 52.76151046
+  },
+  {
+    "id": 1280,
+    "timestamp": 1601457635.506,
+    "latitude": 51.51886545,
+    "longitude": 5.85714618,
+    "altitude": 51.9881791
+  },
+  {
+    "id": 1281,
+    "timestamp": 1601457636.438,
+    "latitude": 51.51895107,
+    "longitude": 5.85722376,
+    "altitude": 49.08405518
+  },
+  {
+    "id": 1282,
+    "timestamp": 1601457637.424,
+    "latitude": 51.51903123,
+    "longitude": 5.85730819,
+    "altitude": 53.37425125
+  },
+  {
+    "id": 1283,
+    "timestamp": 1601457638.514,
+    "latitude": 51.51912511,
+    "longitude": 5.85738307,
+    "altitude": 48.48128468
+  },
+  {
+    "id": 1284,
+    "timestamp": 1601457640.477,
+    "latitude": 51.51920589,
+    "longitude": 5.85755393,
+    "altitude": 68.6482385
+  },
+  {
+    "id": 1285,
+    "timestamp": 1601457641.492,
+    "latitude": 51.51925773,
+    "longitude": 5.85762303,
+    "altitude": 72.46344798
+  },
+  {
+    "id": 1286,
+    "timestamp": 1601457642.505,
+    "latitude": 51.51938297,
+    "longitude": 5.85767122,
+    "altitude": 80.44332308
+  },
+  {
+    "id": 1287,
+    "timestamp": 1601457648.809,
+    "latitude": 51.52296486,
+    "longitude": 5.86772395,
+    "altitude": 48.72340283
+  },
+  {
+    "id": 1288,
+    "timestamp": 1601457649.793,
+    "latitude": 51.52290864,
+    "longitude": 5.8677116,
+    "altitude": 50.07936934
+  },
+  {
+    "id": 1289,
+    "timestamp": 1601457652.744,
+    "latitude": 51.52275312,
+    "longitude": 5.86714934,
+    "altitude": 41.15526114
+  },
+  {
+    "id": 1290,
+    "timestamp": 1601457663.982,
+    "latitude": 51.51866873,
+    "longitude": 5.87156649,
+    "altitude": 32.50288182
+  },
+  {
+    "id": 1291,
+    "timestamp": 1601457664.95,
+    "latitude": 51.51854647,
+    "longitude": 5.87164735,
+    "altitude": 33.30025621
+  },
+  {
+    "id": 1293,
+    "timestamp": 1601457665.476,
+    "latitude": 51.51963949,
+    "longitude": 5.85807481,
+    "altitude": 40.90851835
+  },
+  {
+    "id": 1292,
+    "timestamp": 1601457666.029,
+    "latitude": 51.51843710000001,
+    "longitude": 5.8715541,
+    "altitude": 35.84568400000001
+  },
+  {
+    "id": 1294,
+    "timestamp": 1601457666.534,
+    "latitude": 51.51964717,
+    "longitude": 5.8580692,
+    "altitude": 39.54996698
+  },
+  {
+    "id": 1295,
+    "timestamp": 1601457668.043,
+    "latitude": 51.51820423,
+    "longitude": 5.87114362,
+    "altitude": 36.15887542
+  },
+  {
+    "id": 1296,
+    "timestamp": 1601457668.509,
+    "latitude": 51.51958797,
+    "longitude": 5.85808734,
+    "altitude": 58.81578546
+  },
+  {
+    "id": 1297,
+    "timestamp": 1601457670.513,
+    "latitude": 51.51954935,
+    "longitude": 5.85810522,
+    "altitude": 59.15604487
+  },
+  {
+    "id": 1298,
+    "timestamp": 1601457672.506,
+    "latitude": 51.51953324,
+    "longitude": 5.85814086,
+    "altitude": 66.35498503
+  },
+  {
+    "id": 1299,
+    "timestamp": 1601457677.492,
+    "latitude": 51.51948381,
+    "longitude": 5.85801495,
+    "altitude": 59.21082988
+  },
+  {
+    "id": 1300,
+    "timestamp": 1601457678.551,
+    "latitude": 51.5194969,
+    "longitude": 5.85800519,
+    "altitude": 55.77937021
+  },
+  {
+    "id": 1301,
+    "timestamp": 1601457679.528,
+    "latitude": 51.51950486,
+    "longitude": 5.85801057,
+    "altitude": 56.54738601
+  },
+  {
+    "id": 1302,
+    "timestamp": 1601457680.497,
+    "latitude": 51.51951043,
+    "longitude": 5.85801362,
+    "altitude": 51.985782
+  },
+  {
+    "id": 1303,
+    "timestamp": 1601457681.485,
+    "latitude": 51.51951439,
+    "longitude": 5.85801427,
+    "altitude": 50.96148404
+  },
+  {
+    "id": 1304,
+    "timestamp": 1601457682.487,
+    "latitude": 51.51952737,
+    "longitude": 5.85808083,
+    "altitude": 47.987811
+  },
+  {
+    "id": 1305,
+    "timestamp": 1601457682.542,
+    "latitude": 51.52137976,
+    "longitude": 5.862091,
+    "altitude": 34.55179689
+  },
+  {
+    "id": 1306,
+    "timestamp": 1601457683.541,
+    "latitude": 51.51953411,
+    "longitude": 5.85811419,
+    "altitude": 44.43199019
+  },
+  {
+    "id": 1307,
+    "timestamp": 1601457683.604,
+    "latitude": 51.52138985,
+    "longitude": 5.86188361,
+    "altitude": 34.84014497
+  },
+  {
+    "id": 1308,
+    "timestamp": 1601457684.534,
+    "latitude": 51.51952632,
+    "longitude": 5.85805998,
+    "altitude": 40.68132533
+  },
+  {
+    "id": 1309,
+    "timestamp": 1601457684.607,
+    "latitude": 51.52138733,
+    "longitude": 5.86169895,
+    "altitude": 33.59522938
+  },
+  {
+    "id": 1310,
+    "timestamp": 1601457685.509,
+    "latitude": 51.5195215,
+    "longitude": 5.8580282,
+    "altitude": 46.35187821
+  },
+  {
+    "id": 1311,
+    "timestamp": 1601457686.463,
+    "latitude": 51.51951915,
+    "longitude": 5.85801402,
+    "altitude": 49.04896795
+  }
+]

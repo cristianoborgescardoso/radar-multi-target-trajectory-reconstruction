@@ -1,0 +1,17 @@
+# Maven build products
+/target/
+*.class
+
+# Generated outputs when using the default CLI paths
+/output/
+/diagnostics/
+/tracks.json
+/tracks.csv
+/*_predictions.json
+
+# Local editor and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
