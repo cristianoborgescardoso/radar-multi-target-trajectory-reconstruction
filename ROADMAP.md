@@ -32,6 +32,11 @@ Separate file parsing, a simulation clock, event scheduling, tracking and output
 
 Add a local radar simulator that listens on a configurable port and sends replayed detections to connected clients. Specify framing and units, connection/disconnection behavior, backpressure and multiple-client behavior. Use loopback and synthetic observations for development; verify clients receive the same ordered events under each replay mode. Keep network I/O separate from the replay engine.
 
+
+### Replay verification
+
+Implement `ReplayVerificationTest` so that `bash verify-replay.sh` verifies the completed replay and simulator. Use `examples/plots.json` to check that every plot is emitted in the correct order with its original fields. Use a controllable clock to verify recorded timing, speed multipliers, fixed intervals, unthrottled playback, pause, resume, restart and end-of-file behavior. Start the simulator on a loopback port and verify that a client receives the same ordered detections. Keep the existing reconstruction tests passing. The script must report the failed check and return a nonzero exit code on failure, and print `REPLAY VERIFICATION PASSED` only after all checks pass.
+
 ## 5. Multi-radar fusion
 
 Ingest observations or tracked targets from multiple identified radars with independent timestamps, positions, uncertainties and coordinate frames. Align observations in time and space, associate likely corresponding targets, maintain a fused identity and retain links to the contributing radar tracks. Handle gaps, contradictory measurements, crossings and uncertain matches without silently merging unrelated targets. Display each sensor's tracks and fused tracks in distinct selectable layers, with clear association links and contributing sources. Test deterministic synthetic cases, including asynchronous arrivals and crossings, and compare fused and single-radar errors against the same ground truth. Account for correlated track errors before claiming a fusion improvement.
